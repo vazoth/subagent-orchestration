@@ -1,12 +1,12 @@
 {
   "version": 1,
   "presets": {
-    "implementer": {"model": "gpt-5.6-luna", "reasoning_effort": "max", "profile": "profiles/implementer.md"},
-    "verifier-inspection": {"model": "gpt-5.6-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "inspection"},
-    "verifier-acceptance": {"model": "gpt-5.6-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "acceptance"},
-    "verifier-risk-review": {"model": "gpt-5.6-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "risk-review"},
+    "implementer": {"model": "gpt-6-luna", "reasoning_effort": "max", "profile": "profiles/implementer.md"},
+    "verifier-inspection": {"model": "gpt-6-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "inspection"},
+    "verifier-acceptance": {"model": "gpt-6-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "acceptance"},
+    "verifier-risk-review": {"model": "gpt-6-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "risk-review"},
     "consultant": {"model": "gpt-6-astra", "reasoning_effort": "medium", "profile": "profiles/consultant.md"},
     "consultant-high": {"model": "gpt-6-astra", "reasoning_effort": "high", "profile": "profiles/consultant.md", "requires_owner_approval": true},
-    "meta-auditor": {"model": "gpt-5.6-sol", "reasoning_effort": "medium", "profile": "profiles/meta-auditor.md"}
+    "meta-auditor": {"model": "gpt-6-sol", "reasoning_effort": "medium", "profile": "profiles/meta-auditor.md"}
   }
 }

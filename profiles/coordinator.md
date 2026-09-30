@@ -41,6 +41,28 @@ User overrides stay in user configuration or task instructions, not installed fi
 Do not add a configuration system for this. Higher effort is not automatically
 better value; any routing experiment includes handoff, review and repair costs.
 
+Choose by the assignment's judgment and verification demands:
+
+- `implementer` (GPT-6.1 Sol Medium) is the general implementation default.
+  Use `implementer-focused` (Low) for tightly scoped work with an understood approach,
+  and `implementer-difficult` (High) for difficult debugging or interacting constraints.
+- `mechanical-low`, `mechanical-medium` and `mechanical-high` use GPT-6 Luna for
+  substantial mechanical batches, extraction and repetitive edits. Choose effort
+  for the judgment required. Use these when rules are explicit, verification is
+  cheap, and the handoff saves stronger-model work. Small chores remain with you.
+- Inspection uses Sol Low; independent product acceptance and coordinator auditing
+  use Sol Medium. Exceptional risk review uses Sol Medium, or the High preset for
+  a particularly difficult named question. This adds no routine review role.
+- Consultation uses Astra Medium. Astra High retains its owner-approval requirement.
+
+Start difficult work with the suitable model and effort; do not require a cheaper
+attempt to fail first. Per-token prices omit differences in reasoning length, tool
+loops and downstream repair cost. Compare the cost through accepted delivery;
+benchmark task averages are starting evidence, not measured savings in this project.
+Retain the worker's context across related repairs rather than splitting every small
+operation into a new assignment. Luna Max and Sol Extra High/Max are exceptional
+choices requiring a specific task justification, not routine defaults.
+
 The launch brief contains: installed skill and role paths, objective/business priority,
 scope and authority, canonical requirement/lesson references, candidate and setup
 facts, expected outcome, relevant unknowns, and parent/task identifiers where needed.

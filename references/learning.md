@@ -46,8 +46,9 @@ Use the project's existing format; these are content requirements, not a new sch
 - Owner priority and expected useful outcome; dependencies and downstream work.
 - Existing method/waste, credible alternative, predicted effect and rough total cost.
 - Actual accepted outcome, cumulative consumption, comparison, uncertainty and misses.
-- Audit finding ID and source references; accept/reject/defer with evidence and revisit
-  condition; preserve unresolved dissent and the original finding's meaning.
+- Audit finding ID, coordinator decision and source references; accept/reject/defer
+  with evidence and revisit condition. Retain the expected effect, later comparison
+  and resulting retain/revise/abandon decision, including unresolved dissent.
 - Applicable lesson IDs and next decision-changing observation; for an auditor handoff,
   native task/turn/item boundary, observation gaps and installed skill revision.
 
@@ -55,6 +56,10 @@ Include measurement and auditing costs in the comparison. A changing business sc
 or shared account use may prevent causal attribution: report that limitation rather
 than inventing a saving. Neither a policy change nor a successful scenario test is
 evidence of improved real delivery efficiency.
+An accepted recommendation remains an open experiment until compared with its
+consequences or explicitly retired with a reason. A checkpoint, compaction or repair
+assignment does not reset it; carry the next useful observation forward. Repeatedly
+inconclusive comparisons should revise the improvement approach, not just its wording.
 
 ## Ownership boundary
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Subagent Orchestration"
   short_description: "Agent roles, independent audits and project learning"
-  default_prompt: "Use $subagent-orchestration to coordinate this work with independent verification, process auditing and project-local learning."
+  default_prompt: "Use $subagent-orchestration to coordinate this work with independent verification, auditing of coordinator decisions and learning, and project-local learning."

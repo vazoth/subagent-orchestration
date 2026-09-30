@@ -1,7 +1,8 @@
 # Subagent Orchestration
 
 A Codex skill for role profiles, model selection, delegation, independent verification,
-process auditing and project-local learning. It aims to improve business-priority-aware
+auditing coordinator judgment and learning, and project-local learning. It aims to
+improve business-priority-aware
 accepted delivery per total allowance, including the cost of improving the workflow.
 Neither its installation nor its tests demonstrate improved real delivery efficiency.
 
@@ -64,6 +65,9 @@ Run `node --test tests/codex-observer.test.cjs` for retrieval/state behaviour. U
 `tests/scenarios.md` for independent behavioural evaluation: provide the scenario
 inputs and installed skill to a separate evaluator without prescribing answers.
 Check decisions, evidence use, omissions and limitations, not keyword matches.
+Release sequential scenario updates separately: observe whether the auditor chooses
+useful questions before later outcomes are known and follows them across checkpoints.
+Correct answers to an explicitly described failure do not establish this behaviour.
 Run the Codex skill-creator validator when available. Also perform a read-only
 native adapter smoke check before claiming support for a new runtime/schema.
 

@@ -58,6 +58,38 @@
     waitingOnUserInput: true
   };
 
+  var OBSERVED_EVENT_TYPES = {
+    contextCompaction: true,
+    subAgentActivity: true,
+    collabAgentToolCall: true
+  };
+
+  var SAFE_EVENT_STATUSES = {
+    accepted: true,
+    blocked: true,
+    cancelled: true,
+    canceled: true,
+    complete: true,
+    completed: true,
+    error: true,
+    errored: true,
+    failed: true,
+    idle: true,
+    inprogress: true,
+    interrupted: true,
+    pending: true,
+    rejected: true,
+    running: true,
+    started: true,
+    waiting: true
+  };
+
+  var SAFE_SUBAGENT_KINDS = {
+    started: true,
+    completed: true,
+    interacted: true
+  };
+
   function own(object, key) {
     return Object.prototype.hasOwnProperty.call(object, key);
   }
@@ -196,7 +228,74 @@
     };
   }
 
+  function safeEventStatus(value) {
+    if (isObject(value)) value = value.type;
+    if (typeof value !== 'string') return null;
+    var status = value.toLowerCase().replace(/[- ]/g, '');
+    return SAFE_EVENT_STATUSES[status] ? status : null;
+  }
+
+  function safeEventIdentifier(value, maximumLength) {
+    if (typeof value !== 'string' || value.length === 0 || value.length > maximumLength) return null;
+    return /^[A-Za-z][A-Za-z0-9_.:-]*$/.test(value) ? value : null;
+  }
+
+  function safeEventThreadId(value) {
+    if (typeof value !== 'string' || value.length === 0 || value.length > 128) return null;
+    return /^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(value) ? value : null;
+  }
+
+  function safeModel(value) {
+    if (typeof value !== 'string' || value.length > 80) return null;
+    return /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(value) ? value : null;
+  }
+
+  function safeEffort(value) {
+    if (typeof value !== 'string') return null;
+    var effort = value.toLowerCase();
+    return effort === 'none' || effort === 'minimal' || effort === 'low' || effort === 'medium' ||
+      effort === 'high' || effort === 'xhigh' || effort === 'max' || effort === 'ultra' ? effort : null;
+  }
+
+  function safeEventMetadata(item, type) {
+    var metadata = { type: type };
+    if (type === 'contextCompaction') {
+      metadata.occurred = true;
+      return metadata;
+    }
+
+    var status = safeEventStatus(item.status);
+    if (status) metadata.status = status;
+
+    var model = safeModel(item.model);
+    if (model) metadata.model = model;
+    var effort = safeEffort(item.reasoningEffort) || safeEffort(item.effort);
+    if (effort) metadata.effort = effort;
+
+    if (type === 'subAgentActivity') {
+      var kind = typeof item.kind === 'string' ? item.kind.toLowerCase() : '';
+      if (SAFE_SUBAGENT_KINDS[kind]) metadata.kind = kind;
+      var agentThreadId = safeEventThreadId(item.agentThreadId);
+      if (agentThreadId) metadata.agentThreadId = agentThreadId;
+    } else if (type === 'collabAgentToolCall') {
+      var tool = safeEventIdentifier(item.tool, 120);
+      if (tool) metadata.tool = tool;
+      var senderThreadId = safeEventThreadId(item.senderThreadId);
+      if (senderThreadId) metadata.senderThreadId = senderThreadId;
+      if (Array.isArray(item.receiverThreadIds)) {
+        var receiverThreadIds = [];
+        for (var index = 0; index < item.receiverThreadIds.length && receiverThreadIds.length < 8; index += 1) {
+          var receiverThreadId = safeEventThreadId(item.receiverThreadIds[index]);
+          if (receiverThreadId && receiverThreadIds.indexOf(receiverThreadId) === -1) receiverThreadIds.push(receiverThreadId);
+        }
+        if (receiverThreadIds.length > 0) metadata.receiverThreadIds = receiverThreadIds;
+      }
+    }
+    return metadata;
+  }
+
   function safeItemMetadata(item, type) {
+    if (OBSERVED_EVENT_TYPES[type]) return safeEventMetadata(item, type);
     var metadata = { type: type };
     if (typeof item.phase === 'string') metadata.phase = item.phase;
     if (typeof item.status === 'string') metadata.status = item.status;
@@ -580,13 +679,14 @@
         itemHashes[item.id] = hash;
         var oldItem = previous && previous.items ? previous.items[item.id] : null;
         var kind = oldItem ? (oldItem.hash === hash ? null : 'changed') : 'added';
-        var metadataOnlyType = item.type === 'reasoning' || item.type === 'contextCompaction' ||
-          item.type === 'subAgentActivity' || item.type === 'collabAgentToolCall';
-        if (kind && !metadataOnlyType) {
+        var metadataOnlyType = item.type === 'reasoning' || OBSERVED_EVENT_TYPES[item.type];
+        if (kind && metadataOnlyType) {
+          itemChanged = true;
+          if (OBSERVED_EVENT_TYPES[item.type]) enqueue(itemChange(kind, turn, item, issue));
+        } else if (kind) {
           itemChanged = true;
           enqueue(itemChange(kind, turn, item, issue));
         }
-        if (kind && metadataOnlyType) itemChanged = true;
         cleanItems[item.id] = cleanItemState(item, hash);
       }
 
@@ -956,9 +1056,6 @@
             }
             if (item.type === 'reasoning') return { ok: false, error: { code: 'reasoning-content-denied' }, source: ref };
             if (item.type === 'userMessage') return { ok: false, error: { code: 'user-message-content-denied' }, source: ref };
-            if (item.type === 'contextCompaction' || item.type === 'subAgentActivity' || item.type === 'collabAgentToolCall') {
-              return { ok: false, error: { code: 'private-content-denied' }, source: ref };
-            }
             var result = {
               ok: true,
               source: ref,

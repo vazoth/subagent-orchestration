@@ -1,6 +1,6 @@
 ---
 name: subagent-orchestration
-description: Coordinate substantive multi-agent work through retained role profiles, explicit model selection, independent verification and process auditing, and project-local learning. Use when delegating or resuming a delivery sequence, redesigning agent responsibilities, or investigating repeated workflow waste.
+description: Coordinate substantive multi-agent work through retained role profiles, explicit model selection, independent verification, auditing of coordinator judgment and learning, and project-local learning. Use when delegating or resuming a delivery sequence, redesigning agent responsibilities, or investigating repeated workflow waste.
 ---
 
 # Subagent orchestration
@@ -16,6 +16,8 @@ cost measurements are unavailable. Never infer efficiency from activity alone.
 - An assigned worker reads [worker contract](profiles/worker-contract.md) and its
   own profile: [implementer](profiles/implementer.md), [verifier](profiles/verifier.md),
   [consultant](profiles/consultant.md), or [meta-auditor](profiles/meta-auditor.md).
+  The meta-auditor examines the coordinator's decisions and adaptation across the
+  delivery sequence; it is not an additional code reviewer or product tester.
 - Use [models.json](models.json) for initial presets; explicitly apply available,
   user-approved overrides. These select workers, never the main session's model.
 - Read [learning](references/learning.md) before recording or resuming a method

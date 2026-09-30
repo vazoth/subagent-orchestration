@@ -15,10 +15,11 @@ each native wait at or below 60 seconds. These waits support observation while w
 is active; they are not an allowance pacing interval or a permanent service.
 
 The coordinator launches the auditor once for substantive delegated delivery, not
-once per finding. It stays active until the sequence stops or it returns a checkpoint.
-On resume, retain the worker if its context is usable; otherwise restore the project
-checkpoint in a new auditor. Do not claim observation during host shutdown or between
-disposed sessions. Mark unobserved intervals and unavailable history explicitly.
+once per finding. It stays active through that sequence; a build, commit or routine
+checkpoint neither ends observation nor resets its open questions about coordinator
+decisions. End its active turn on actual parent pause/end or runtime interruption.
+On resume, retain the worker if usable; otherwise restore the checkpoint and unresolved
+comparisons in a new auditor. Mark unobserved intervals and unavailable history.
 
 ## Run the adapter without replaying raw history
 
@@ -73,9 +74,15 @@ boundary is reached, while rechecking mutable turns. Item IDs alone are insuffic
 an active item may change content or status without a new ID. Native task status is
 an object; do not confuse a completed turn with a permanently completed task.
 
-The helper compares fingerprints, emits bounded metadata and agent-message excerpts,
-and withholds command arguments, paths, user text, tool outputs and reasoning by
-default. It records schema/access errors and incomplete history as gaps. Drain pending
+The helper compares fingerprints and emits bounded metadata and agent-message excerpts.
+Worker interactions, collaboration and compaction must remain visible as safe event
+metadata so the auditor can notice delegation, intervention and context changes.
+Focused evidence for these events returns metadata only; prompts, message bodies,
+paths, command arguments and reasoning stay excluded. Use a targeted authorised native
+read if the audit question requires information the helper cannot expose. Event presence
+alone does not establish what an assignment said; record any consequential coverage gap.
+Ordinary tool outputs are retrieved only through focused evidence, not routine polling.
+It records schema/access errors and incomplete history as gaps. Drain pending
 changes and resume reported backlog; neither output limits nor a cache restart may
 silently turn unreported items into observed evidence. Restored pending items may contain only
 metadata; request an excerpt with `evidence()` only when its content will answer an audit
@@ -94,6 +101,10 @@ Use a focused evidence read when that uncertainty could change an audit conclusi
 durable. If needed, save it to an authorised temporary location outside all checkouts
 and installed skills. It must contain no raw transcript, excerpts or tool outputs.
 Discarding that cache may require bounded rereading; report any unrecovered gap.
+When upgrading from a helper that suppressed operational events, use a fresh cache
+from the retained delivery boundary: old fingerprints do not establish that those
+events were exposed. Carry pending observations and unresolved questions forward,
+and report any history that cannot be recovered.
 
 The coordinator persists the compact durable checkpoint in the project's existing
 progress owner: skill revision (installed `REVISION`), native task/turn/item boundary,

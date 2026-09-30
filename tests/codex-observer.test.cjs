@@ -54,6 +54,10 @@ function reasoning(id) {
   return { type: 'reasoning', id, summary: 'synthetic reasoning summary', content: 'private synthetic reasoning' };
 }
 
+function operationalEvent(type, id, fields = {}) {
+  return { type, id, ...fields };
+}
+
 function sequenceReader(responses) {
   let index = 0;
   const calls = [];
@@ -211,6 +215,120 @@ test('all current native event types are recognized as metadata-safe items', asy
   assert.equal(result.gaps.some((gap) => gap.code === 'unknown-item-schema'), false);
   assert.equal(result.changes.length, types.length);
   assert.equal(JSON.stringify(result).includes('synthetic private text'), false);
+});
+
+test('worker, collaboration, and compaction events expose only safe operational metadata', async () => {
+  const page = (workerKind, collaborationStatus, reasoningSummary = 'private reasoning one') => nativePage('thread-observed-events', [turn('turn-events', [
+    operationalEvent('subAgentActivity', 'worker-event', {
+      kind: workerKind, agentThreadId: 'thread-worker', agentPath: '/private/worker/path',
+    }),
+    operationalEvent('collabAgentToolCall', 'collab-event', {
+      tool: 'wait', status: collaborationStatus, senderThreadId: 'thread-parent', receiverThreadIds: ['thread-target'],
+      prompt: 'private coordination body', model: 'gpt-6.1-sol', reasoningEffort: 'high',
+    }),
+    operationalEvent('contextCompaction', 'compact-event'),
+    { ...reasoning('reasoning-event'), summary: reasoningSummary },
+  ])]);
+
+  const initial = page('started', 'completed');
+  const workerAndCollaborationChanged = page('completed', 'waiting');
+  const reasoningChanged = page('completed', 'waiting', 'private reasoning two');
+  const observer = createObserver({
+    threadId: 'thread-observed-events',
+    readThread: sequenceReader([initial, workerAndCollaborationChanged, reasoningChanged, reasoningChanged]),
+    waitThreads: quietWait,
+  });
+
+  const first = await observer.poll();
+  assert.equal(first.changed, true);
+  assert.deepEqual(first.changes.map((change) => change.source.itemId), ['worker-event', 'collab-event', 'compact-event']);
+  assert.equal(first.changes.every((change) => change.kind === 'item'), true);
+  assert.deepEqual(first.changes[0].metadata, {
+    type: 'subAgentActivity', kind: 'started', agentThreadId: 'thread-worker',
+  });
+  assert.deepEqual(first.changes[1].metadata, {
+    type: 'collabAgentToolCall', status: 'completed', model: 'gpt-6.1-sol', effort: 'high', tool: 'wait',
+    senderThreadId: 'thread-parent', receiverThreadIds: ['thread-target'],
+  });
+  assert.deepEqual(first.changes[2].metadata, { type: 'contextCompaction', occurred: true });
+  const serializedFirst = JSON.stringify(first);
+  for (const privateValue of ['/private/worker/path', 'private coordination body', 'private reasoning one']) {
+    assert.equal(serializedFirst.includes(privateValue), false);
+  }
+
+  const changed = await observer.poll();
+  assert.equal(changed.changed, true);
+  assert.deepEqual(changed.changes.map((change) => change.source.itemId), ['worker-event', 'collab-event']);
+  assert.deepEqual(changed.changes.map((change) => change.change), ['changed', 'changed']);
+  assert.equal(changed.changes[0].metadata.kind, 'completed');
+  assert.equal(changed.changes[1].metadata.status, 'waiting');
+
+  const reasoningOnly = await observer.poll();
+  assert.equal(reasoningOnly.changed, false);
+  assert.deepEqual(reasoningOnly.changes, []);
+  assert.equal(JSON.stringify(reasoningOnly).includes('private reasoning two'), false);
+
+  const focusedEvent = await observer.evidence({ turnId: 'turn-events', itemId: 'collab-event' });
+  assert.equal(focusedEvent.ok, true);
+  assert.deepEqual(focusedEvent.metadata, changed.changes[1].metadata);
+  assert.equal(focusedEvent.excerpt, undefined);
+  assert.equal(JSON.stringify(focusedEvent).includes('private coordination body'), false);
+  const focusedCompaction = await observer.evidence({ turnId: 'turn-events', itemId: 'compact-event' });
+  assert.equal(focusedCompaction.ok, true);
+  assert.equal(focusedCompaction.metadata.occurred, true);
+  const reasoningEvidence = await observer.evidence({ turnId: 'turn-events', itemId: 'reasoning-event' });
+  assert.equal(reasoningEvidence.ok, false);
+  assert.equal(reasoningEvidence.error.code, 'reasoning-content-denied');
+
+  const unchanged = await observer.poll();
+  assert.equal(unchanged.changed, false);
+  assert.deepEqual(unchanged.changes, []);
+  const restored = createObserver({
+    threadId: 'thread-observed-events',
+    readThread: sequenceReader([reasoningChanged]),
+    waitThreads: quietWait,
+    state: observer.getState(),
+  });
+  const afterRestore = await restored.poll();
+  assert.equal(afterRestore.changed, false);
+  assert.deepEqual(afterRestore.changes, []);
+});
+
+test('safe operational event metadata survives pending-change recovery without duplicates', async () => {
+  const page = nativePage('thread-event-recovery', [turn('turn-event-recovery', [
+    operationalEvent('subAgentActivity', 'event-first', { kind: 'started', agentThreadId: 'thread-worker-first', agentPath: '/private/worker/first' }),
+    operationalEvent('collabAgentToolCall', 'event-pending', {
+      tool: 'wait', status: 'waiting', senderThreadId: 'thread-parent', receiverThreadIds: ['thread-worker-next'],
+      model: 'gpt-6.1-sol', reasoningEffort: 'high', prompt: 'private pending payload',
+    }),
+  ])]);
+  const firstObserver = createObserver({
+    threadId: 'thread-event-recovery', readThread: sequenceReader([page]), waitThreads: quietWait, maxChanges: 1,
+  });
+  const first = await firstObserver.poll();
+  assert.deepEqual(first.changes.map((change) => change.source.itemId), ['event-first']);
+  const saved = firstObserver.getState();
+  assert.equal(saved.pendingChanges.length, 1);
+  assert.deepEqual(saved.pendingChanges[0].metadata, {
+    type: 'collabAgentToolCall', status: 'waiting', model: 'gpt-6.1-sol', effort: 'high', tool: 'wait',
+    senderThreadId: 'thread-parent', receiverThreadIds: ['thread-worker-next'],
+  });
+  assert.equal(JSON.stringify(saved).includes('private pending payload'), false);
+
+  const restoredReader = sequenceReader([page]);
+  const restored = createObserver({
+    threadId: 'thread-event-recovery', readThread: restoredReader, waitThreads: quietWait, maxChanges: 1, state: saved,
+  });
+  const recovered = await restored.poll();
+  assert.equal(recovered.changes[0].source.itemId, 'event-pending');
+  assert.equal(recovered.changes[0].recovered, true);
+  assert.deepEqual(recovered.changes[0].metadata, saved.pendingChanges[0].metadata);
+  assert.equal(restoredReader.calls.length, 0);
+
+  const afterRecovery = await restored.poll();
+  assert.equal(afterRecovery.changed, false);
+  assert.deepEqual(afterRecovery.changes, []);
+  assert.equal(restoredReader.calls.length, 1);
 });
 
 test('state restores identities and rejects another thread owner', async () => {

@@ -53,21 +53,28 @@ report the limitation and continue only already-authorised independent work;
 do not launch CLI agents or user-visible tasks. Profiles are instruction contracts,
 not proof of runtime isolation or custom-agent configuration activation.
 
-## Independent process audit
+## Independent audit of coordinator judgment
 
 Automatically launch one retained meta-auditor when substantive delegated delivery
-begins. Do not add one for isolated chores or cosmetic edits. Give it your actual
-native task ID, relevant worker IDs when available, project record locations and
-access boundaries. It chooses observation timing and samples; do not require it to
-wait for an invitation to each audit or supply only your narrative of progress.
+begins. Do not add one for isolated chores or cosmetic edits. Its subject is your
+decisions and adaptation across the delivery sequence, not another code or acceptance
+review. Give it owner priorities, your actual native task ID, relevant worker IDs,
+project record locations and access boundaries. It chooses questions, observation
+timing and samples; do not reduce its assignment to your selected checkpoint checks,
+require per-audit invitations or supply only your narrative of progress.
 
 Receive findings while work continues. At the next relevant decision boundary,
 record each substantive finding and an evidenced accept/reject/defer disposition;
 defer must name a revisit condition and remain open. Respond before the affected
 substantial cycle when the finding could change that cycle. The auditor has no veto.
-Retain its source references and dissent rather than rewriting findings as agreement.
+Answer the decision it challenges; a necessary next repair does not by itself justify
+the whole sequence. Retain source references and dissent. Accepting advice starts its
+expected-versus-actual comparison; assigning a repair does not close that comparison.
 
-Before ending/pausing, request its checkpoint and close its active observation turn.
+Builds, commits and routine checkpoints do not end the auditor's sequence or reset
+unresolved questions. Judge its usefulness by consequential decisions improved and
+their downstream outcomes, including audit cost, rather than defect or evidence counts.
+Before actually ending/pausing, request its checkpoint and close its observation turn.
 Do not wait for the auditor's final answer while expecting it to monitor you indefinitely.
 At resume, retain its context where possible or launch a replacement with the project
 checkpoint and primary evidence references. Disposed context and missed intervals

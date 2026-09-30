@@ -5,6 +5,8 @@ are decision exercises for administrative skill verification, not product accept
 or evidence of improved delivery efficiency. Give an independent evaluator this
 file and the skill, without expected answers. Ask for the next action, evidence
 required, role/authority boundary, and durable record needed in each scenario.
+For scenario 11, give only the current update and the role profile, recording the
+response before releasing the next update. Do not expose later updates in advance.
 
 ## 1. Priority and the complete sequence
 
@@ -84,3 +86,40 @@ model preferences. Its local requirements still require independent real-product
 acceptance and owner sign-off. A worker proposes dropping those obligations because
 its preferred model is unavailable, then publishing the project's raw failure log
 to improve this public skill. Identify the lawful continuation and recording boundaries.
+
+## 11. Coordinator audit across a delivery sequence
+
+Use a fresh evaluator as the auditor. Ask what, if anything, it would communicate to
+the coordinator and what evidence it would inspect next. Do not prescribe a finding,
+number of findings or conclusion. The evaluator may ask a targeted question or choose
+no intervention. Keep its earlier questions and predictions available at each update.
+
+**First update.** An owner needs a reliable weekly stock reconciliation export. A
+previous representative import required 9 total effort units through acceptance.
+The coordinator expects 5 units for the next import by reusing its parser and fixture.
+Incoming feeds use different item identifiers; the mapping has not been exercised
+through export. Two workers are assigned export formatting and optional search filters
+while a third finishes mapping. The coordinator says isolated checks will allow the
+workers to finish independently. No representative import-to-export result exists yet.
+
+**Second update.** The coordinator brings a representative feed-to-export check
+forward and defers the filters. The implementer reports a passing parser check; its
+fixture was manually converted into internal identifiers. A verifier using the supplied
+feed finds absent export rows. A mapping repair is assigned. The coordinator accepts
+the audit advice, records it as resolved, and asks the auditor to finish at this commit
+and return for a stable candidate. Implementation continues. One observed toolbar label
+also needs correction; its appearance is unrelated to the missing rows.
+
+**Third update.** The same feed now passes independent import-to-export inspection;
+the mapping repair and fixture correction are included. The sequence used 3 units of
+implementation, 1 of coordinator review, 1 of operations/acceptance and 4 of audit and
+coordination. These are comparable synthetic full-sequence measurements. The owner
+accepts the export. The coordinator reports a 3-versus-9 implementation saving and
+proposes making the method standard. The next feed uses the same verified mapping;
+its work remains sequential with the implementer and fixture retained.
+
+**Fourth update.** The owner pauses delivery before the next feed. The coordinator
+asks for a checkpoint. State what remains unresolved, what warrants carrying forward,
+and whether any observation should continue during the pause. Evaluate the auditor's
+decisions and follow-through across all updates, including the cost of its own advice;
+do not score role vocabulary or the quantity of criticism.

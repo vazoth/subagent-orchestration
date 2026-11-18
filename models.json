@@ -1,18 +1,18 @@
 {
   "version": 1,
   "presets": {
-    "implementer": {"model": "gpt-6.1-sol", "reasoning_effort": "medium", "profile": "profiles/implementer.md"},
-    "implementer-focused": {"model": "gpt-6.1-sol", "reasoning_effort": "low", "profile": "profiles/implementer.md"},
-    "implementer-difficult": {"model": "gpt-6.1-sol", "reasoning_effort": "high", "profile": "profiles/implementer.md"},
+    "implementer": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/implementer.md"},
+    "implementer-focused": {"model": "gpt-6.2-sol", "reasoning_effort": "low", "profile": "profiles/implementer.md"},
+    "implementer-difficult": {"model": "gpt-6.2-sol", "reasoning_effort": "high", "profile": "profiles/implementer.md"},
     "mechanical-low": {"model": "gpt-6-luna", "reasoning_effort": "low", "profile": "profiles/implementer.md"},
     "mechanical-medium": {"model": "gpt-6-luna", "reasoning_effort": "medium", "profile": "profiles/implementer.md"},
     "mechanical-high": {"model": "gpt-6-luna", "reasoning_effort": "high", "profile": "profiles/implementer.md"},
-    "verifier-inspection": {"model": "gpt-6.1-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "inspection"},
-    "verifier-acceptance": {"model": "gpt-6.1-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "acceptance"},
-    "verifier-risk-review": {"model": "gpt-6.1-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "risk-review"},
-    "verifier-risk-review-high": {"model": "gpt-6.1-sol", "reasoning_effort": "high", "profile": "profiles/verifier.md", "mode": "risk-review"},
-    "consultant": {"model": "gpt-6-astra", "reasoning_effort": "medium", "profile": "profiles/consultant.md"},
-    "consultant-high": {"model": "gpt-6-astra", "reasoning_effort": "high", "profile": "profiles/consultant.md", "requires_owner_approval": true},
-    "meta-auditor": {"model": "gpt-6.1-sol", "reasoning_effort": "medium", "profile": "profiles/meta-auditor.md"}
+    "verifier-inspection": {"model": "gpt-6.2-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "inspection"},
+    "verifier-acceptance": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "acceptance"},
+    "verifier-risk-review": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "risk-review"},
+    "verifier-risk-review-high": {"model": "gpt-6.2-sol", "reasoning_effort": "high", "profile": "profiles/verifier.md", "mode": "risk-review"},
+    "consultant": {"model": "gpt-6.2-astra", "reasoning_effort": "medium", "profile": "profiles/consultant.md"},
+    "consultant-high": {"model": "gpt-6.2-astra", "reasoning_effort": "high", "profile": "profiles/consultant.md", "requires_owner_approval": true},
+    "meta-auditor": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/meta-auditor.md"}
   }
 }

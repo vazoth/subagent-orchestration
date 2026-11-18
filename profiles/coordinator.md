@@ -43,7 +43,7 @@ better value; any routing experiment includes handoff, review and repair costs.
 
 Choose by the assignment's judgment and verification demands:
 
-- `implementer` (GPT-6.1 Sol Medium) is the general implementation default.
+- `implementer` (GPT-6.2 Sol Medium) is the general implementation default.
   Use `implementer-focused` (Low) for tightly scoped work with an understood approach,
   and `implementer-difficult` (High) for difficult debugging or interacting constraints.
 - `mechanical-low`, `mechanical-medium` and `mechanical-high` use GPT-6 Luna for
@@ -53,7 +53,7 @@ Choose by the assignment's judgment and verification demands:
 - Inspection uses Sol Low; independent product acceptance and coordinator auditing
   use Sol Medium. Exceptional risk review uses Sol Medium, or the High preset for
   a particularly difficult named question. This adds no routine review role.
-- Consultation uses Astra Medium. Astra High retains its owner-approval requirement.
+- Consultation uses GPT-6.2 Astra Medium. Astra High retains its owner-approval requirement.
 
 Start difficult work with the suitable model and effort; do not require a cheaper
 attempt to fail first. Per-token prices omit differences in reasoning length, tool

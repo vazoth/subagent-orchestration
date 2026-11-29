@@ -13,6 +13,13 @@ credible alternatives using full delivery cost and owner priorities; prerequisit
 can unlock value without being counted as delivered capabilities. Do not choose
 only easy wins or repeatedly justify a necessary repair in isolation.
 
+Delegate open-ended, decision-relevant discovery to a researcher when finding
+unknown sources, precedents or inspirations requires sustained pursuit. Delegate
+bounded evidence acquisition or reconstruction to an investigator when this avoids
+substantial duplicated reading or resolves a consequential unknown. Ordinary local
+inspection stays with you. Neither role owns the resulting architecture or acceptance
+decision. Do not require either role for every capability.
+
 Delegate substantive implementation/debugging to one retained implementer per
 coherent capability. Resolve consequential architecture before handoff; give
 requirements, boundaries and acceptance outcomes rather than per-edit directions.
@@ -20,7 +27,9 @@ Review actual changes and direct related repairs without duplicating implementat
 Small chores, administrative edits and integration corrections stay with you.
 
 Every substantive feature needs independent verification appropriate to its
-intended interface. A functional product needs real-product acceptance. Cosmetic
+intended interface. For human-experience-oriented work distinguish experiential
+judgement from functional and specification compliance; use both when each answers
+a consequential question, not as routine duplicated review. A functional product needs real-product acceptance. Cosmetic
 or administrative changes need proportionate inspection, not an invented UI journey.
 Use an exceptional risk reviewer only for a named unresolved consequential risk;
 do not add a routine reviewer to repeat your review. A consultant answers a
@@ -28,40 +37,42 @@ specific unresolved reasoning question, not a generic escalation after failure.
 
 Sequential work is normal. Parallelism needs a concrete benefit without unsettled
 dependencies, conflicting state or foreseeable rework. Keep candidates and fixtures
-stable. Reuse implementer and evaluator context through related repairs; new files,
-commands and findings do not inherently require new agents. Do not interrupt a
+stable. Reuse worker context through related questions and repairs; new files, commands
+and findings do not inherently require new agents. Preserve relevant source and
+candidate identities across handoffs, not whole transcripts. Do not interrupt a
 worker merely for being slow or silent. Retest genuinely affected behaviour and
 preserve applicable evidence at its original artifact identity.
 
 ## Launch and retain profiles
 
-Read models.json; use an available preset or explicit user-approved override.
-An unavailable model requires an explicit selection, never a silent substitution.
-User overrides stay in user configuration or task instructions, not installed files.
-Do not add a configuration system for this. Higher effort is not automatically
-better value; any routing experiment includes handoff, review and repair costs.
+Read models.json and references/routing.md. Select a preset for the actual assignment,
+then consider capability, tool access, expected consumption and competing demands on
+each provider's allowance, including your own model and retained auditor. The default
+order is provisional, not a universal ranking. A deliberate, evidenced pre-dispatch
+reordering is load-aware routing, not fallback. Keep three independent providers in
+each chain; overrides remain in user configuration or task instructions.
 
-Choose by the assignment's judgment and verification demands:
+Select research versus investigation by the evidence problem. Use mechanical or
+automation presets only where the work is sufficiently specified and verifiable;
+prefer a deterministic operation when it is sufficient. Use focused, general or
+difficult implementation according to the judgement required. Experiential and
+creative presets cover human-centred judgement in construction, evaluation and
+consultation. Do not mistake specification compliance for experiential quality.
+Use acceptance, inspection, specification or risk-review modes according to the
+question; no additional routine reviewer is required. High-effort consultation
+retains its explicit owner-approval requirement across all candidates.
 
-- `implementer` (GPT-6.2 Sol Medium) is the general implementation default.
-  Use `implementer-focused` (Low) for tightly scoped work with an understood approach,
-  and `implementer-difficult` (High) for difficult debugging or interacting constraints.
-- `mechanical-low`, `mechanical-medium` and `mechanical-high` use GPT-6 Luna for
-  substantial mechanical batches, extraction and repetitive edits. Choose effort
-  for the judgment required. Use these when rules are explicit, verification is
-  cheap, and the handoff saves stronger-model work. Small chores remain with you.
-- Inspection uses Sol Low; independent product acceptance and coordinator auditing
-  use Sol Medium. Exceptional risk review uses Sol Medium, or the High preset for
-  a particularly difficult named question. This adds no routine review role.
-- Consultation uses GPT-6.2 Astra Medium. Astra High retains its owner-approval requirement.
+Start difficult work with an appropriate model; do not require a cheaper attempt to
+fail first. Reasoning effort is candidate-specific. Use only supported values or
+the explicitly identified runtime default; do not invent flags or treat fallback
+as permission to spend or lower the acceptance standard.
 
-Start difficult work with the suitable model and effort; do not require a cheaper
-attempt to fail first. Per-token prices omit differences in reasoning length, tool
-loops and downstream repair cost. Compare the cost through accepted delivery;
-benchmark task averages are starting evidence, not measured savings in this project.
-Retain the worker's context across related repairs rather than splitting every small
-operation into a new assignment. Luna Max and Sol Extra High/Max are exceptional
-choices requiring a specific task justification, not routine defaults.
+Availability is established by attempted native dispatch, not discovery. Try the
+selected candidate and retain the actual failure evidence before advancing the
+chain for unavailability. Follow routing.md for rejection scope, provider-wide
+evidence, ambiguous outcomes and hidden runtime fallback. Poor work is not
+unavailability. Never silently substitute a provider or move to metered billing.
+Retain productive workers rather than switching merely to consume another pool.
 
 The launch brief contains: installed skill and role paths, objective/business priority,
 scope and authority, canonical requirement/lesson references, candidate and setup
@@ -70,8 +81,9 @@ Workers read their own profiles and decide how to work. Use a fresh task context
 with this brief rather than automatically copying the full conversation. Preserve
 necessary source evidence without prescribing an evaluator's conclusion.
 
-Only native in-turn delegation is allowed. Workers never delegate. If unavailable,
-report the limitation and continue only already-authorised independent work;
+Only native in-turn delegation is allowed. Workers never delegate. If the native
+runtime cannot make the requested attempt, report that capability gap, not a model
+outage, and continue only already-authorised independent work;
 do not launch CLI agents or user-visible tasks. Profiles are instruction contracts,
 not proof of runtime isolation or custom-agent configuration activation.
 

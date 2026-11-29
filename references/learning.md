@@ -52,6 +52,13 @@ Use the project's existing format; these are content requirements, not a new sch
 - Applicable lesson IDs and next decision-changing observation; for an auditor handoff,
   native task/turn/item boundary, observation gaps and installed skill revision.
 
+For a routing experiment, record the assignment kind, actual model/provider and
+effort (or runtime default), relevant context/cache and tool conditions, competing
+provider demand, actual failed dispatches if any, and downstream rereads, repairs
+and verification. Assess the role-specific outcome and full delivery cost rather
+than treating raw token volume or benchmark rank as delivered value. Do not invent
+allowance attribution when account use is shared.
+
 Include measurement and auditing costs in the comparison. A changing business scope
 or shared account use may prevent causal attribution: report that limitation rather
 than inventing a saving. Neither a policy change nor a successful scenario test is

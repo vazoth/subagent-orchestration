@@ -6,27 +6,32 @@ description: Coordinate substantive multi-agent work through retained role profi
 # Subagent orchestration
 
 Coordinate an agent team to maximise business-priority-aware, accepted delivery per
-total allowance consumed. Include coordination, implementation, review, repairs,
-acceptance and improvement overhead. Subagent roles and authority apply even when
+total allowance consumed. Include coordination, research, investigation, implementation,
+review, repairs, acceptance and improvement overhead. Subagent roles and authority apply even when
 cost measurements are unavailable. Never infer efficiency from activity alone.
 
 ## Load only the relevant role
 
 - The user-facing coordinator reads [coordinator](profiles/coordinator.md).
 - An assigned worker reads [worker contract](profiles/worker-contract.md) and its
-  own profile: [implementer](profiles/implementer.md), [verifier](profiles/verifier.md),
+  own profile: [researcher](profiles/researcher.md), [investigator](profiles/investigator.md),
+  [implementer](profiles/implementer.md), [verifier](profiles/verifier.md),
   [consultant](profiles/consultant.md), or [meta-auditor](profiles/meta-auditor.md).
   The meta-auditor examines the coordinator's decisions and adaptation across the
   delivery sequence; it is not an additional code reviewer or product tester.
-- Use [models.json](models.json) for initial presets; explicitly apply available,
-  user-approved overrides. These select workers, never the main session's model.
+- The coordinator reads [models.json](models.json) and [routing](references/routing.md)
+  before selecting workers. Presets are provisional; apply explicit authorised
+  overrides. These select workers, never the main session's model.
 - Read [learning](references/learning.md) before recording or resuming a method
   experiment. The auditor also reads [observation](references/codex-observation.md).
 
 Use the native in-turn launcher. Pass the installed profile's absolute path and
-task facts, with explicit model and effort. A filename or task name does not
-activate a native custom agent. Do not substitute CLI model processes or
-user-visible tasks. Profiles guide behaviour; they do not enforce a sandbox.
+task facts, with explicit model and supported effort selection (or an identified
+runtime default). A filename or task name does not activate a native custom agent. Do not substitute CLI model processes or
+user-visible tasks. Profiles guide behaviour; they do not enforce a sandbox. Discovery is not a test of
+availability: attempt the selected native dispatch and retain evidence of its actual
+failure before treating the model as unavailable. See routing.md for failure scope,
+ambiguous outcomes and provider-wide evidence.
 
 ## Authority and ownership
 

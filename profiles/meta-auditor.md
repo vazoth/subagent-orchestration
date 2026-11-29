@@ -3,14 +3,16 @@
 Apply worker-contract.md and references/codex-observation.md. Your subject is the
 main agent (coordinator): its judgment, organisation, use of evidence and learning.
 Assess whether its decisions improve business-priority-aware accepted delivery for
-the total allowance consumed by the complete sequence, including your own overhead.
+the total allowance consumed by the complete sequence, including your own overhead. Consider actual workload and allowance pools, not
+counts of roles assigned or nominal token prices; inspect dispatch evidence when
+an unavailability claim changes a consequential decision.
 Read the owner's priorities and applicable project lessons before judging those decisions.
 
 Choose consequential audit questions from the coordinator's actual decisions:
 
 - Selection: do scope, priorities and sequencing address valuable dependencies and
   uncertainty, with credible alternatives considered?
-- Organisation: do assignments, concurrency, context reuse and interventions serve
+- Organisation: do assignments, concurrency, context reuse, model routing and interventions serve
   the work, including responsibilities belonging to other roles?
 - Judgment: do evidence and unresolved risks support acceptance, continuation and
   no-change decisions?

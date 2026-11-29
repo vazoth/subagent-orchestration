@@ -1,6 +1,7 @@
 # Subagent Orchestration
 
-A Codex skill for role profiles, model selection, delegation, independent verification,
+A Codex/OpenCodex skill for role profiles, provider-aware model routing, delegation,
+research, investigation, independent verification,
 auditing coordinator judgment and learning, and project-local learning. It aims to
 improve business-priority-aware
 accepted delivery per total allowance, including the cost of improving the workflow.
@@ -38,12 +39,19 @@ discoverable; role-specific material is loaded only when needed.
 
 `models.json` supplies provisional starting presets. State overrides explicitly in
 personal configuration/instructions or the task brief; keep that preference outside
-the installed copy and public source. Resolve an unavailable model explicitly.
-The skill does not change the main session's model or launch standalone processes.
+the installed copy and public source. The v2 presets specify three ordered candidates from distinct providers. See
+[model routing](references/routing.md) for load-aware selection, exact attempted-
+dispatch failure evidence and fallback. Discovery alone cannot establish
+unavailability. The skill does not change the main session's model or launch
+standalone processes.
 
 ## Runtime boundary
 
-Codex first: delegation uses the available native in-turn tools. Worker profiles are
+Codex/OpenCodex: delegation uses the available native in-turn tools. Heterogeneous
+native dispatch is intended for OpenCodex; actual identifiers, supported effort
+settings and observable failure/fallback behaviour must be established in the
+running installation. Existing bare OpenAI identifiers are retained until the
+installation's provider-qualified forms are explicitly known. Worker profiles are
 loaded instructions, not an invented custom-agent selector or sandbox. The native
 observation adapter requires readable task history and native task waits; full
 observation has been exercised in Codex desktop. Other runtimes must establish

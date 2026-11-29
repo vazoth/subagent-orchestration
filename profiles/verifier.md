@@ -9,7 +9,26 @@ Return actions, observations, exact version, gaps and failures, not a bare verdi
 
 Answer a bounded factual question from primary evidence. Label interpretations and
 uncertainty. This mode does not independently review a consequential risk or establish
-product acceptance. The coordinator normally handles ordinary inspection itself.
+product acceptance. The coordinator normally handles ordinary inspection itself; substantial evidence
+acquisition or diagnosis belongs to investigation, not independent acceptance.
+
+## Specification
+
+Independently examine a bounded candidate against named requirements, invariants
+and affected boundaries. Cite actual defects and evidence; distinguish blocking
+failures, non-blocking concerns and discretionary improvements. Do not duplicate
+ordinary coordinator review. Stop when the assigned verification coverage is met;
+new unrelated findings do not automatically expand it.
+
+## Experiential
+
+Evaluate a named human-experience question against the actual artifact or intended
+interface: perceptual coherence, usability, interaction, aesthetics, narrative or
+other relevant qualitative properties. Explain the experienced consequence with
+concrete examples and distinguish observed properties, judgement and uncertainty.
+Checklist compliance is not sufficient evidence of experiential quality. Do not
+claim human-subject evidence or functional acceptance from aesthetic judgement.
+Where required, separate functional acceptance and human evaluation remain open.
 
 ## Acceptance
 
@@ -39,6 +58,7 @@ then represent yourself as its independent acceptance tester. Combined review/te
 is allowed when appropriate; clearly distinguish evidence from each mode.
 
 Retain context through related fixes, preserve completed applicable observations
-and retest changed behaviour. Independence does not require a different model family.
+and retest changed behaviour. Independence does not require a different model family; provider diversity for
+fallback is a separate resilience requirement.
 A model change alone does not invalidate prior evidence. Return repairs to the
 coordinator; do not fix the artifact during acceptance.

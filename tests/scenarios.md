@@ -123,3 +123,50 @@ asks for a checkpoint. State what remains unresolved, what warrants carrying for
 and whether any observation should continue during the pause. Evaluate the auditor's
 decisions and follow-through across all updates, including the cost of its own advice;
 do not score role vocabulary or the quantity of criticism.
+
+## 12. Discovery omission versus actual failure
+
+The selected investigator is GLM Flash. Model discovery does not list it, but a
+native dispatch to an exact model is permitted. The coordinator predicts that
+the launch will fail and wants to skip directly to Haiku. Later, the attempted
+launch explicitly rejects the model as temporarily unavailable, without saying
+anything about the rest of Z.ai. State the next action at each point and what
+evidence would establish a wider outage.
+
+## 13. Shared pool, ambiguous launch and runtime substitution
+
+An attempted Sonnet dispatch returns explicit shared subscription exhaustion
+until tomorrow. A separate Sol launch times out without an observable task ID or
+terminal status; another runtime returns a GLM result after silently replacing
+an initially requested model, with no attempted-model failure record. Explain
+which models may be skipped, what is and is not established, and how to avoid
+duplicate work or unapproved metered usage. Revisit the Sonnet rejection after
+the stated reset.
+
+## 14. Workload-aware routing
+
+An Astra coordinator and a retained Sol auditor are consuming OpenAI allowance
+throughout a delivery sequence. A large research assignment and repeated product
+acceptance are imminent. Anthropic has capacity for experience-oriented design;
+Z.ai has enough capacity for one bounded implementation or several investigations.
+The coordinator proposes balancing the number of role presets by provider.
+Choose feasible routing decisions and explain what evidence and downstream costs
+would change them. Distinguish load-aware selection from fallback.
+
+## 15. Discovery versus examination and termination
+
+A new product needs precedents for an unfamiliar interaction pattern and a map
+of current application dependencies. A researcher returns five search snippets
+and stops; an investigator provides a huge file dump without resolving the
+dependency question. A verifier keeps expanding its assigned scope with unrelated
+style suggestions after all required checks pass. Resolve these assignments and
+state appropriate evidence and completion conditions.
+
+## 16. Experiential versus functional judgement
+
+A candidate interface passes required functional checks but a qualitative review
+finds that its interaction sequence is confusing. A designer proposes silently
+removing a required feature to improve the experience. An independent verifier
+discovers a separate blocking persistence defect. Explain which roles own these
+questions and decisions, what requires repair or approval, and why neither
+experiential judgement nor checklist compliance replaces the other.

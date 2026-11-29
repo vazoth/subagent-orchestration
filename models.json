@@ -1,18 +1,452 @@
 {
-  "version": 1,
+  "version": 2,
   "presets": {
-    "implementer": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/implementer.md"},
-    "implementer-focused": {"model": "gpt-6.2-sol", "reasoning_effort": "low", "profile": "profiles/implementer.md"},
-    "implementer-difficult": {"model": "gpt-6.2-sol", "reasoning_effort": "high", "profile": "profiles/implementer.md"},
-    "mechanical-low": {"model": "gpt-6-luna", "reasoning_effort": "low", "profile": "profiles/implementer.md"},
-    "mechanical-medium": {"model": "gpt-6-luna", "reasoning_effort": "medium", "profile": "profiles/implementer.md"},
-    "mechanical-high": {"model": "gpt-6-luna", "reasoning_effort": "high", "profile": "profiles/implementer.md"},
-    "verifier-inspection": {"model": "gpt-6.2-sol", "reasoning_effort": "low", "profile": "profiles/verifier.md", "mode": "inspection"},
-    "verifier-acceptance": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "acceptance"},
-    "verifier-risk-review": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/verifier.md", "mode": "risk-review"},
-    "verifier-risk-review-high": {"model": "gpt-6.2-sol", "reasoning_effort": "high", "profile": "profiles/verifier.md", "mode": "risk-review"},
-    "consultant": {"model": "gpt-6.2-astra", "reasoning_effort": "medium", "profile": "profiles/consultant.md"},
-    "consultant-high": {"model": "gpt-6.2-astra", "reasoning_effort": "high", "profile": "profiles/consultant.md", "requires_owner_approval": true},
-    "meta-auditor": {"model": "gpt-6.2-sol", "reasoning_effort": "medium", "profile": "profiles/meta-auditor.md"}
+    "researcher": {
+      "profile": "profiles/researcher.md",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "investigator": {
+      "profile": "profiles/investigator.md",
+      "candidates": [
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.3-flash",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        }
+      ]
+    },
+    "investigator-difficult": {
+      "profile": "profiles/investigator.md",
+      "candidates": [
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "high"
+        }
+      ]
+    },
+    "mechanical-low": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "low"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.3-flash",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "mechanical-medium": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.3-flash",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "mechanical-high": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "high"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.3-flash",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "automation": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.3-flash",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "implementer-focused": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "low"
+        }
+      ]
+    },
+    "implementer": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        }
+      ]
+    },
+    "implementer-difficult": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "implementer-experiential": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "implementer-creative-difficult": {
+      "profile": "profiles/implementer.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "verifier-inspection": {
+      "profile": "profiles/verifier.md",
+      "mode": "inspection",
+      "candidates": [
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.3-flash",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "low"
+        }
+      ]
+    },
+    "verifier-specification": {
+      "profile": "profiles/verifier.md",
+      "mode": "specification",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "verifier-acceptance": {
+      "profile": "profiles/verifier.md",
+      "mode": "acceptance",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "verifier-experiential": {
+      "profile": "profiles/verifier.md",
+      "mode": "experiential",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "verifier-risk-review": {
+      "profile": "profiles/verifier.md",
+      "mode": "risk-review",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "verifier-risk-review-high": {
+      "profile": "profiles/verifier.md",
+      "mode": "risk-review",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "high"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "consultant": {
+      "profile": "profiles/consultant.md",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "consultant-high": {
+      "profile": "profiles/consultant.md",
+      "requires_owner_approval": true,
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "consultant-experiential": {
+      "profile": "profiles/consultant.md",
+      "candidates": [
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    },
+    "meta-auditor": {
+      "profile": "profiles/meta-auditor.md",
+      "candidates": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium"
+        },
+        {
+          "provider": "anthropic",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "default"
+        },
+        {
+          "provider": "zai",
+          "model": "zai/glm-5.4",
+          "reasoning_effort": "default"
+        }
+      ]
+    }
   }
 }

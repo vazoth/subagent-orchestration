@@ -69,10 +69,10 @@ consequential choice.
 5. Use the entry's effort. You may choose another effort the runtime supports for
    the same model when the assignment clearly needs more or less judgment than its
    type assumes; record why. An assignment type marked `requires_owner_approval`
-   must have the owner's approval of the specific question before launch. An
-   effort change must not give another assignment type that type's settings
-   without the same approval. While approval is pending, you may put the question
-   to an assignment type that needs no approval, at its listed settings.
+   must have the owner's approval of the specific question before launch. While
+   that approval is pending or refused, you must not raise the effort of any
+   assignment on the same question; you may put the question to an assignment type
+   that needs no approval, at its listed effort.
 6. Write the brief.
 7. Launch the worker with the runtime's native in-turn launcher, passing the role
    file's absolute path, the brief, the model and the effort. Record the worker in

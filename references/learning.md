@@ -13,9 +13,11 @@ these owners; this skill does not require or replace them.
 If no owner map or index exists, use targeted filename/content searches for the
 project's instructions, runbooks, decision/ADR files, lessons and active progress.
 Inspect likely owners before concluding that none exists; do not scan secret stores.
-If no suitable owner exists, propose one concise project-local owner once. Until
-authorized, retain a checkpoint in the task and state the durability gap. Do not
-silently create a parallel ledger or edit a protected instruction file.
+If no suitable owner exists and the work has something durable to record, such as
+a lesson, an open experiment or a checkpoint for work spanning sessions, propose
+one concise project-local owner once. Until authorized, retain a checkpoint in the
+task and state the durability gap. Do not silently create a parallel ledger or edit
+a protected instruction file.
 
 ## Reuse before repeating
 

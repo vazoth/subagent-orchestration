@@ -17,8 +17,9 @@ improving the method. Activity alone is not progress.
   **investigator**, **producer**, **verifier**, **consultant** and
   **meta-auditor**. Each role has one file in `roles/`.
 - **Assignment type**: a named kind of assignment for one worker role, such as
-  `producer.focused`. It decides only which model list applies.
-  `assignment-types.json` defines every type with a `use_when` sentence.
+  `producer.focused`. It decides which model list applies and whether launching
+  it needs the owner's approval. `assignment-types.json` defines every type with a
+  `use_when` sentence.
 - **Model list**: the owner's ordered list of models for an assignment type. Each
   entry names a provider, a model and a reasoning effort. Model lists live in the
   owner's models file.
@@ -98,10 +99,10 @@ happened and ask how to proceed. Record approved divergences in the project's
 progress record when the work uses one, and in your final report. A worker that
 needs a divergence reports it to the coordinator. Only the owner can approve it.
 
-When a worker breaks a required rule, contain the effects, report what happened to
-the owner promptly, and repair the work within this skill. Repairing it needs no
-permission. Ask the owner about consequences only the owner can decide, such as how
-to respond to a disclosure outside the project.
+When a worker breaks a required rule, contain the effects and repair the work
+within this skill. You must report what happened to the owner promptly. Repairing
+it needs no permission. Ask the owner about consequences only the owner can
+decide, such as how to respond to a disclosure outside the project.
 
 ## Authority and ownership
 

@@ -46,16 +46,17 @@ Use the project's existing format; these are content requirements, not a new sch
 - Owner priority and expected useful outcome; dependencies and downstream work.
 - Existing method/waste, credible alternative, predicted effect and rough total cost.
 - Actual accepted outcome, cumulative consumption, comparison, uncertainty and misses.
-- Audit finding ID, coordinator decision and source references; accept/reject/defer
-  with evidence and revisit condition. Retain the expected effect, later comparison
-  and resulting retain/revise/abandon decision, including unresolved dissent.
+- Audit finding ID, coordinator decision and source references; accept, reject or
+  defer with evidence, and a revisit condition for a deferral. Retain the expected
+  effect, later comparison and resulting retain/revise/abandon decision, including
+  unresolved dissent.
 - Applicable lesson IDs and next decision-changing observation; for an auditor handoff,
   native task/turn/item boundary, observation gaps and installed skill revision.
 
-For a routing experiment, record the assignment kind, actual model/provider and
-effort (or runtime default), relevant context/cache and tool conditions, competing
-provider demand, actual failed dispatches if any, and downstream rereads, repairs
-and verification. Assess the role-specific outcome and full delivery cost rather
+For a model choice experiment, record the assignment type, actual model, provider
+and effort, relevant context, cache and tool conditions, competing provider demand,
+actual failed dispatches if any, and later rereads, repairs and evaluation. Assess
+the role-specific outcome and full delivery cost rather
 than treating raw token volume or benchmark rank as delivered value. Do not invent
 allowance attribution when account use is shared.
 

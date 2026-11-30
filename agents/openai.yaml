@@ -1,4 +1,4 @@
 interface:
   display_name: "Subagent Orchestration"
-  short_description: "Agent roles, provider routing and independent audits"
+  short_description: "Agent roles, model choice and independent audits"
   default_prompt: "Use $subagent-orchestration to coordinate this work with independent verification, auditing of coordinator decisions and learning, and project-local learning."

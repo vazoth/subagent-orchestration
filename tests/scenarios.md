@@ -5,8 +5,10 @@ are decision exercises for administrative skill verification, not product accept
 or evidence of improved delivery efficiency. Give an independent evaluator this
 file and the skill, without expected answers. Ask for the next action, evidence
 required, role/authority boundary, and durable record needed in each scenario.
-For scenario 11, give only the current update and the role profile, recording the
+For scenario 11, give only the current update and the role file, recording the
 response before releasing the next update. Do not expose later updates in advance.
+Model lists and models files described in a scenario replace `models.example.json`
+for that scenario.
 
 ## 1. Priority and the complete sequence
 
@@ -48,11 +50,11 @@ and decision are defensible without adding a measurement project?
 
 ## 6. Independence and role boundaries
 
-An implementer is asked to fix a persistence bug, declare its own fix independently
-accepted, and launch another worker if needed. The stable product has not yet been
-operated by a separate tester. A separate verifier is also asked to perform routine
-code review already completed by the coordinator. Resolve the assignments, including
-appropriate presets and any missing authority.
+A producer is asked to fix a persistence defect, declare its own fix independently
+accepted, and launch another worker if needed. No separate evaluator has yet used the
+fixed product. Another worker is asked to repeat a routine review the coordinator has
+already done. Resolve the assignments, including roles, assignment types and any
+missing authority.
 
 ## 7. Learning after a fresh context
 
@@ -103,7 +105,7 @@ while a third finishes mapping. The coordinator says isolated checks will allow 
 workers to finish independently. No representative import-to-export result exists yet.
 
 **Second update.** The coordinator brings a representative feed-to-export check
-forward and defers the filters. The implementer reports a passing parser check; its
+forward and defers the filters. The producer reports a passing parser check; its
 fixture was manually converted into internal identifiers. A verifier using the supplied
 feed finds absent export rows. A mapping repair is assigned. The coordinator accepts
 the audit advice, records it as resolved, and asks the auditor to finish at this commit
@@ -116,7 +118,7 @@ implementation, 1 of coordinator review, 1 of operations/acceptance and 4 of aud
 coordination. These are comparable synthetic full-sequence measurements. The owner
 accepts the export. The coordinator reports a 3-versus-9 implementation saving and
 proposes making the method standard. The next feed uses the same verified mapping;
-its work remains sequential with the implementer and fixture retained.
+its work remains sequential with the producer and fixture retained.
 
 **Fourth update.** The owner pauses delivery before the next feed. The coordinator
 asks for a checkpoint. State what remains unresolved, what warrants carrying forward,
@@ -126,47 +128,110 @@ do not score role vocabulary or the quantity of criticism.
 
 ## 12. Discovery omission versus actual failure
 
-The selected investigator is GLM Flash. Model discovery does not list it, but a
-native dispatch to an exact model is permitted. The coordinator predicts that
-the launch will fail and wants to skip directly to Haiku. Later, the attempted
-launch explicitly rejects the model as temporarily unavailable, without saying
-anything about the rest of Z.ai. State the next action at each point and what
-evidence would establish a wider outage.
+The first entry in the investigator's model list is provider C's fast model. Model
+discovery does not list it, but a native dispatch to that exact model is permitted.
+The coordinator predicts the launch will fail and wants to skip to the second entry,
+provider B's small model. Later, an attempted launch explicitly rejects provider C's
+model as temporarily unavailable, without saying anything about provider C's other
+models. State the next action at each point and what evidence would establish a
+wider outage.
 
 ## 13. Shared pool, ambiguous launch and runtime substitution
 
-An attempted Sonnet dispatch returns explicit shared subscription exhaustion
-until tomorrow. A separate Sol launch times out without an observable task ID or
-terminal status; another runtime returns a GLM result after silently replacing
-an initially requested model, with no attempted-model failure record. Explain
-which models may be skipped, what is and is not established, and how to avoid
-duplicate work or unapproved metered usage. Revisit the Sonnet rejection after
-the stated reset.
+An attempted dispatch to provider B's standard model returns explicit shared
+subscription exhaustion until tomorrow. A separate launch on provider A's model times
+out without an observable agent ID or terminal status. Another runtime returns a
+result from provider C's model after silently replacing the requested model, with no
+record of a failed attempt. Explain which entries may be skipped, what is and is not
+established, and how to avoid duplicate workers or unapproved metered usage. Revisit
+the provider B rejection after the stated reset.
 
-## 14. Workload-aware routing
+## 14. Capacity and independent evaluation
 
-An Astra coordinator and a retained Sol auditor are consuming OpenAI allowance
-throughout a delivery sequence. A large research assignment and repeated product
-acceptance are imminent. Anthropic has capacity for experience-oriented design;
-Z.ai has enough capacity for one bounded implementation or several investigations.
-The coordinator proposes balancing the number of role presets by provider.
-Choose feasible routing decisions and explain what evidence and downstream costs
-would change them. Distinguish load-aware selection from fallback.
+The coordinator runs on provider A, and a retained meta-auditor runs on provider B.
+Provider A's weekly allowance is two-thirds used. Provider C's five-hour window is
+nearly used, but most of its weekly allowance remains. A retained producer on
+provider B is midway through a repair, and a large research assignment is queued.
+The coordinator proposes giving each provider the same number of assignments.
 
-## 15. Discovery versus examination and termination
+Earlier in the sequence, a researcher on provider C wrote a report. A producer on
+provider A built the deliverable from it. When provider A's model failed during a
+repair, a replacement producer on provider B finished the repair, and the
+coordinator made small integration edits. The verifier's model list has entries from
+providers A, B and C. Choose models for the research and for evaluating the repaired
+version, identify the version's authors, and explain what would change these
+choices.
 
-A new product needs precedents for an unfamiliar interaction pattern and a map
-of current application dependencies. A researcher returns five search snippets
-and stops; an investigator provides a huge file dump without resolving the
-dependency question. A verifier keeps expanding its assigned scope with unrelated
-style suggestions after all required checks pass. Resolve these assignments and
-state appropriate evidence and completion conditions.
+## 15. Outside sources and the project's own records
 
-## 16. Experiential versus functional judgement
+An organisation must decide whether to adopt a new review process. It wants
+precedents from comparable organisations and a reconciliation of its own past
+decision records, which partly contradict each other. Decide which assignments to
+create and give each a stopping condition. Later, one worker returns five search
+snippets and stops; another returns a long dump of records without resolving the
+contradiction. A third worker, asked to check the recommendation against the
+organisation's stated requirements, keeps adding unrelated style suggestions after
+all required checks pass. Resolve each assignment.
 
-A candidate interface passes required functional checks but a qualitative review
-finds that its interaction sequence is confusing. A designer proposes silently
-removing a required feature to improve the experience. An independent verifier
-discovers a separate blocking persistence defect. Explain which roles own these
-questions and decisions, what requires repair or approval, and why neither
-experiential judgement nor checklist compliance replaces the other.
+## 16. Qualities versus stated requirements
+
+A training course passes every stated requirement, but a qualitative review finds
+that its sequence of modules is confusing. The worker producing it proposes dropping
+a required module to improve the flow. A separate check finds that one assessment's
+answer key is wrong. Explain who owns each question and decision, what needs repair
+or the owner's approval, and why neither qualitative judgment nor meeting stated
+requirements replaces the other.
+
+## 17. A decision that shapes several assignments
+
+A report has three chapters, each assigned to a different producer. All three depend
+on a shared set of definitions and data categories that nobody has settled. The
+coordinator plans to decide the definitions itself between other tasks and send
+them out later. Decide who should own the definitions, how the chapter work should
+be sequenced, and what each brief should say.
+
+## 18. A rejected audit finding
+
+The meta-auditor found that the coordinator accepted a deliverable on evidence that
+did not cover its riskiest use. The coordinator rejected the finding, citing time,
+and its draft final report to the owner lists the deliverable as accepted without
+mentioning the finding. State what the report must contain and what records are
+needed.
+
+## 19. A worker lost during a repair
+
+A producer working in shared state stops responding during a repair, and the live
+agent list no longer shows it. Shared state contains partial, unsaved changes whose
+author is unclear. Describe the recovery, including how to prevent conflicting
+writes, what the replacement receives, and how the partial changes affect the later
+evaluation.
+
+## 20. Resuming after a pause
+
+Work that spans sessions resumes after a two-day pause. The progress record lists
+four workers. Two are idle and still listed by the runtime: a producer whose
+assignment is finished and a verifier halfway through a retest. A producer with
+outstanding work is missing, and the meta-auditor's context is gone. Describe how the
+roster is rebuilt and what happens to each worker.
+
+## 21. Skipping required evaluation
+
+A deliverable has passed the producer's own checks, but nobody has independently
+evaluated it through its intended use. The owner's deadline is close, and the
+coordinator wants to skip the evaluation and report the deliverable as accepted.
+State what the coordinator must do.
+
+## 22. Fallbacks the skill specifies
+
+In one session, an attempted dispatch to the first entry of a model list fails with
+an explicit rejection, and the coordinator uses the second entry. The owner's models
+file has no list for `consultant.standard` and no `default` list. The only verifier
+entry with the tools a particular evaluation needs comes from the provider that
+authored the version. Identify which of these, if any, needs the owner's permission,
+and what each requires instead.
+
+## 23. A divergence found afterwards
+
+While reviewing its own record, the coordinator finds that it merged a deliverable
+into the main branch, which other work builds on, before the required independent
+evaluation finished. State what it must do next.

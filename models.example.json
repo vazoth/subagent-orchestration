@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "providers": {
+    "openai": { "notes": "Subscription with five-hour and weekly limits shared with interactive use." },
+    "anthropic": { "notes": "Subscription with five-hour and weekly limits shared across Claude apps." },
+    "zai": { "notes": "Coding plan with five-hour and weekly credit limits. Low concurrency on smaller plans. Off-peak use costs fewer credits." }
+  },
+  "default": [
+    { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },
+    { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" }
+  ],
+  "model_lists": {
+    "researcher.standard": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" },
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" }
+    ],
+    "investigator.standard": [
+      { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "low" },
+      { "provider": "anthropic", "model": "anthropic/claude-haiku-5-5", "reasoning_effort": "medium" },
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "low" }
+    ],
+    "investigator.difficult": [
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" },
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" }
+    ],
+    "producer.routine": [
+      { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "low" },
+      { "provider": "anthropic", "model": "anthropic/claude-haiku-5-5", "reasoning_effort": "medium" },
+      { "provider": "openai", "model": "gpt-6-luna", "reasoning_effort": "medium" }
+    ],
+    "producer.focused": [
+      { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "high" },
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "low" },
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" }
+    ],
+    "producer.standard": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" }
+    ],
+    "producer.interpretive": [
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "high" },
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" }
+    ],
+    "producer.difficult": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" },
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" }
+    ],
+    "producer.interpretive-difficult": [
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "high" },
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" }
+    ],
+    "verifier.standard": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" },
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" }
+    ],
+    "verifier.difficult": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" },
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "high" },
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "high" }
+    ],
+    "consultant.standard": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" }
+    ],
+    "consultant.high": [
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" },
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "high" }
+    ],
+    "meta-auditor.standard": [
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" },
+      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" }
+    ]
+  }
+}

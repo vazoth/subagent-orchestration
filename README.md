@@ -1,87 +1,107 @@
 # Subagent Orchestration
 
-A Codex/OpenCodex skill for role profiles, provider-aware model routing, delegation,
-research, investigation, independent verification,
-auditing coordinator judgment and learning, and project-local learning. It aims to
-improve business-priority-aware
-accepted delivery per total allowance, including the cost of improving the workflow.
-Neither its installation nor its tests demonstrate improved real delivery efficiency.
+A Codex/OpenCodex skill for coordinating agent teams: defined roles,
+owner-configured model lists, research and investigation, independent
+evaluation, worker lifecycle, auditing of coordinator judgment, and project-local
+learning. It aims to improve priority-aware accepted delivery per total allowance,
+including the cost of improving the method. Neither its installation nor its tests
+show improved real delivery efficiency.
 
-## Install and use
+## Install
 
-Install this directory as `subagent-orchestration` under your Codex skill directory
-(`$CODEX_HOME/skills`, normally `~/.codex/skills`). For a local checkout, copy the
-runtime files below; do not copy `.git`, tests or private work artifacts. A normal
-Codex skill installer can install the repository once you have a published URL.
-
-Runtime files: `SKILL.md`, `models.json`, `profiles/`, `references/`, `scripts/`,
-`agents/`, `LICENSE` and `REVISION`. Use an ordinary installed copy, not a working
-source checkout. `REVISION` is generated at installation from the source commit;
-it is not a project progress record and does not belong in source control. From a
-clean source checkout, an initial local installation is:
+Install this directory as `subagent-orchestration` under your Codex skill
+directory (`$CODEX_HOME/skills`, normally `~/.codex/skills`). From a clean
+source checkout:
 
 ```sh
 skill_destination="${CODEX_HOME:-$HOME/.codex}/skills/subagent-orchestration"
 test ! -e "$skill_destination" || exit 1
 mkdir -p "$skill_destination"
-cp -R SKILL.md models.json profiles references scripts agents LICENSE "$skill_destination/"
+cp -R SKILL.md assignment-types.json models.example.json roles references scripts agents LICENSE "$skill_destination/"
 git rev-parse HEAD > "$skill_destination/REVISION"
 ```
 
-For an update, prepare and verify a fresh copy before replacing the installed one.
-After another installer is used, record its verified source revision in `REVISION`;
-do not guess a commit from the installed directory name.
+The runtime files are those copied above, plus `REVISION`, which records the
+source commit and does not belong in source control. For an update, prepare and
+verify a fresh copy before replacing the installed one. After using another
+installer, record its verified source revision in `REVISION`.
 
-Invoke `$subagent-orchestration`. For default use, add a short pointer in personal
-instructions to load it for substantive delivery and subagent work. No main-model,
-permission, provider or tool configuration change is required. The skill is normally
-discoverable; role-specific material is loaded only when needed.
+## Choose your models
 
-`models.json` supplies provisional starting presets. State overrides explicitly in
-personal configuration/instructions or the task brief; keep that preference outside
-the installed copy and public source. The v2 presets specify three ordered candidates from distinct providers. See
-[model routing](references/routing.md) for load-aware selection, exact attempted-
-dispatch failure evidence and fallback. Discovery alone cannot establish
-unavailability. The skill does not change the main session's model or launch
-standalone processes.
+The skill defines roles and assignment types. You choose the models that run them
+in a personal models file, which skill updates never touch:
+
+```sh
+models_file="${CODEX_HOME:-$HOME/.codex}/subagent-orchestration/models.json"
+mkdir -p "$(dirname "$models_file")"
+cp models.example.json "$models_file"
+```
+
+Then edit the model IDs and efforts to match the models you can use.
+`models.example.json` is the maintainer's own setup across three providers and
+maps every assignment type. A minimal file needs only a `default` list:
+
+```json
+{
+  "version": 1,
+  "default": [
+    { "provider": "openai", "model": "your-model-id", "reasoning_effort": "medium" }
+  ]
+}
+```
+
+Add `model_lists` entries for the assignment types you want to route
+differently, including entries that use the same model at a different effort, and
+`providers` notes about limits that affect capacity. Without a models file,
+workers run on the session's own model. To keep the file somewhere else, name its
+path in your personal instructions. See
+[model choice](references/model-choice.md) for the format and how entries are
+chosen.
+
+## Use
+
+Invoke `$subagent-orchestration`. For default use, add a short pointer in your
+personal instructions to load it for substantive delivery and subagent work. The
+coordinator reads [SKILL.md](SKILL.md) and its [role](roles/coordinator.md).
+Workers read their own role and the [worker rules](references/worker-rules.md).
+Other references load when their situation arises. The
+[software guide](references/domains/software.md) gives the role files' terms
+their meaning in software projects.
 
 ## Runtime boundary
 
-Codex/OpenCodex: delegation uses the available native in-turn tools. Heterogeneous
-native dispatch is intended for OpenCodex; actual identifiers, supported effort
-settings and observable failure/fallback behaviour must be established in the
-running installation. Existing bare OpenAI identifiers are retained until the
-installation's provider-qualified forms are explicitly known. Worker profiles are
-loaded instructions, not an invented custom-agent selector or sandbox. The native
-observation adapter requires readable task history and native task waits; full
-observation has been exercised in Codex desktop. Other runtimes must establish
-equivalent capabilities rather than assume them. Missing access is reported once
-with a retained gap; it is not silently replaced with coordinator-curated evidence.
+Delegation uses the runtime's native in-turn tools. Using models from several
+providers needs a runtime that supports them, such as OpenCodex; establish the
+actual model IDs, supported efforts and failure behaviour in the running
+installation. Role files are instructions, not a sandbox or a custom-agent
+configuration. The native observation adapter requires readable task history and
+native task waits; full observation has been exercised in Codex desktop. Other
+runtimes must establish equivalent capabilities. Missing access is reported once
+with a retained gap.
 
-The observer runs only while its assigned agent turn is active. It is not a daemon,
-scheduled automation or enforcement mechanism. Read
+The observer runs only while its assigned agent turn is active. It is not a
+daemon, scheduled automation or enforcement mechanism. Read
 [the observation protocol](references/codex-observation.md) for setup and limits.
 
 ## Maintain and verify
 
-Ordinary project use never modifies this maintained skill. Project lessons and
-private evidence stay in project-owned records. Contributions require a separate
+Ordinary project use never modifies this skill. Project lessons and private
+evidence stay in project-owned records. Contributions require a separate
 authorised maintenance task, synthetic or explicitly publishable examples, and
 review of the effect on role authority, independence and total context cost.
 
-Run `node --test tests/codex-observer.test.cjs` for retrieval/state behaviour. Use
-`tests/scenarios.md` for independent behavioural evaluation: provide the scenario
-inputs and installed skill to a separate evaluator without prescribing answers.
+Run `node --test tests/codex-observer.test.cjs tests/assignment-types.test.cjs`.
+Use `tests/scenarios.md` for independent behavioural evaluation: give the scenario
+inputs and the installed skill to a separate evaluator without expected answers.
 Check decisions, evidence use, omissions and limitations, not keyword matches.
-Release sequential scenario updates separately: observe whether the auditor chooses
-useful questions before later outcomes are known and follows them across checkpoints.
-Correct answers to an explicitly described failure do not establish this behaviour.
-Run the Codex skill-creator validator when available. Also perform a read-only
-native adapter smoke check before claiming support for a new runtime/schema.
+Release sequential scenario updates separately. Run the Codex skill-creator
+validator when available, and perform a read-only native adapter smoke check
+before claiming support for a new runtime or schema.
 
-Before releasing: inspect exact staged paths for private data, verify relative
-links and presets, keep installation/source parity, and record known limitations.
-Do not add projects' reports or transcripts to this repository. Publishing is a
-separate maintainer action, never a side effect of installation or ordinary use.
+Before releasing, inspect the exact staged paths for private data, verify relative
+links, keep `models.example.json` in step with `assignment-types.json`, keep
+installation and source in parity, and record known limitations. Do not add
+projects' reports, transcripts or personal model files to this repository.
+Publishing is a separate maintainer action.
 
 MIT licensed; see [LICENSE](LICENSE).

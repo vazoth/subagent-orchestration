@@ -14,12 +14,12 @@ a native wait, so inspect new history after a timeout as well as after a wakeup.
 each native wait at or below 60 seconds. These waits support observation while work
 is active; they are not an allowance pacing interval or a permanent service.
 
-The coordinator launches the auditor once for substantive delegated delivery, not
-once per finding. It stays active through that sequence; a build, commit or routine
-checkpoint neither ends observation nor resets its open questions about coordinator
-decisions. End its active turn on actual parent pause/end or runtime interruption.
-On resume, retain the worker if usable; otherwise restore the checkpoint and unresolved
-comparisons in a new auditor. Mark unobserved intervals and unavailable history.
+The coordinator launches the auditor once for a delivery sequence, not once per
+finding; `references/worker-lifecycle.md` covers launching, closing and resuming
+it. A milestone, saved version or routine checkpoint neither ends observation nor
+resets its open questions about coordinator decisions. End its active turn on an
+actual pause or end of the coordinator's work, or a runtime interruption. On
+resume, mark unobserved intervals and unavailable history.
 
 ## Run the adapter without replaying raw history
 
@@ -98,8 +98,9 @@ Use a focused evidence read when that uncertainty could change an audit conclusi
 ## Persist the right things
 
 `getState()` is a serializable metadata-only cache. Tool-session storage alone is not
-durable. If needed, save it to an authorised temporary location outside all checkouts
-and installed skills. It must contain no raw transcript, excerpts or tool outputs.
+durable. If needed, save it to an authorised temporary location outside the project's
+working files and installed skills. It must contain no raw transcript, excerpts or
+tool outputs.
 Discarding that cache may require bounded rereading; report any unrecovered gap.
 When upgrading from a helper that suppressed operational events, use a fresh cache
 from the retained delivery boundary: old fingerprints do not establish that those
@@ -110,7 +111,7 @@ The coordinator persists the compact durable checkpoint in the project's existin
 progress owner: skill revision (installed `REVISION`), native task/turn/item boundary,
 gaps, original finding references, dispositions and unresolved comparisons. Do not
 paste the complete fingerprint map there. It is project knowledge, not skill source.
-An auditor remains read-only with respect to the checkout and does not hold its Git lock.
+An auditor remains read-only with respect to shared project state and holds no lock on it.
 `REVISION` is generated at installation. During authorised development before an
 installed copy exists, identify the source commit or a digest of the bounded candidate
 file set instead; never invent an installed revision.

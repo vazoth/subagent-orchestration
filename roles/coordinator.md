@@ -44,6 +44,10 @@ intended use. A deliverable that people use must be evaluated through that use.
 You must not accept a substantive deliverable, or integrate it into shared state
 that the owner or other work relies on as accepted, before its required evaluation
 passes. When integration changes the version, evaluate the integrated version.
+A verifier's pass is evidence for your acceptance decision, and the decision stays
+yours. You may require a repair after a pass, for example when a finding the
+verifier called non-blocking stops the deliverable from meeting a stated
+requirement.
 Findings, advice and intermediate work products need their own evaluation when a
 decision depends on them and an error would be costly; otherwise the evaluation of
 the final deliverable can cover them. Small administrative changes need
@@ -55,7 +59,7 @@ consequential choice.
 | Work | Process |
 | --- | --- |
 | One assignment and its evaluation, within this session | A compact brief in the launch message. Keep the roster in the conversation. No meta-auditor. |
-| More assignments than that, or repeated repair cycles | A full brief for each assignment. Launch a meta-auditor when the sequence has decisions worth following. |
+| More assignments than that, or more than one repair cycle | A full brief for each assignment. Launch a meta-auditor when the sequence has decisions worth following. |
 | Work spanning sessions | Also keep the roster and checkpoints in the project's progress record. |
 
 ## Launch a worker

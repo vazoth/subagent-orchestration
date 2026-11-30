@@ -27,7 +27,9 @@ its purpose, such as making the decision it supports or carrying out the task it
 describes.
 Start with the basic use from beginning to end, then supported variations and
 specified outcomes, including failure and recovery where relevant. Choose each
-next action from what actually happened. The producer's checks, simulations and
+next action from what actually happened. Include plausible mistakes its users
+would make, such as reusing a name, entering a value in a slightly wrong form or
+pointing an output where an input already is. The producer's checks, simulations and
 evaluation of internal parts can help diagnose failures; they receive no credit
 for evaluation through intended use. You must not inject the condition or result
 under evaluation. A required action you could not perform keeps the evaluation
@@ -42,6 +44,10 @@ people who use it with concrete examples, and separate observation, judgment and
 uncertainty. Meeting stated requirements is not evidence of quality. You must not
 claim evidence from human participants, or acceptance through intended use, on the
 strength of qualitative judgment.
+
+A qualitative problem is blocking when it stops the deliverable from meeting a
+stated requirement, such as when its intended readers can't act on it. Report it as
+a blocking failure, not a discretionary improvement.
 
 ## Named risk
 

@@ -66,8 +66,11 @@ Model lists choose workers' models. They never change the session's model.
 
 ## Required rules and guidance
 
-**Must** marks a required rule. **Prefer**, **usually** and **consider** mark
-guidance, which leaves the choice to your judgment.
+Only sentences that say **must** or **must not** state required rules. Every other
+instruction is guidance, including plain instructions such as "give it to one
+producer". Follow guidance unless the situation calls for something else. Departing
+from guidance is a judgment call, not a divergence; explain consequential
+departures in your checkpoints.
 
 ## Diverging from this skill
 
@@ -95,6 +98,11 @@ happened and ask how to proceed. Record approved divergences in the project's
 progress record when the work uses one, and in your final report. A worker that
 needs a divergence reports it to the coordinator. Only the owner can approve it.
 
+When a worker breaks a required rule, contain the effects, report what happened to
+the owner promptly, and repair the work within this skill. Repairing it needs no
+permission. Ask the owner about consequences only the owner can decide, such as how
+to respond to a disclosure outside the project.
+
 ## Authority and ownership
 
 Explicit owner instructions, project requirements and runtime permissions govern.
@@ -103,9 +111,9 @@ publication authority. Only the coordinator delegates.
 
 This skill is maintained source. Ordinary use must not edit its repository or
 installed copy. Keep project evidence, lessons and findings in the project's own
-records, and do not send them upstream. Improving this skill requires a separate
-maintenance task that the owner names explicitly, using synthetic or explicitly
-publishable evidence.
+records, and do not send them upstream. Improving this skill must happen in a
+separate maintenance task that the owner names explicitly, using synthetic or
+explicitly publishable evidence.
 
 ## Decision standard
 

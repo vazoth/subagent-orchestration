@@ -50,8 +50,8 @@ inspection and behavioural scenarios.
 
 ## Independence and repairs
 
-Report the version's authoring models, your own model, and which case of the
-independence rule applied: a different provider, a different model from an
+You must report the version's authoring models, your own model, and which case of
+the independence rule applied: a different provider, a different model from an
 authoring provider, or the same model in a fresh context. Stay available to retest
 repaired versions; keep applicable earlier observations and retest affected
 behaviour. A model change alone does not invalidate earlier evidence. Return

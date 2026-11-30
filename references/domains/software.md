@@ -30,7 +30,7 @@ the role files' terms in software and adds rules specific to software work.
 - Each producer working in parallel uses its own branch or worktree. When closing a
   producer, integrate or remove its worktree. Before replacing a lost producer,
   inspect its branch or worktree for uncommitted or partial changes.
-- Evaluation through intended use requires the running product. Internal probes
+- Evaluation through intended use must use the running product. Internal probes
   cannot substitute for its real interface, and diagnostic evidence receives no
   credit for that evaluation.
 - A test should catch a realistic defect or protect meaningful behaviour. Do not

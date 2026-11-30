@@ -33,7 +33,7 @@ needs and has capacity. Choosing a later entry for suitability or expected deman
 is a choice within the list; record the reason. Missing tools, modality, context or
 approval make an entry unsuitable for the assignment. They are not evidence that
 the model is unavailable. Routing away from a provider that is close to a limit is
-such a choice. Treating an entry as unavailable still requires the failure evidence
+such a choice. Treating an entry as unavailable must rest on the failure evidence
 below.
 
 Lists that span several providers give more room to balance load and to keep
@@ -64,7 +64,7 @@ lists, capability metadata, recommendations or a cached health or allowance view
 is not unavailable on that basis. Do not skip an entry because a list omits it, a
 forecast predicts exhaustion, or you assume the provider cannot serve it. Attempt
 native dispatch to the exact model with authorised billing and supported settings.
-An attempted dispatch that demonstrably fails is required before moving on for
+You must have an attempted dispatch that demonstrably failed before moving on for
 unavailability. Do not send malformed requests to manufacture that evidence.
 
 Keep the attempted provider, model and effort, a timestamp or native event ID, the

@@ -57,8 +57,8 @@ pauses, keep idle workers whose context will still apply on resume if the runtim
 keeps them, and close the rest. Before a pause or a close, confirm that everything a
 worker knows that matters is in its report or the project's artifacts, and ask the
 meta-auditor for a checkpoint. Use the runtime's close operation if it has one.
-Otherwise interrupt any running turn, mark the worker closed in the roster and
-never reuse it.
+Otherwise interrupt any running turn and mark the worker closed in the roster. You
+must not reuse a closed worker.
 
 ## Lost workers
 
@@ -87,8 +87,8 @@ Interrupt running workers, record their state and partial work, and close them.
 ## Resuming
 
 Rebuild the roster from where it was kept and from the live agent list. The roster
-is authoritative: never reuse a worker it records as closed, even if the runtime
-still lists it. Do not reuse a live agent the roster doesn't know; report it. Reuse
+is authoritative: you must not reuse a worker it records as closed, even if the
+runtime still lists it. Do not reuse a live agent the roster doesn't know; report it. Reuse
 idle workers whose context still applies, close those no longer needed, and relaunch
 missing workers only for outstanding work, starting from their checkpoints. A
 replacement meta-auditor marks the unobserved interval.

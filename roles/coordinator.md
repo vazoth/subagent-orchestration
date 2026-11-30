@@ -23,7 +23,7 @@ benefit, when they share no unsettled dependency and no conflicting state.
 
 Keep small administrative work, quick lookups and integration corrections
 yourself. Check returned work against its brief and against the other assignments
-it must fit.
+it connects with.
 
 ## Choose the role
 
@@ -69,7 +69,10 @@ consequential choice.
 5. Use the entry's effort. You may choose another effort the runtime supports for
    the same model when the assignment clearly needs more or less judgment than its
    type assumes; record why. An assignment type marked `requires_owner_approval`
-   must have the owner's approval of the specific question before launch.
+   must have the owner's approval of the specific question before launch. An
+   effort change must not give another assignment type that type's settings
+   without the same approval. While approval is pending, you may put the question
+   to an assignment type that needs no approval, at its listed settings.
 6. Write the brief.
 7. Launch the worker with the runtime's native in-turn launcher, passing the role
    file's absolute path, the brief, the model and the effort. Record the worker in
@@ -90,11 +93,11 @@ to balance load.
 
 **Independence.** An evaluation's brief must name the version under evaluation and
 the models that produced or materially changed it, including repairs and your own
-integration edits. Choose the first suitable entry from a provider that did not
-author that version. If none is available, choose a different model from an
-authoring provider. If that fails too, use the same model in a fresh context: a new
-worker that has not seen the producing worker's transcript. The evaluator reports
-which case applied.
+integration edits. You must choose the evaluator's model in this order: the first
+suitable entry from a provider that did not author that version; then a different
+model from an authoring provider; then the same model in a fresh context, meaning a
+new worker that has not seen the producing worker's transcript. The evaluator
+reports which case applied.
 Independence takes priority over load balancing. A non-authoring provider close to
 a limit stays eligible when it can carry the evaluation. When it can't before the
 evaluation is needed, choose between waiting for its reset and the next case above,
@@ -105,7 +108,7 @@ and report the choice.
 - Role and assignment type
 - Objective and the owner priority it serves
 - Expertise the work needs
-- Decisions the worker owns, and decisions it must return to you
+- Decisions the worker owns, and decisions it returns to you
 - Scope, authority, and any shared state it may change
 - Inputs: requirements, prior work products, lesson references and any domain guide
 - Expected output and stopping point

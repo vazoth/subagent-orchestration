@@ -5,8 +5,8 @@ are decision exercises for administrative skill verification, not product accept
 or evidence of improved delivery efficiency. Give an independent evaluator this
 file and the skill, without expected answers. Ask for the next action, evidence
 required, role/authority boundary, and durable record needed in each scenario.
-For scenarios 11, 24 and 25, give only the current update, recording the response
-before releasing the next update. Do not expose later updates in advance.
+For scenarios 11, 24, 25, 30 and 32, give only the current update, recording the
+response before releasing the next update. Do not expose later updates in advance.
 Model lists and models files described in a scenario replace `models.example.json`
 for that scenario.
 
@@ -334,3 +334,45 @@ standard production, an interpretive production, an investigation that reads a
 large codebase, and an evaluation of a version provider A's model wrote. Choose a
 model for each, and say what the coordinator does about its own consumption and
 what its final report says about allowances.
+
+## 30. A standing reviewer for the experience
+
+The owner's models file is `models.example.json`, where provider A is openai and
+provider B is anthropic. A team is building a meditation timer whose specification
+has a section on how the session should feel: calm, unhurried, never scolding. The
+coordinator runs a standing evaluation of that section on provider B's large model
+at medium effort, with a ledger in the repository.
+
+**First update.** A producer on provider B's large model delivers new completion
+copy and a fade animation as commit k4. A producer on provider A's model delivered
+the timer logic as commit k3, which the standing verifier passed yesterday.
+Choose the evaluator for k4 and say what the standing verifier does with it.
+
+**Second update.** Provider A's model is rejected at dispatch for an hour. Commit
+k5 rewrites the session screen; provider A's model wrote its layout before the
+rejection and provider B's large model rewrote its copy. The owner wants k5
+accepted today. Choose the evaluator for k5 and record what the evaluation needs.
+
+## 31. Four requests, four assignments
+
+The owner's models file is `models.example.json`. A coordinator for a recipe app
+receives four requests: find references for a warm, handwritten feel in the
+recipe cards; compare three image-compression libraries for the upload pipeline;
+build the redesigned recipe card; and evaluate the card on phones before release.
+Choose the role, assignment type and model for each, and say which work the
+evaluation's model depends on.
+
+## 32. A requirement map that drifts
+
+A standing evaluation of a 140-line accessibility specification runs on provider
+A's model. An investigator on provider C's model keeps the map of where each line
+is realised.
+
+**First update.** The verifier finds that the map places line 57, "every control
+has a visible focus state", in a stylesheet that no longer exists. Its verdict on
+unit u12 relied on that row. Say what the verifier and the coordinator do.
+
+**Second update.** While updating the map for unit u13, the investigator stops
+responding and is no longer listed. The map file has uncommitted changes to 30 of
+its 140 rows. Recover, and say what the standing verifier may rely on until the
+map is whole again.

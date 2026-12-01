@@ -33,6 +33,10 @@ independence requires a different author, when another model suits the work
 better, or when the worker's context has degraded, for example through repeated
 misunderstandings after compaction.
 
+A standing verifier stays idle between units. Send each unit as a follow-up task
+that names its version. A replacement standing verifier continues from the ledger
+instead of the old transcript.
+
 ## While a worker runs
 
 - Use bounded waits, and check the worker's state after each timeout.

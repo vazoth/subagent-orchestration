@@ -32,12 +32,15 @@ it connects with.
 | Sources, precedents or alternatives the project doesn't have | researcher |
 | Facts about the project's own material | investigator |
 | A deliverable, with the decisions inside it | producer |
-| An independent judgment of a specific version against named criteria | verifier |
+| An independent judgment of a specific version against named criteria, or a standing evaluation of an area | verifier |
 | Help weighing one consequential choice | consultant |
 | An audit of your decisions across a delivery sequence | meta-auditor |
 
 When a question needs both outside sources and the project's own material, give a
 researcher and an investigator separate briefs and connect their findings yourself.
+When an evaluation needs a large factual map of the project, such as where each
+requirement is realised, give the map to an investigator and the judgments to the
+verifier.
 
 Every substantive deliverable must get an independent evaluation suited to its
 intended use. A deliverable that people use must be evaluated through that use.
@@ -45,7 +48,8 @@ You must not accept a substantive deliverable, or integrate it into shared state
 that the owner or other work relies on as accepted, before its required evaluation
 passes. When integration changes the version, evaluate the integrated version.
 A verifier's pass is evidence for your acceptance decision, and the decision stays
-yours. You may require a repair after a pass, for example when a finding the
+yours. A standing verifier's verdict on a unit can serve as that unit's required
+evaluation. You may require a repair after a pass, for example when a finding the
 verifier called non-blocking stops the deliverable from meeting a stated
 requirement.
 Findings, advice and intermediate work products need their own evaluation when a
@@ -104,6 +108,9 @@ reports which case applied. Independence takes priority over keeping allowances 
 step. A non-authoring provider close to a limit stays eligible when it can carry
 the evaluation. When it can't before the evaluation is needed, choose between
 waiting for its reset and the next case above, and report the choice.
+In a standing evaluation, apply this rule to each unit. When the standing
+verifier's provider authored a unit, choose that unit's evaluator in the same
+order. The standing verifier qualifies only when the order reaches it.
 
 ## Brief template
 
@@ -117,6 +124,8 @@ waiting for its reset and the next case above, and report the choice.
 - For an evaluation: the version under evaluation, its authoring models, the
   criteria and the evaluation method. For a document, also each intended reader
   and the action that reader must be able to take with it.
+- For a standing evaluation: the area, the sources of its requirements, the ledger
+  location, any investigator's map and how units of work will arrive.
 
 ## Meta-auditor
 

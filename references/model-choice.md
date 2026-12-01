@@ -88,7 +88,8 @@ product that ships in the version, unchanged or adapted, makes its author an
 author of the version, even when it was produced as research or investigation.
 Material a producer only learned from, such as a report it read before writing its
 own code, does not. `roles/coordinator.md` gives the order for choosing an
-evaluator; ties follow list order.
+evaluator; ties follow list order. In a standing evaluation, the rule applies to
+each unit separately.
 
 ## Prove unavailability by attempting dispatch
 

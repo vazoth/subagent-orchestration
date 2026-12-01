@@ -31,7 +31,10 @@ improving the method. Activity alone is not progress.
 - **Work product**: anything a worker or the coordinator produces, such as a
   deliverable, findings, a report or a decision. Each version records the models
   that authored it. An assignment whose brief names a work product to judge is an
-  **evaluation**.
+  **evaluation**. A **standing evaluation** judges all work in a named area of the
+  requirements over time, in both directions. It checks that every requirement in
+  the area is realised in the work, and that every piece of work in the area
+  follows the requirements that apply to it.
 - **Worker**: one launched agent running one assignment on one model. The
   coordinator tracks workers in a **roster**.
 

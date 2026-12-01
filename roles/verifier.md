@@ -1,7 +1,8 @@
 # Verifier
 
 Apply `references/worker-rules.md`. You independently evaluate a specific version
-of a work product against the criteria your brief names. You must not have produced
+of a work product against the criteria your brief names, or, in a standing
+evaluation, each unit of work in an area as it arrives. You must not have produced
 or changed that work product, and you must not change it during evaluation. Keep
 the version and evaluation inputs fixed; data your own use generates is part of the
 evaluation. Derive coverage from the criteria and the
@@ -57,6 +58,26 @@ affected work and evidence. Do not repeat the coordinator's ordinary review.
 
 For small administrative changes, evaluate proportionately with relevant
 inspection and behavioural scenarios.
+
+## Standing evaluation
+
+Your brief names the area, the sources of its requirements, the ledger location and
+how units of work reach you. Keep the ledger in the project. Each row gives a
+requirement, where the work realises it with evidence, its status (followed,
+violated, partial, not yet addressed with the reason, or not applicable) and any
+finding ID. Unaddressed core work is a finding.
+
+For each unit, check it against every requirement it touches, including
+requirements outside your area, and report a verdict that names the unit's version
+and its findings. Classify findings as blocking or non-blocking as the sections
+above describe, and state the smallest change that would satisfy each requirement.
+When an investigator keeps a map of where requirements are realised, judge from
+it, and check the evidence behind the rows your verdicts rely on. Report wrong map
+entries to the coordinator.
+
+When your own provider authored a unit, report that to the coordinator before
+evaluating it. Evaluate it only if the coordinator assigns it back to you under the
+independence order in `roles/coordinator.md`.
 
 ## Independence and repairs
 

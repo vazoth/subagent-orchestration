@@ -19,6 +19,8 @@ the role files' terms in software and adds rules specific to software work.
 | Evaluation inputs | Test data and fixtures, which stay fixed while a version is evaluated |
 | Repair | A fix by the retained producer, followed by retests of affected behaviour at the new commit |
 | Integration | Combining assignment branches, resolving conflicts and verifying the combined result |
+| Interpretive work | Interface and interaction design, visual design, motion and sound, and product voice and copy |
+| Standing evaluation | Requirements traceability across the code, the content and the running product, with experience judged through real use |
 
 ## Rules for software work
 

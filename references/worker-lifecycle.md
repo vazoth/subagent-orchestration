@@ -111,3 +111,7 @@ task, send it a message, wait for agents, interrupt an agent and list live agent
 Discover their callable names in the current runtime instead of assuming them.
 Some runtimes make them unavailable inside scripting cells; call them as direct
 tool calls there.
+
+An unfiltered list of live agents can return the final report of every finished
+agent. When you check the list, limit it to the agents you need, for example by
+task path.

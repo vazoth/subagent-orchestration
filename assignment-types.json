@@ -3,8 +3,8 @@
   "assignment_types": {
     "researcher.standard": { "role": "researcher", "use_when": "Find sources, precedents or alternatives outside the project's own material for a decision." },
     "researcher.interpretive": { "role": "researcher", "use_when": "Find references outside the project's own material whose value depends on taste or interpretation, such as aesthetic, cultural, literary or experiential precedents." },
-    "investigator.standard": { "role": "investigator", "use_when": "Answer a bounded question about the project's own material, such as what exists, what happened or how something currently behaves, including the coordinator's questions while it plans and which documents a change made wrong." },
-    "investigator.difficult": { "role": "investigator", "use_when": "Reconstruct how something works or why it failed when the evidence is broad or conflicting, or needs diagnostic runs." },
+    "investigator.standard": { "role": "investigator", "use_when": "Establish facts about the project's own material, however much of it must be read, such as what exists, where a requirement is realised, what happened or how something currently behaves, including the coordinator's questions while it plans and which documents a change made wrong." },
+    "investigator.difficult": { "role": "investigator", "use_when": "Work out how something works or why it failed when the facts conflict, or when the answer needs diagnostic runs or reasoning beyond what the material states. The amount of material alone does not make an investigation difficult." },
     "producer.routine": { "role": "producer", "use_when": "Repetitive or rule-based work with explicit instructions and cheap checks, such as batch edits, extraction or scripted operations." },
     "producer.focused": { "role": "producer", "use_when": "A self-contained deliverable or change with a direct check, where the approach is already clear." },
     "producer.standard": { "role": "producer", "use_when": "A deliverable with clear requirements that needs ordinary judgment across several parts, carried through checks and repairs." },

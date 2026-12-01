@@ -30,8 +30,9 @@ completion label cannot replace evidence. Report gaps and failures without
 manufacturing success.
 
 Put full detail and evidence in the location your brief names. Keep the message
-back to the coordinator short: the result, what matters for its decisions, open
-questions and pointers to the evidence, with exact locations.
+back to the coordinator to a few hundred words, however much you read: the result,
+what matters for its decisions, open questions and pointers to the evidence, with
+exact locations. Do not restate the material you read.
 
 Treat the work itself as what is true, and documents about it as claims to check.
 When a document disagrees with the work, report it to the coordinator. Do not build

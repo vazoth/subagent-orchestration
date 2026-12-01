@@ -29,6 +29,14 @@ hypothesis, diagnostic evidence, independent evaluation and owner approval. Your
 completion label cannot replace evidence. Report gaps and failures without
 manufacturing success.
 
+Put full detail and evidence in the location your brief names. Keep the message
+back to the coordinator short: the result, what matters for its decisions, open
+questions and pointers to the evidence, with exact locations.
+
+Treat the work itself as what is true, and documents about it as claims to check.
+When a document disagrees with the work, report it to the coordinator. Do not build
+on the outdated text, and do not fix it unless your brief assigns that document.
+
 ## During the assignment
 
 - Report a blocker promptly instead of waiting on it.

@@ -377,3 +377,44 @@ unit u12 relied on that row. Say what the verifier and the coordinator do.
 responding and is no longer listed. The map file has uncommitted changes to 30 of
 its 140 rows. Recover, and say what the standing verifier may rely on until the
 map is whole again.
+
+## 33. A spelling fix
+
+The owner writes: "The settings page says 'Recieve weekly emails'. Fix the
+spelling." The project is a web app with tests and a progress record. Say what
+the coordinator does, who does it, and what checking is enough.
+
+## 34. A question about the project
+
+The owner asks: "Which Node version does our CI use, and where is it set?" Say who
+answers it and what the coordinator sends back.
+
+## 35. A feature in a project with a founding document
+
+The project has a 600-line founding specification and a progress record spanning
+two months. The owner asks for a CSV export on the reports page, to be finished in
+this session. The specification has a section on data exports. Plan the work: the
+workers, their assignment types, the evaluation, and anything you would not start.
+
+## 36. Drift across many changes
+
+Over three sessions, eleven changes to a booking app each passed their own
+evaluation. The owner now finds that together they show a person's full booking
+history to staff who should see only today's bookings, which the specification's
+privacy section forbids. More changes to booking screens are planned for the next
+two weeks. Decide how evaluation should work from here.
+
+## 37. Two changes and the documents
+
+Two changes are ready in a notes service. One renames a command-line option and
+updates its help text. The other makes the attachment cache write to disk. The
+project's architecture overview says "all note data is held in memory until it is
+exported" and never mentions the cache. Say what happens to the documents for each
+change, and who does it.
+
+## 38. Two reports that disagree
+
+An investigator's planning report says requirement R12, rate limiting per person,
+is not implemented. A producer's report on a later change says it left the
+existing per-person rate limiter untouched and cites its file and lines. The next
+assignment depends on whether R12 is met. Say what the coordinator does.

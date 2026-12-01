@@ -37,6 +37,9 @@ A standing verifier stays idle between units. Send each unit as a follow-up task
 that names its version. A replacement standing verifier continues from the ledger
 instead of the old transcript.
 
+An investigator retained for the coordinator's questions also stays idle between
+questions. A replacement continues from what it recorded.
+
 ## While a worker runs
 
 - Use bounded waits, and check the worker's state after each timeout.

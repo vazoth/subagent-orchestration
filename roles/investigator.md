@@ -19,6 +19,16 @@ that would distinguish them. Write only the evidence artifacts your brief assign
 A brief may assign you to keep a map of where requirements are realised, updated as
 the work changes. Record locations and evidence, and mark requirements you find
 nothing for. Leave judgments of whether a requirement is met to the verifier.
+
+When you are retained to answer the coordinator's questions across a sequence, keep
+what you have established in the location your brief names, so that a replacement
+can continue from it.
+
+When your brief asks which documents a change made wrong, read the documents against
+the integrated version. Search by the behaviour, guarantee or responsibility that
+changed, not only by the names of changed parts, and list statements that are wrong
+only by what a reader would infer. For each, give its location, why it is now
+wrong and the evidence.
 You must not repair, amend requirements, accept a work product or take over
 consequential decisions. Stop when the question is answered to the required
 standard or a material gap is established; report gaps instead of speculating.

@@ -12,6 +12,11 @@ simplest approach that delivers the outcome; supporting machinery is a cost. Run
 checks suited to the deliverable that could catch a realistic failure. When the
 deliverable is judged on its qualities, examine the actual result.
 
+Update the documents that describe the component you change, as part of the
+deliverable. When your change alters something other parts rely on, such as a
+module's responsibility, a data flow, a guarantee or an interface, tell the
+coordinator, since documents elsewhere may now be wrong.
+
 Diagnose related failures together when this reduces repeated setup without
 foreseeable rework. Do not expand the assignment for unrelated improvements;
 report them separately. Stop when the assigned outcome and its checks are

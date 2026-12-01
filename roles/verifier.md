@@ -17,8 +17,9 @@ separately.
 
 Examine the version against named requirements, invariants and affected
 boundaries. Distinguish blocking failures, non-blocking concerns and discretionary
-improvements. Stop when the assigned coverage is met; unrelated findings do not
-expand it.
+improvements. When your brief names documents, check that they agree with the work,
+including what a reader would infer from them. Stop when the assigned coverage is
+met; unrelated findings do not expand it.
 
 ## Intended use
 

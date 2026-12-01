@@ -12,7 +12,7 @@ the current runtime. A worker can read and wait on its parent. The parent cannot
 Read access does not establish wakeup behaviour. Commentary does not necessarily wake
 a native wait, so inspect new history after a timeout as well as after a wakeup. Keep
 each native wait at or below 60 seconds. These waits support observation while work
-is active; they are not an allowance pacing interval or a permanent service.
+is active; they are not a permanent service.
 
 The coordinator launches the auditor once for a delivery sequence, not once per
 finding; `references/worker-lifecycle.md` covers launching, closing and resuming
@@ -59,7 +59,7 @@ helper inside the existing tool cell, not an agent process or arbitrary task con
 uses bounded waits and returns changes, lifecycle boundaries or access gaps; quiet
 timeouts do not require a prose update. Continue while the parent's work is active,
 at observation opportunities the auditor chooses. Defaults bound retrieval and
-output size, not audit counts, quota consumption or an obligation to wait.
+output size, not audit counts or an obligation to wait.
 
 Use `evidence({turnId, itemId, maxChars})` only for an identified audit question.
 It retrieves a bounded excerpt from that requested item, not surrounding transcript.

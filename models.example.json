@@ -1,9 +1,9 @@
 {
   "version": 1,
   "providers": {
-    "openai": { "notes": "Subscription with five-hour and weekly limits shared with interactive use." },
-    "anthropic": { "notes": "Subscription with five-hour and weekly limits shared across Claude apps. Fable has its own cap within the weekly limit." },
-    "zai": { "notes": "Coding plan with five-hour and weekly credit limits. Low concurrency on smaller plans. Off-peak use costs fewer credits." }
+    "openai": {},
+    "anthropic": {},
+    "zai": { "notes": "Low concurrency on smaller plans; keep concurrent workers few." }
   },
   "default": [
     { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },

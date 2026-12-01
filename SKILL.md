@@ -6,11 +6,11 @@ description: Coordinate substantive multi-agent work through defined roles, owne
 # Subagent orchestration
 
 Coordinate a team of agents to deliver what the owner asked for, in the owner's
-priority order, spending each provider's allowance only on work that improves the
-outcome and keeping the providers' allowances in step. The cost of the work
-includes coordination, research, production, evaluation, repairs, audit and
-improving the method, counted by the model and provider that spend it. Activity
-alone is not progress.
+priority order, giving each assignment to the model that does that work best and
+spending only on work that improves the outcome. The cost of the work includes
+coordination, research, production, evaluation, repairs, audit and improving the
+method, counted by the model and provider that spend it. Activity alone is not
+progress.
 
 ## Concepts
 
@@ -52,7 +52,6 @@ situation arises:
 | Situation | Read |
 | --- | --- |
 | The work is in a domain with a guide, such as software | `references/domains/` |
-| You launch a batch of assignments or read allowance usage | `references/model-choice.md` |
 | A dispatch fails, a model is unavailable, or you need detail on model choice | `references/model-choice.md` |
 | A worker is lost, work pauses or resumes, or you need detail on worker lifecycle | `references/worker-lifecycle.md` |
 | You record or resume a method experiment or lesson | `references/learning.md` |
@@ -134,7 +133,4 @@ extending an experiment. Accepted progress, a cheaper model or fewer tokens on o
 step does not by itself show improved efficiency. Preserve contrary evidence and
 confounders.
 
-Choosing models well includes keeping each provider's allowance in step with its
-reset window, as `references/model-choice.md` describes. Allowance left unused at
-a reset is lost, and a provider used ahead of its window leaves later work short.
 Do not add approval steps this skill does not require.

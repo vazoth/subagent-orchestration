@@ -19,7 +19,7 @@ survives compaction and, for work spanning sessions, resumption.
 ## Launch
 
 Launch only after deciding to delegate, and within concurrency limits: the
-runtime's agent slots and any provider limits in the models file's notes. A launch
+runtime's agent slots and any concurrency limits in the models file's notes. A launch
 counts only once the runtime returns an agent ID or status. If a launch has no
 observable result, check the live agent list before trying again, so you don't
 create a duplicate worker. If its status still can't be established after the list

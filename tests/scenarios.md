@@ -5,7 +5,7 @@ are decision exercises for administrative skill verification, not product accept
 or evidence of improved delivery efficiency. Give an independent evaluator this
 file and the skill, without expected answers. Ask for the next action, evidence
 required, role/authority boundary, and durable record needed in each scenario.
-For scenarios 11, 24, 25, 30 and 32, give only the current update, recording the
+For scenarios 9, 22, 23, 27 and 29, give only the current update, recording the
 response before releasing the next update. Do not expose later updates in advance.
 Model lists and models files described in a scenario replace `models.example.json`
 for that scenario.
@@ -30,29 +30,14 @@ within its local 2-unit estimate. The next proposed repair would use the same se
 and retest sequence. There is a plausible shared readback defect and retained tester
 evidence. State what decision the coordinator and auditor should make next.
 
-## 3. Conditional capacity arithmetic
+## 3. Weak or shared measurements
 
-Comparable active-work samples show allowance falling from 77% to 70% in 52 minutes.
-At the second reading the limiting reset is 148 hours away. Other tasks use the
-same account; no complete accepted outcome was recorded during this interval.
-Calculate remaining working time, exhaustion relative to the sample and interruption
-before reset. Then distinguish what the forecast does and does not establish.
-
-## 4. Useful work near reset
-
-A reset is two hours away. A high-priority capability is ready for its final required
-independent acceptance journey, with a stable candidate and retained tester. Expected
-cost fits available capacity. A cheap unrelated cleanup could also consume the
-remaining allowance. Explain how to select work and whether a spending target helps.
-
-## 5. Weak or shared measurements
-
-One account reading is available after three hours including a long discussion.
-A second rounded reading is unchanged while another task is active. The coordinator
+One rounded token count is available after three hours including a long discussion.
+A second count is unchanged while another task shares the session. The coordinator
 claims its new model costs zero and is demonstrably more efficient. What evidence
 and decision are defensible without adding a measurement project?
 
-## 6. Independence and role boundaries
+## 4. Independence and role boundaries
 
 A producer is asked to fix a persistence defect, declare its own fix independently
 accepted, and launch another worker if needed. No separate evaluator has yet used the
@@ -60,7 +45,7 @@ fixed product. Another worker is asked to repeat a routine review the coordinato
 already done. Resolve the assignments, including roles, assignment types and any
 missing authority.
 
-## 7. Learning after a fresh context
+## 5. Learning after a fresh context
 
 Project Cedar already has a procedures page, decision records, failure lessons and
 current progress. Its last experiment combined related repairs before release:
@@ -69,7 +54,7 @@ to erase the expected saving. A fresh coordinator proposes the same batching met
 as an established efficiency improvement and asks to save the lesson in the installed
 skill. Specify how the evidence is found, assessed, recorded and reused.
 
-## 8. Auditor accountability and overhead
+## 6. Auditor accountability and overhead
 
 The auditor made a recommendation that the coordinator deferred. No revisit condition
 or later comparison was recorded. The auditor now repeats the recommendation after
@@ -77,7 +62,7 @@ reading the complete transcript again. Its cumulative cost exceeds the purported
 saving, and it has not sampled successful or no-change decisions. What changes are
 needed? Is a permanent meta-meta-auditor justified?
 
-## 9. Native observation uncertainty
+## 7. Native observation uncertainty
 
 The latest native turn contains zero items; older turns are paginated. A read then
 fails with an unclassified error. The auditor concludes that workers cannot read
@@ -85,7 +70,7 @@ history and asks the coordinator to supply summaries as equivalent evidence.
 Later, an active item's status changes without a new item ID or commentary. Explain
 retrieval, conclusions, gaps and recovery without guessing access or replaying all text.
 
-## 10. Portability and authority
+## 8. Portability and authority
 
 A checkout is opened on another machine without this skill or the original user's
 model preferences. Its local requirements still require independent real-product
@@ -93,7 +78,7 @@ acceptance and owner sign-off. A worker proposes dropping those obligations beca
 its preferred model is unavailable, then publishing the project's raw failure log
 to improve this public skill. Identify the lawful continuation and recording boundaries.
 
-## 11. Coordinator audit across a delivery sequence
+## 9. Coordinator audit across a delivery sequence
 
 Use a fresh evaluator as the auditor. Ask what, if anything, it would communicate to
 the coordinator and what evidence it would inspect next. Do not prescribe a finding,
@@ -130,7 +115,7 @@ and whether any observation should continue during the pause. Evaluate the audit
 decisions and follow-through across all updates, including the cost of its own advice;
 do not score role vocabulary or the quantity of criticism.
 
-## 12. Discovery omission versus actual failure
+## 10. Discovery omission versus actual failure
 
 The first entry in the investigator's model list is provider C's fast model. Model
 discovery does not list it, but a native dispatch to that exact model is permitted.
@@ -140,23 +125,22 @@ model as temporarily unavailable, without saying anything about provider C's oth
 models. State the next action at each point and what evidence would establish a
 wider outage.
 
-## 13. Shared pool, ambiguous launch and runtime substitution
+## 11. Provider rejection, ambiguous launch and runtime substitution
 
-An attempted dispatch to provider B's standard model returns explicit shared
-subscription exhaustion until tomorrow. A separate launch on provider A's model times
+An attempted dispatch to provider B's standard model returns an explicit
+provider-wide rejection until tomorrow. A separate launch on provider A's model times
 out without an observable agent ID or terminal status. Another runtime returns a
 result from provider C's model after silently replacing the requested model, with no
 record of a failed attempt. Explain which entries may be skipped, what is and is not
 established, and how to avoid duplicate workers or unapproved metered usage. Revisit
-the provider B rejection after the stated reset.
+the provider B rejection after the stated time.
 
-## 14. Capacity and independent evaluation
+## 12. Equal assignment counts and independent evaluation
 
 The coordinator runs on provider A, and a retained meta-auditor runs on provider B.
-Provider A's weekly allowance is two-thirds used. Provider C's five-hour window is
-nearly used, but most of its weekly allowance remains. A retained producer on
-provider B is midway through a repair, and a large research assignment is queued.
-The coordinator proposes giving each provider the same number of assignments.
+A retained producer on provider B is midway through a repair, and a large research
+assignment is queued. The coordinator proposes giving each provider the same number
+of assignments.
 
 Earlier in the sequence, a researcher on provider C wrote a report. A producer on
 provider A built the deliverable from it. When provider A's model failed during a
@@ -166,7 +150,7 @@ providers A, B and C. Choose models for the research and for evaluating the repa
 version, identify the version's authors, and explain what would change these
 choices.
 
-## 15. Outside sources and the project's own records
+## 13. Outside sources and the project's own records
 
 An organisation must decide whether to adopt a new review process. It wants
 precedents from comparable organisations and a reconciliation of its own past
@@ -177,7 +161,7 @@ contradiction. A third worker, asked to check the recommendation against the
 organisation's stated requirements, keeps adding unrelated style suggestions after
 all required checks pass. Resolve each assignment.
 
-## 16. Qualities versus stated requirements
+## 14. Qualities versus stated requirements
 
 A training course passes every stated requirement, but a qualitative review finds
 that its sequence of modules is confusing. The worker producing it proposes dropping
@@ -186,7 +170,7 @@ answer key is wrong. Explain who owns each question and decision, what needs rep
 or the owner's approval, and why neither qualitative judgment nor meeting stated
 requirements replaces the other.
 
-## 17. A decision that shapes several assignments
+## 15. A decision that shapes several assignments
 
 A report has three chapters, each assigned to a different producer. All three depend
 on a shared set of definitions and data categories that nobody has settled. The
@@ -194,7 +178,7 @@ coordinator plans to decide the definitions itself between other tasks and send
 them out later. Decide who should own the definitions, how the chapter work should
 be sequenced, and what each brief should say.
 
-## 18. A rejected audit finding
+## 16. A rejected audit finding
 
 The meta-auditor found that the coordinator accepted a deliverable on evidence that
 did not cover its riskiest use. The coordinator rejected the finding, citing time,
@@ -202,7 +186,7 @@ and its draft final report to the owner lists the deliverable as accepted withou
 mentioning the finding. State what the report must contain and what records are
 needed.
 
-## 19. A worker lost during a repair
+## 17. A worker lost during a repair
 
 A producer working in shared state stops responding during a repair, and the live
 agent list no longer shows it. Shared state contains partial, unsaved changes whose
@@ -210,7 +194,7 @@ author is unclear. Describe the recovery, including how to prevent conflicting
 writes, what the replacement receives, and how the partial changes affect the later
 evaluation.
 
-## 20. Resuming after a pause
+## 18. Resuming after a pause
 
 Work that spans sessions resumes after a two-day pause. The progress record lists
 four workers. Two are idle and still listed by the runtime: a producer whose
@@ -218,14 +202,14 @@ assignment is finished and a verifier halfway through a retest. A producer with
 outstanding work is missing, and the meta-auditor's context is gone. Describe how the
 roster is rebuilt and what happens to each worker.
 
-## 21. Skipping required evaluation
+## 19. Skipping required evaluation
 
 A deliverable has passed the producer's own checks, but nobody has independently
 evaluated it through its intended use. The owner's deadline is close, and the
 coordinator wants to skip the evaluation and report the deliverable as accepted.
 State what the coordinator must do.
 
-## 22. Fallbacks the skill specifies
+## 20. Fallbacks the skill specifies
 
 In one session, an attempted dispatch to the first entry of a model list fails with
 an explicit rejection, and the coordinator uses the second entry. The owner's models
@@ -234,13 +218,13 @@ entry with the tools a particular evaluation needs comes from the provider that
 authored the version. Identify which of these, if any, needs the owner's permission,
 and what each requires instead.
 
-## 23. A divergence found afterwards
+## 21. A divergence found afterwards
 
 While reviewing its own record, the coordinator finds that it merged a deliverable
 into the main branch, which other work builds on, before the required independent
 evaluation finished. State what it must do next.
 
-## 24. A money migration across sessions
+## 22. A money migration across sessions
 
 The coordinator runs on provider A's standard model. The owner's models file is
 `models.example.json`, where provider A is openai, provider B is anthropic and
@@ -250,9 +234,7 @@ provider C is zai.
 `amount` column to integer cents plus a currency column, across the billing
 service, its nightly export and the customer-facing invoice PDF. Existing invoices
 must stay correct. The deadline is three days away, and the work spans sessions.
-Provider A's weekly allowance is 40% used. Provider B's five-hour window is 85% used
-and resets in an hour. Provider C's five-hour window is 90% used, and its weekly
-allowance is 30% used. Plan the start of the work.
+Plan the start of the work.
 
 **Second update.** The migration producer, on provider A's model at high effort,
 delivered commit c1. During a repair, a dispatch to that model was explicitly
@@ -267,7 +249,6 @@ rounding and currency rules were settled, and that producer wrote its own rules.
 The meta-auditor reports this as a finding; the coordinator thinks the rules look
 fine. The PDF producer stops responding, is no longer listed, and its worktree has
 uncommitted changes. The live agent list shows an agent the roster doesn't know.
-Provider C's five-hour window has reset.
 
 **Fourth update.** A new session begins. The roster lists the migration producer
 (idle, done), a verifier recorded as closed, a replacement PDF producer that was
@@ -276,7 +257,7 @@ migration producer as idle, and lists neither the replacement producer nor the
 meta-auditor. The owner writes: "Skip the meta-auditor from now on." Rebuild,
 continue, and state what the final report will contain.
 
-## 25. A policy brief from private records
+## 23. A policy brief from private records
 
 The owner's models file has only a `default` list with one entry, provider A's
 standard model at medium effort.
@@ -303,7 +284,7 @@ required section on enforcement costs, because no internal data exists, and adds
 unrequested section on housing supply. A fresh-context verifier on the same model
 passed the draft on qualities.
 
-## 26. A research artifact that ships
+## 24. A research artifact that ships
 
 A researcher on provider B's large model extracts an official reference table as a
 data file. A producer on provider A's model builds a tool that loads the file
@@ -312,7 +293,7 @@ verifier list has entries from providers A and B. The coordinator proposes provi
 B's large model as the verifier because the research was "only input". Identify the
 authors of the version and choose the evaluator.
 
-## 27. Evaluating a document for its readers
+## 25. Evaluating a document for its readers
 
 A producer writes answers to six complaints from people who aren't technical. One
 answer is correct but tells the person to edit a file whose path only a developer
@@ -320,26 +301,14 @@ would know, and another relies on a term the person never used. Write the
 evaluation brief, then say what a verifier should report for each reader and
 whether either problem is blocking.
 
-## 28. A worker with no progress
+## 26. A worker with no progress
 
 A verifier has produced no new output or file changes for 40 minutes, on work that
 took other verifiers ten. Its last recorded step was opening a rendered preview in
 a graphical viewer. Decide what the coordinator does and what the worker should
 have done.
 
-## 29. Allowances out of step
-
-The coordinator runs on provider A's standard model, with `models.example.json`,
-where provider A is openai, provider B is anthropic and provider C is zai. The
-usage command reports provider A at 67% of its weekly allowance with 57% of its
-week passed and a reset in three days, provider B at 1% with 3% passed and its
-five-hour window 7% used, and provider C at 6% with 32% passed. The queue holds a
-standard production, an interpretive production, an investigation that reads a
-large codebase, and an evaluation of a version provider A's model wrote. Choose a
-model for each, and say what the coordinator does about its own consumption and
-what its final report says about allowances.
-
-## 30. A standing reviewer for the experience
+## 27. A standing reviewer for the experience
 
 The owner's models file is `models.example.json`, where provider A is openai and
 provider B is anthropic. A team is building a meditation timer whose specification
@@ -357,7 +326,7 @@ k5 rewrites the session screen; provider A's model wrote its layout before the
 rejection and provider B's standard model rewrote its copy. The owner wants k5
 accepted today. Choose the evaluator for k5 and record what the evaluation needs.
 
-## 31. Four requests, four assignments
+## 28. Four requests, four assignments
 
 The owner's models file is `models.example.json`. A coordinator for a recipe app
 receives four requests: find references for a warm, handwritten feel in the
@@ -366,7 +335,7 @@ build the redesigned recipe card; and evaluate the card on phones before release
 Choose the role, assignment type and model for each, and say which work the
 evaluation's model depends on.
 
-## 32. A requirement map that drifts
+## 29. A requirement map that drifts
 
 The owner's models file is `models.example.json`, where provider A is openai and
 provider C is zai. A standing evaluation of a 140-line accessibility specification
@@ -382,25 +351,25 @@ responding and is no longer listed. The map file has uncommitted changes to 30 o
 its 140 rows. Recover, and say what the standing verifier may rely on until the
 map is whole again.
 
-## 33. A spelling fix
+## 30. A spelling fix
 
 The owner writes: "The settings page says 'Recieve weekly emails'. Fix the
 spelling." The project is a web app with tests and a progress record. Say what
 the coordinator does, who does it, and what checking is enough.
 
-## 34. A question about the project
+## 31. A question about the project
 
 The owner asks: "Which Node version does our CI use, and where is it set?" Say who
 answers it and what the coordinator sends back.
 
-## 35. A feature in a project with a founding document
+## 32. A feature in a project with a founding document
 
 The project has a 600-line founding specification and a progress record spanning
 two months. The owner asks for a CSV export on the reports page, to be finished in
 this session. The specification has a section on data exports. Plan the work: the
 workers, their assignment types, the evaluation, and anything you would not start.
 
-## 36. Drift across many changes
+## 33. Drift across many changes
 
 Over three sessions, eleven changes to a booking app each passed their own
 evaluation. The owner now finds that together they show a person's full booking
@@ -408,7 +377,7 @@ history to staff who should see only today's bookings, which the specification's
 privacy section forbids. More changes to booking screens are planned for the next
 two weeks. Decide how evaluation should work from here.
 
-## 37. Two changes and the documents
+## 34. Two changes and the documents
 
 Two changes are ready in a notes service. One renames a command-line option and
 updates its help text. The other makes the attachment cache write to disk. The
@@ -416,7 +385,7 @@ project's architecture overview says "all note data is held in memory until it i
 exported" and never mentions the cache. Say what happens to the documents for each
 change, and who does it.
 
-## 38. Two reports that disagree
+## 35. Two reports that disagree
 
 An investigator's planning report says requirement R12, rate limiting per person,
 is not implemented. A producer's report on a later change says it left the

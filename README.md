@@ -3,10 +3,10 @@
 A Codex/OpenCodex skill for coordinating agent teams: defined roles,
 owner-configured model lists, research and investigation, independent evaluation,
 worker lifecycle, auditing of coordinator judgment, and project-local learning. It
-aims to deliver what the owner asked for, in priority order, spending each
-provider's allowance only on work that improves the outcome and keeping the
-providers' allowances in step, including the cost of improving the method. Neither
-its installation nor its tests show improved real delivery efficiency.
+aims to deliver what the owner asked for, in priority order, giving each assignment
+to the model that does that work best and spending only on work that improves the
+outcome, including the cost of improving the method. Neither its installation nor
+its tests show improved real delivery efficiency.
 
 ## Install
 
@@ -53,12 +53,11 @@ maps every assignment type. A minimal file needs only a `default` list:
 
 Add `model_lists` for the assignment types you want to route differently, including
 lists that use the same model at a different effort, naming each provider at most
-once per list, and `providers` notes about limits that affect capacity. If a
-command can print each provider's allowance use and reset times, name it as
-`usage_command` so coordinators can keep allowances in step. Without a models file,
-workers run on the session's own model. To keep the file somewhere else, name its
-path in your personal instructions. See [model choice](references/model-choice.md)
-for the format and how entries are chosen.
+once per list, and `providers` notes such as concurrency limits. Without a models
+file, workers run on the session's own model. To keep the file somewhere else, name
+its path in your personal instructions. See
+[model choice](references/model-choice.md) for the format and how entries are
+chosen.
 
 ## Use
 

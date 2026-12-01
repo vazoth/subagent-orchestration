@@ -59,8 +59,7 @@ For a model choice experiment, record the assignment type, actual model, provide
 and effort, relevant context, cache and tool conditions, competing provider demand,
 actual failed dispatches if any, and later rereads, repairs and evaluation. Assess
 the role-specific outcome and full delivery cost rather
-than treating raw token volume or benchmark rank as delivered value. Do not invent
-allowance attribution when account use is shared.
+than treating raw token volume or benchmark rank as delivered value.
 
 Include measurement and auditing costs in the comparison. A changing business scope
 or shared account use may prevent causal attribution: report that limitation rather

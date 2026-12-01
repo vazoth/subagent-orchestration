@@ -116,13 +116,15 @@ investigators it affects.
 4. Choose a model from that type's model list: usually the first entry that suits
    the work, has the tools it needs and has capacity. For an evaluation, apply the
    independence rule below.
-5. Use the entry's effort. You may choose another effort the runtime supports for
-   the same model when the assignment clearly needs more or less judgment than its
-   type assumes; record why. An assignment type marked `requires_owner_approval`
-   must have the owner's approval of the specific question before launch. While
-   that approval is pending or refused, you must not raise the effort of any
-   assignment on the same question; you may put the question to an assignment type
-   that needs no approval, at its listed effort.
+5. Use the entry's effort. Raise it for the same model when the assignment has
+   interacting constraints, broad impact, a hard diagnosis or serious consequences
+   for a missed failure, and lower it when the work needs less judgment than its
+   type assumes; record why. Effort, not a separate assignment type, carries
+   difficulty. An assignment type marked `requires_owner_approval` must have the
+   owner's approval of the specific question before launch. While that approval is
+   pending or refused, you must not raise the effort of any assignment on the same
+   question; you may put the question to an assignment type that needs no
+   approval, at its listed effort.
 6. Write the brief.
 7. Launch the worker with the runtime's native in-turn launcher, passing the role
    file's absolute path, the brief, the model and the effort. Record the worker in

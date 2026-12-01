@@ -13,7 +13,7 @@
     { "provider": "provider-a", "model": "model-id", "reasoning_effort": "medium" }
   ],
   "model_lists": {
-    "producer.focused": [
+    "producer.routine": [
       { "provider": "provider-a", "model": "model-id", "reasoning_effort": "low" }
     ]
   }
@@ -138,11 +138,11 @@ remove owner approval, permissions, evidence obligations or independent
 evaluation. For a worker whose model fails during an assignment, recover as
 `references/worker-lifecycle.md` describes.
 
-Difficulty or poor results may justify a different assignment type or model, but
-they are not unavailability. Resolve actual tool, authority and environment
-blockers instead of treating them as model quality failures. When an owner
-instruction overrides a model list, follow it and report any loss of provider
-variety or fallback.
+Difficulty or poor results may justify a higher effort, a different assignment type
+or a different model, but they are not unavailability. Resolve actual tool,
+authority and environment blockers instead of treating them as model quality
+failures. When an owner instruction overrides a model list, follow it and report
+any loss of provider variety or fallback.
 
 ## Evaluate and retain learning
 

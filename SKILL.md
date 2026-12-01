@@ -17,7 +17,7 @@ improving the method. Activity alone is not progress.
   **investigator**, **producer**, **verifier**, **consultant** and
   **meta-auditor**. Each role has one file in `roles/`.
 - **Assignment type**: a named kind of assignment for one worker role, such as
-  `producer.focused`. It decides which model list applies and whether launching
+  `producer.routine`. It decides which model list applies and whether launching
   it needs the owner's approval. `assignment-types.json` defines every type with a
   `use_when` sentence.
 - **Model list**: the owner's ordered list of models for an assignment type. Each

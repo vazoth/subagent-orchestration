@@ -88,10 +88,11 @@ processes or user-visible tasks. Role files guide behaviour; they do not enforce
 permissions. If the runtime cannot launch a worker, report that gap and continue
 only work already authorised.
 
-**Allowances.** Among entries that suit the assignment, choose the provider whose
-allowance is furthest behind its reset window, reading usage with the models file's
-`usage_command` when it has one. `references/model-choice.md` describes how.
-Keep a productive worker instead of moving its work to balance load.
+**Allowances.** Take the first suitable entry. List order reflects which model does
+that work best. Keep allowances in step through which work you delegate and how
+much of it, reading usage with the models file's `usage_command` when it has one,
+as `references/model-choice.md` describes. Keep a productive worker instead of
+moving its work to balance load.
 
 **Independence.** An evaluation's brief must name the version under evaluation and
 the models that produced or materially changed it, including repairs and your own

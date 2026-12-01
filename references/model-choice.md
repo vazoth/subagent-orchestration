@@ -31,38 +31,50 @@ one provider for independence.
 
 ## Choosing an entry
 
-Usually take the first entry that suits the work, has the tools and access it
-needs and whose provider is not ahead of its allowance window. Choosing a later
-entry for suitability or to keep allowances in step is a choice within the list;
-record the reason. Missing tools, modality, context or
-approval make an entry unsuitable for the assignment. They are not evidence that
-the model is unavailable, and neither is a provider being ahead of its window.
-Treating an entry as unavailable must rest on the failure evidence below.
+Take the first entry that suits the work, has the tools and access it needs and
+has capacity. List order is the owner's judgment of which model does that kind of
+work best, so the entries are not interchangeable. Choosing a later entry for
+suitability or capacity is a choice within the list; record the reason. Missing
+tools, modality, context or approval make an entry unsuitable for the assignment.
+They are not evidence that the model is unavailable. Treating an entry as
+unavailable must rest on the failure evidence below.
 
-Lists that span several providers give more room to keep allowances in step and
-evaluations independent. A list with one provider is valid.
+Lists that span several providers keep evaluations independent and leave a
+fallback when one provider is exhausted. A list with one provider is valid.
 
 ## Keeping allowances in step
 
-The model must suit the work first. Among entries that suit it, prefer the provider
-whose allowance is furthest behind its reset window, meaning the share of the
-window that has passed most exceeds the share of the allowance used. Avoid a
-provider whose short window, such as a five-hour limit, is nearly spent when
-another suitable entry exists. Compare providers by these shares, never by raw
-tokens, prices or nominal multipliers.
+Allowance left unused at a reset is lost, and a provider used up early leaves the
+work it does best without its model. Keep each provider's allowance in step with
+its reset window through which work you delegate and how much of it. Never move an
+assignment to a model less suited to it only to even out usage.
 
 When the models file has a `usage_command`, run it at the start of a session and
 before launching each batch of assignments, and keep the readings in the progress
 record. Without one, estimate from the provider notes and the work this session
 has launched, weighted by how much each assignment reads and writes, its tool loops
-and its likely rework.
+and its likely rework. A provider is behind when the share of its window that has
+passed exceeds the share of its allowance used, and ahead in the opposite case.
+Compare providers by these shares, never by raw tokens, prices or nominal
+multipliers.
 
-Count all demand on a provider: your own session, retained workers, queued
-assignments and the meta-auditor. A coordinator's own session is often the largest
-consumer. When your provider is ahead of its window, hand reading-heavy work to an
-investigator on a provider that is behind. Your final report gives the readings at
-the start and end, and, when your own provider pulled ahead, which provider should
-run the next coordinator session.
+- Your own session is often the largest consumer. Delegate substantive work instead
+  of doing it yourself, and hand reading-heavy work to investigators.
+- When a provider is behind and will clearly have allowance left at its reset, use
+  it for work its models are listed for that improves the outcome, such as a
+  further independent evaluation, a deeper investigation or a research pass the
+  owner's priorities support. Work that does not improve the outcome is waste even
+  when the allowance would otherwise be lost.
+- When a provider's remaining allowance won't last until its reset at the current
+  pace, keep it for the assignments where its models come first in the list, and
+  take the next entry where they come later. When its short window, such as a
+  five-hour limit, is nearly spent, wait for that window when the assignment can
+  wait.
+
+Your final report gives the readings at the start and end, and, when your own
+provider pulled ahead, which provider should run the next coordinator session.
+When readings stay out of step across sessions, propose a change to the owner's
+models file with the evidence. The owner decides.
 
 Do not abandon a productive worker's context just to redistribute load. Higher
 effort and cheaper tokens are not better by themselves.

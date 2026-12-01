@@ -40,7 +40,10 @@ They are not evidence that the model is unavailable. Treating an entry as
 unavailable must rest on the failure evidence below.
 
 Lists that span several providers keep evaluations independent and leave a
-fallback when one provider is exhausted. A list with one provider is valid.
+fallback when one provider is exhausted. List each provider at most once: limits
+and outages usually affect a whole provider, so a second model from the same
+provider rarely helps when the first fails, and adds little independence. A list
+with one provider is valid.
 
 ## Keeping allowances in step
 

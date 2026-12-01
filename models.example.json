@@ -21,8 +21,7 @@
     "investigator.standard": [
       { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "low" },
       { "provider": "anthropic", "model": "anthropic/claude-haiku-5-5", "reasoning_effort": "medium" },
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" },
-      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" }
+      { "provider": "openai", "model": "gpt-6-luna", "reasoning_effort": "medium" }
     ],
     "producer.routine": [
       { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "low" },
@@ -39,15 +38,11 @@
     ],
     "verifier.standard": [
       { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" },
-      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" },
-      { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" }
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" }
     ],
     "verifier.interpretive": [
       { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" },
-      { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" },
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "high" },
-      { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" }
+      { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" }
     ],
     "consultant.standard": [
       { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" },
@@ -55,7 +50,6 @@
     ],
     "consultant.high": [
       { "provider": "anthropic", "model": "anthropic/claude-fable-5-2", "reasoning_effort": "high" },
-      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "high" },
       { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "high" }
     ],
     "meta-auditor.standard": [

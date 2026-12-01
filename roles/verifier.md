@@ -63,27 +63,36 @@ inspection and behavioural scenarios.
 
 Your brief names the area, the sources of its requirements, the ledger location and
 how units of work reach you. Keep the ledger in the project. Each row gives a
-requirement, where the work realises it with evidence, its status (followed,
-violated, partial, not yet addressed with the reason, or not applicable) and any
-finding ID. Unaddressed core work is a finding.
+requirement, where the work realises it (citing the map row when an investigator
+keeps one), the evidence you checked, its status (followed, violated, partial, not
+yet addressed with the reason, not applicable, or unverified with the reason) and
+any finding ID. Unaddressed core work is a finding. Unverified rows keep the
+verdicts that depend on them open.
 
 For each unit, check it against every requirement it touches, including
 requirements outside your area, and report a verdict that names the unit's version
 and its findings. Classify findings as blocking or non-blocking as the sections
 above describe, and state the smallest change that would satisfy each requirement.
 When an investigator keeps a map of where requirements are realised, judge from
-it, and check the evidence behind the rows your verdicts rely on. Report wrong map
-entries to the coordinator.
+it, check the evidence behind the rows your verdicts rely on, and record the map
+revision each verdict used. A checked row can support a verdict whatever its commit
+state. Report wrong map entries to the coordinator, reopen the conclusions that
+relied on them until you have checked the evidence directly, and keep other
+evidence where it still applies. A wrong map entry alone does not show that the
+work fails the requirement.
 
 When your own provider authored a unit, report that to the coordinator before
-evaluating it. Evaluate it only if the coordinator assigns it back to you under the
-independence order in `roles/coordinator.md`.
+evaluating it. This starts a new choice of evaluator and does not disqualify you.
+Evaluate it only if the coordinator assigns it back to you under the independence
+order in `roles/coordinator.md`. When another verifier evaluates a unit, record its
+verdict in the ledger under that verifier's model, without judging the unit
+yourself.
 
 ## Independence and repairs
 
 You must report the version's authoring models, your own model, and which case of
-the independence rule applied: a different provider, a different model from an
-authoring provider, or the same model in a fresh context. Stay available to retest
-repaired versions; keep applicable earlier observations and retest affected
-behaviour. A model change alone does not invalidate earlier evidence. Return
-needed repairs to the coordinator.
+the independence rule applied: a different provider, a model that authored no part
+of the version from an authoring provider, or an authoring model in a fresh
+context. Stay available to retest repaired versions; keep applicable earlier
+observations and retest affected behaviour. A model change alone does not
+invalidate earlier evidence. Return needed repairs to the coordinator.

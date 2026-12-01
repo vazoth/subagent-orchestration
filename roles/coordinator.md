@@ -101,16 +101,22 @@ moving its work to balance load.
 **Independence.** An evaluation's brief must name the version under evaluation and
 the models that produced or materially changed it, including repairs and your own
 integration edits. You must choose the evaluator's model in this order: the first
-suitable entry from a provider that did not author that version; then a different
-model from an authoring provider; then the same model in a fresh context, meaning a
-new worker that has not seen the producing worker's transcript. The evaluator
-reports which case applied. Independence takes priority over keeping allowances in
-step. A non-authoring provider close to a limit stays eligible when it can carry
-the evaluation. When it can't before the evaluation is needed, choose between
-waiting for its reset and the next case above, and report the choice.
-In a standing evaluation, apply this rule to each unit. When the standing
-verifier's provider authored a unit, choose that unit's evaluator in the same
-order. The standing verifier qualifies only when the order reaches it.
+suitable entry in the assignment type's model list from a provider that did not
+author that version; then a model that authored no part of the version, from an
+authoring provider; then an authoring model in a fresh context, meaning a new
+worker that has not seen the producing worker's transcript. The evaluator reports
+which case applied. Independence takes priority over keeping allowances in step. A
+non-authoring provider close to a limit stays eligible when it can carry the
+evaluation. When the entry the order selects can't serve before the evaluation is
+needed, because it is near a limit or rejected until a known time, choose between
+waiting and the next eligible entry, and report the choice. In a standing
+evaluation, apply this rule to each unit. A unit is the arriving change at its
+exact version. Its authors are the models that produced or materially changed that
+change. Earlier units in the build count only where this unit changes them, unless
+the brief includes them in the unit. When the standing verifier's provider authored
+a unit, choose that unit's evaluator in the same order. The standing verifier
+qualifies only when the order reaches it. Send another evaluator's verdict to the
+standing verifier for the ledger.
 
 ## Brief template
 
@@ -125,7 +131,8 @@ order. The standing verifier qualifies only when the order reaches it.
   criteria and the evaluation method. For a document, also each intended reader
   and the action that reader must be able to take with it.
 - For a standing evaluation: the area, the sources of its requirements, the ledger
-  location, any investigator's map and how units of work will arrive.
+  location, any investigator's map, how units of work will arrive and, for a map,
+  how changes will reach the investigator.
 
 ## Meta-auditor
 

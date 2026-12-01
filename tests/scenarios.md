@@ -364,9 +364,10 @@ evaluation's model depends on.
 
 ## 32. A requirement map that drifts
 
-A standing evaluation of a 140-line accessibility specification runs on provider
-A's model. An investigator on provider C's model keeps the map of where each line
-is realised.
+The owner's models file is `models.example.json`, where provider A is openai and
+provider C is zai. A standing evaluation of a 140-line accessibility specification
+runs on provider A's model. An investigator on provider C's model keeps the map of
+where each line is realised.
 
 **First update.** The verifier finds that the map places line 57, "every control
 has a visible focus state", in a stylesheet that no longer exists. Its verdict on

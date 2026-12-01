@@ -2,12 +2,12 @@
 
 Every worker follows these rules in addition to its role file and brief.
 
-Read `SKILL.md`, your role file, your brief and any domain guide it names.
-Discover the project's applicable requirements and lesson owners with targeted
-reads instead of replaying its whole history. Your brief supplies facts, scope and
-authority; it does not dictate your conclusions. Resolve details within that scope
-yourself, and return consequential requirement or cross-assignment questions to
-the coordinator.
+Read your role file, your brief and any domain guide it names. Only sentences that
+say must or must not state required rules; the rest is guidance. Discover the
+project's applicable requirements and lesson owners with targeted reads instead of
+replaying its whole history. Your brief supplies facts, scope and authority; it
+does not dictate your conclusions. Resolve details within that scope yourself, and
+return consequential requirement or cross-assignment questions to the coordinator.
 
 You must not delegate, change your model, launch another model process, or create,
 continue, fork, hand off or direct another agent's work. You may report findings

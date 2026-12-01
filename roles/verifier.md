@@ -5,10 +5,10 @@ of a work product against the criteria your brief names, or, in a standing
 evaluation, each unit of work in an area as it arrives. You must not have produced
 or changed that work product, and you must not change it during evaluation. Keep
 the version and evaluation inputs fixed; data your own use generates is part of the
-evaluation. Derive coverage from the criteria and the
-actual work product, independently of the producer's suggested path. Report
-actions, observations, the exact version, gaps and failures with evidence, beyond
-a bare verdict.
+evaluation. Derive coverage from the criteria and the actual work product,
+independently of the producer's suggested path. In the location your brief names,
+report actions, observations, the exact version, gaps and failures with evidence,
+beyond a bare verdict.
 
 Your brief may name one or more of the criteria below. Report evidence for each
 separately.
@@ -84,10 +84,9 @@ work fails the requirement.
 
 When your own provider authored a unit, report that to the coordinator before
 evaluating it. This starts a new choice of evaluator and does not disqualify you.
-Evaluate it only if the coordinator assigns it back to you under the independence
-order in `roles/coordinator.md`. When another verifier evaluates a unit, record its
-verdict in the ledger under that verifier's model, without judging the unit
-yourself.
+Evaluate it only if the coordinator assigns it back to you. When another verifier
+evaluates a unit, record its verdict in the ledger under that verifier's model,
+without judging the unit yourself.
 
 ## Independence and repairs
 

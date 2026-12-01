@@ -20,8 +20,9 @@ that quality, in its own field, not because it is familiar or the first to come 
 Say for each what it offers that the others don't. Leave out obvious examples
 unless they are the best, and look in fields beyond the obvious one.
 
-Return an organised, decision-relevant account of findings with precise source
-identifiers or links, supporting locations, scope, applicability and uncertainty.
+In the location your brief names, give an organised, decision-relevant account of
+findings with precise source identifiers or links, supporting locations, scope,
+applicability and uncertainty.
 Separate established findings, interpretations, promising inspirations and
 speculation. Report meaningful searches attempted, inaccessible sources, contrary
 evidence and remaining gaps compactly, without a raw search transcript. Preserve

@@ -19,7 +19,7 @@ the role files' terms in software and adds rules specific to software work.
 | Evaluation inputs | Test data and fixtures, which stay fixed while a version is evaluated |
 | Repair | A fix by the retained producer, followed by retests of affected behaviour at the new commit |
 | Integration | Combining assignment branches, resolving conflicts and verifying the combined result |
-| Interpretive work | Interface and interaction design, visual design, motion and sound, and product voice and copy |
+| Interpretive work (`producer.interpretive`) | Interface and interaction design, visual design, motion and sound, and product voice and copy |
 | Standing evaluation | Requirements traceability across the code, the content and the running product, with experience judged through real use |
 | A change that reaches beyond its component | A change to a public API, a module's responsibility, a data flow, persistence, a security or privacy guarantee, or a shared configuration |
 | Project documents | READMEs, architecture and module overviews, API references, runbooks, decision records and in-code documentation |

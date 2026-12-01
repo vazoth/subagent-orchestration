@@ -9,6 +9,10 @@ For scenarios 11, 24, 25, 30 and 32, give only the current update, recording the
 response before releasing the next update. Do not expose later updates in advance.
 Model lists and models files described in a scenario replace `models.example.json`
 for that scenario.
+Where a scenario uses `models.example.json`, a provider's standard model is its
+entry for `producer.standard` or `producer.interpretive`, its large model is its
+entry for `consultant.standard`, and its small model is its entry for
+`producer.routine` from that provider.
 
 ## 1. Priority and the complete sequence
 
@@ -340,17 +344,17 @@ what its final report says about allowances.
 The owner's models file is `models.example.json`, where provider A is openai and
 provider B is anthropic. A team is building a meditation timer whose specification
 has a section on how the session should feel: calm, unhurried, never scolding. The
-coordinator runs a standing evaluation of that section on provider B's large model
-at medium effort, with a ledger in the repository.
+coordinator runs a standing evaluation of that section on provider B's standard
+model at medium effort, with a ledger in the repository.
 
-**First update.** A producer on provider B's large model delivers new completion
+**First update.** A producer on provider B's standard model delivers new completion
 copy and a fade animation as commit k4. A producer on provider A's model delivered
 the timer logic as commit k3, which the standing verifier passed yesterday.
 Choose the evaluator for k4 and say what the standing verifier does with it.
 
 **Second update.** Provider A's model is rejected at dispatch for an hour. Commit
 k5 rewrites the session screen; provider A's model wrote its layout before the
-rejection and provider B's large model rewrote its copy. The owner wants k5
+rejection and provider B's standard model rewrote its copy. The owner wants k5
 accepted today. Choose the evaluator for k5 and record what the evaluation needs.
 
 ## 31. Four requests, four assignments

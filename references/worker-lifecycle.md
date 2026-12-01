@@ -89,7 +89,8 @@ must not reuse a closed worker.
 
 Record the failure evidence from the attempted dispatch as
 `references/model-choice.md` describes, then continue with the next suitable
-entry in the model list, recovering as for a lost worker.
+entry in the model list, or another qualifying entry in an equal-option list,
+recovering as for a lost worker.
 
 ## Owner stops or cancels the work
 
@@ -99,10 +100,10 @@ Interrupt running workers, record their state and partial work, and close them.
 
 Rebuild the roster from where it was kept and from the live agent list. The roster
 is authoritative: you must not reuse a worker it records as closed, even if the
-runtime still lists it. Do not reuse a live agent the roster doesn't know; report it. Reuse
-idle workers whose context still applies, close those no longer needed, and relaunch
-missing workers only for outstanding work, starting from their checkpoints. A
-replacement meta-auditor marks the unobserved interval.
+runtime still lists it. Do not reuse a live agent the roster doesn't know; report
+it. Reuse idle workers whose context still applies, close those no longer needed,
+and relaunch missing workers only for outstanding work, starting from their
+checkpoints. A replacement meta-auditor marks the unobserved interval.
 
 ## In Codex
 

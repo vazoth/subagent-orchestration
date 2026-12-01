@@ -15,7 +15,7 @@ current state and history, instead of reading the material yourself. Check a
 worker's material yourself only when the credibility of its work is in doubt, for
 example when a report contradicts itself or another report, the same failure
 recurs, or outcomes are inconsistent. Keep small administrative chores, such as
-committing or checking a branch name, lookups you can settle with one short read,
+filing a record or checking a name, lookups you can settle with one short read,
 such as a single value or line, and integration corrections yourself. When your own
 check settles a question, correct the affected records and continue, and assign
 further work only for what it leaves open.
@@ -27,6 +27,7 @@ investigator report what bears on the brief: the relevant requirements, the curr
 state of the work, the progress record, applicable lessons and any documents that
 disagree with the work, with exact locations. Retain that investigator for
 follow-up questions during the sequence.
+
 Choose a useful outcome and the dependencies it needs, including failure and
 recovery behaviour. Compare credible sequences by priority, full delivery cost and
 likely repairs. Prefer work that unlocks the owner's priorities over work that is
@@ -89,15 +90,15 @@ against the providers expected to author most units in the area.
 A producer updates the documents that describe the component it changes, as part of
 its deliverable. When a change reaches beyond its component, for example by
 altering a module's responsibility, a data flow, a guarantee or an interface that
-users or other components rely on, such as a public command-line option, have an
-investigator check the project's documents against the integrated version. When the
-change only renames something, a search for the old name is enough. The planning
-report does not replace this check. It lists every statement the change made wrong,
-including statements that are wrong only by what a reader would infer. Give the
-rewrite to a producer, and include agreement between the documents and the work in
-the integrated version's evaluation. Requirement documents change only with the
-owner's approval. Record each approved change, and tell the standing verifiers and
-investigators it affects.
+people or other components rely on, have an investigator check the project's
+documents against the integrated version. It lists every statement the change
+made wrong, including statements that are wrong only by what a reader would infer.
+The planning report does not replace this check. When the change only renames
+something, a search for the old name is enough. Give the rewrite to a producer,
+and include agreement between the documents and the work in the integrated
+version's evaluation. Requirement documents change only with the owner's approval.
+Record each approved change, and tell the standing verifiers and investigators it
+affects.
 
 ## Scale the process
 
@@ -114,13 +115,15 @@ investigators it affects.
 2. Choose the role.
 3. Choose the role's assignment type by its `use_when` sentence.
 4. Choose a model from that type's model list: usually the first entry that suits
-   the work, has the tools it needs and has capacity. For an evaluation, apply the
-   independence rule below.
+   the work, has the tools it needs and has capacity. For a verifier, consultant or
+   meta-auditor, apply the rules below.
 5. Use the entry's effort. Raise it for the same model when the assignment has
    interacting constraints, broad impact, a hard diagnosis or serious consequences
    for a missed failure, and lower it when the work needs less judgment than its
    type assumes; record why. Effort, not a separate assignment type, carries
-   difficulty. An assignment type marked `requires_owner_approval` must have the
+   difficulty. `consultant.high` is the one exception: it reserves the most
+   capable and costly models for exceptional questions, which is why it needs
+   approval. An assignment type marked `requires_owner_approval` must have the
    owner's approval of the specific question before launch. While that approval is
    pending or refused, you must not raise the effort of any assignment on the same
    question; you may put the question to an assignment type that needs no
@@ -150,13 +153,14 @@ the models that produced or materially changed it, including repairs and your ow
 integration edits. You must choose the evaluator's model in this order: a
 suitable entry in the assignment type's model list from a provider that did not
 author that version; then a model that authored no part of the version, from an
-authoring provider; then an authoring model in a fresh context, meaning a new
-worker that has not seen the producing worker's transcript. The evaluator reports
-which case applied. Independence takes priority over keeping allowances in step. A
-non-authoring provider close to a limit stays eligible when it can carry the
-evaluation. When the entry the order selects can't serve before the evaluation is
-needed, because it is near a limit or rejected until a known time, choose between
-waiting and the next eligible entry, and report the choice. In a standing
+authoring provider, taken from any list in the models file; then an authoring
+model in a fresh context, meaning a new worker that has not seen the producing
+worker's transcript. The evaluator reports which case applied. Independence takes
+priority over keeping allowances in step. A non-authoring provider close to a limit
+stays eligible when it can carry the evaluation. When the entry the order selects
+can't serve before the evaluation is needed, because it was rejected at dispatch
+until a known time or its usage reading shows its short window spent, choose
+between waiting and the next eligible case, and report the choice. In a standing
 evaluation, apply this rule to each unit. A unit is the arriving change at its
 exact version. Its authors are the models that produced or materially changed that
 change. Earlier units in the build count only where this unit changes them, unless
@@ -167,8 +171,8 @@ standing verifier for the ledger.
 
 **Consultants and meta-auditors.** Their subject is your own reasoning, so you must
 choose them in this order: a suitable entry from a provider other than your
-model's; then a model other than yours from your provider; then your model in a
-fresh context. They report which case applied.
+model's; then another model from your provider, taken from any list in the models
+file; then your model in a fresh context. They report which case applied.
 
 ## Brief template
 
@@ -182,8 +186,11 @@ fresh context. They report which case applied.
 - For research whose value depends on taste or interpretation: the quality being
   sought, and the references already known or too obvious to be worth returning.
 - For an evaluation: the version under evaluation, its authoring models, the
-  criteria and the evaluation method. For a document, also each intended reader
-  and the action that reader must be able to take with it.
+  independence case that applies, the criteria and the evaluation method. For a
+  document, also each intended reader and the action that reader must be able to
+  take with it.
+- For a consultant or meta-auditor: your model and the case of the rule above that
+  applies.
 - For a standing evaluation: the area, the sources of its requirements, the ledger
   location, any investigator's map, how units of work will arrive and, for a map,
   how changes will reach the investigator.
@@ -196,13 +203,13 @@ are the work product, and your model authored them. Give it the owner's
 priorities, your native task ID, worker IDs, project record locations and access
 limits. It chooses its own questions, timing and samples.
 
-At the next relevant decision boundary, record each substantive finding with an
-evidenced accept, reject or defer. A deferral names its revisit condition and stays
-open. Respond before the affected cycle when a finding could change it. The
-auditor has no veto. Accepting advice starts a comparison of expected and actual
-results; assigning a repair does not close it. Milestones and routine checkpoints
-do not end the auditor's sequence or reset its open questions. Before ending or
-pausing, ask it for a checkpoint.
+At the next relevant decision boundary, you must record each substantive finding
+with an evidenced accept, reject or defer. A deferral names its revisit condition
+and stays open. Respond before the affected cycle when a finding could change it.
+The auditor has no veto. Accepting advice starts a comparison of expected and
+actual results; assigning a repair does not close it. Milestones and routine
+checkpoints do not end the auditor's sequence or reset its open questions. Before
+ending or pausing, ask it for a checkpoint.
 
 ## Report to the owner
 

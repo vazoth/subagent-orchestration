@@ -119,5 +119,5 @@ file set instead; never invent an installed revision.
 On access or schema failure, stop that observation attempt, report the limitation
 once and retain its gap. Retry only when an input, available capability or actual
 state has changed. Continue other authorised work without claiming independent
-monitoring from coordinator-written summaries. Profiles cannot enforce permissions,
-wake a stopped runtime or guarantee complete visibility.
+monitoring from coordinator-written summaries. Role files cannot enforce
+permissions, wake a stopped runtime or guarantee complete visibility.

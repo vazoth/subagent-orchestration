@@ -20,26 +20,29 @@
 }
 ```
 
-`model_lists` maps assignment types from `assignment-types.json` to ordered
-entries. `default`, `providers` and `usage_command` are optional. Write each model
-ID the way the runtime expects it, and each effort as a value the runtime supports
-for that model. `usage_command` is a shell command that prints each provider's
-current allowance use and reset times. A provider names the model maker and the
-allowance pool its models draw from. Two provider names that share one allowance
-count as one pool for capacity decisions, and two names for the same maker count as
-one provider for independence.
+`model_lists` maps assignment types from `assignment-types.json` to lists of
+entries in order of preference, except for verifiers, consultants and
+meta-auditors, whose entries are equal options. `default`, `providers` and
+`usage_command` are optional. Write each model ID the way the runtime expects it,
+and each effort as a value the runtime supports for that model. `usage_command` is
+a shell command that prints each provider's current allowance use and reset times.
+A provider names the model maker and the allowance pool its models draw from. Two
+provider names that share one allowance count as one pool for capacity decisions,
+and two names for the same maker count as one provider for independence.
 
 ## Choosing an entry
 
-Take the first entry that suits the work, has the tools and access it needs and
-has capacity. List order is the owner's judgment of which model does that kind of
-work best, so the entries are not interchangeable. Choosing a later entry for
-suitability or capacity is a choice within the list; record the reason. The lists
-for verifiers, consultants and meta-auditors are equal options instead: the
-authors of the work, or the coordinator's provider, decide among them, as
-`roles/coordinator.md` describes. Missing tools, modality, context or approval
-make an entry unsuitable for the assignment. They are not evidence that the model
-is unavailable. Treating an entry as unavailable must rest on the failure evidence
+Take the first entry that suits the work, has the tools and access it needs and has
+capacity. List order is the owner's judgment of which model does that kind of work
+best, so the entries are not interchangeable. Choosing a later entry for
+suitability or capacity is a choice within the list; record the reason. Capacity
+means the provider can take the work now, within its limits and concurrency;
+allowance pace alone never moves work down an ordered list. The lists for
+verifiers, consultants and meta-auditors are equal options instead: the authors of
+the work, or the coordinator's provider, decide among them, as
+`roles/coordinator.md` describes. Missing tools, modality, context or approval make
+an entry unsuitable for the assignment. They are not evidence that the model is
+unavailable. Treating an entry as unavailable must rest on the failure evidence
 below.
 
 Lists that span several providers keep evaluations independent and leave a
@@ -72,10 +75,10 @@ multipliers.
   owner's priorities support. Work that does not improve the outcome is waste even
   when the allowance would otherwise be lost.
 - When a provider's remaining allowance won't last until its reset at the current
-  pace, keep it for the assignments where its models come first in the list, and
-  take the next entry where they come later. When its short window, such as a
-  five-hour limit, is nearly spent, wait for that window when the assignment can
-  wait.
+  pace, save it for the work its models lead: give it no optional work, and when
+  its short window, such as a five-hour limit, is nearly spent, wait for that window
+  when the assignment can wait. Work its models lead stays with them unless the
+  entry is unsuitable or a dispatch actually fails.
 
 Your final report gives the readings at the start and end, and, when your own
 provider pulled ahead, which provider should run the next coordinator session.
@@ -138,18 +141,19 @@ conditions; then attempt again instead of relying on stale evidence.
 
 ## When entries fail
 
-Use the next suitable entry after an established failure. If every entry fails,
-report the evidence and continue only independent authorised work, without
-claiming success or spending money the owner has not approved. A fallback cannot
-remove owner approval, permissions, evidence obligations or independent
-evaluation. For a worker whose model fails during an assignment, recover as
-`references/worker-lifecycle.md` describes.
+Use the next suitable entry after an established failure, or, in an equal-option
+list, another entry that qualifies. If every entry fails, report the evidence and
+continue only independent authorised work, without claiming success or spending
+money the owner has not approved. A fallback cannot remove owner approval,
+permissions, evidence obligations or independent evaluation. For a worker whose
+model fails during an assignment, recover as `references/worker-lifecycle.md`
+describes.
 
-Difficulty or poor results may justify a higher effort, a different assignment type
-or a different model, but they are not unavailability. Resolve actual tool,
-authority and environment blockers instead of treating them as model quality
-failures. When an owner instruction overrides a model list, follow it and report
-any loss of provider variety or fallback.
+Difficulty or poor results may justify a higher effort, or another assignment type
+when the work turns out to be a different kind, but they are not unavailability.
+Resolve actual tool, authority and environment blockers instead of treating them as
+model quality failures. When an owner instruction overrides a model list, follow it
+and report any loss of provider variety or fallback.
 
 ## Evaluate and retain learning
 

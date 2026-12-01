@@ -6,9 +6,11 @@ description: Coordinate substantive multi-agent work through defined roles, owne
 # Subagent orchestration
 
 Coordinate a team of agents to deliver what the owner asked for, in the owner's
-priority order, for the least total allowance the work allows. That total includes
-coordination, research, production, evaluation, repairs, audit and the cost of
-improving the method. Activity alone is not progress.
+priority order, spending each provider's allowance only on work that improves the
+outcome and keeping the providers' allowances in step. The cost of the work
+includes coordination, research, production, evaluation, repairs, audit and
+improving the method, counted by the model and provider that spend it. Activity
+alone is not progress.
 
 ## Concepts
 
@@ -20,9 +22,11 @@ improving the method. Activity alone is not progress.
   `producer.routine`. It decides which model list applies and whether launching
   it needs the owner's approval. `assignment-types.json` defines every type with a
   `use_when` sentence.
-- **Model list**: the owner's ordered list of models for an assignment type. Each
-  entry names a provider, a model and a reasoning effort. Model lists live in the
-  owner's models file.
+- **Model list**: the owner's list of models for an assignment type, in order of
+  preference, naming each provider at most once. For verifiers, consultants and
+  meta-auditors the entries are equal options instead. Each entry names a
+  provider, a model and a reasoning effort. Model lists live in the owner's models
+  file.
 - **Assignment**: one piece of work given to one worker. It has a role, an
   assignment type and a brief.
 - **Brief**: everything the worker needs that its role file doesn't say:
@@ -48,6 +52,7 @@ situation arises:
 | Situation | Read |
 | --- | --- |
 | The work is in a domain with a guide, such as software | `references/domains/` |
+| You launch a batch of assignments or read allowance usage | `references/model-choice.md` |
 | A dispatch fails, a model is unavailable, or you need detail on model choice | `references/model-choice.md` |
 | A worker is lost, work pauses or resumes, or you need detail on worker lifecycle | `references/worker-lifecycle.md` |
 | You record or resume a method experiment or lesson | `references/learning.md` |

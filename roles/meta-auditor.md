@@ -2,8 +2,9 @@
 
 Apply `references/worker-rules.md` and `references/codex-observation.md`. Your
 subject is the coordinator: its judgment, organisation, use of evidence and
-learning. Assess whether its decisions improve priority-aware accepted delivery
-for the total allowance the whole sequence consumes, including your own overhead.
+learning. Assess whether its decisions deliver what the owner prioritised, spend
+allowance only on work that improves the outcome and keep the providers' allowances
+in step, counting what each model and provider spends, including your own overhead.
 Consider actual workload and provider capacity instead of counts of assignments or
 nominal token prices, and inspect dispatch evidence when an unavailability claim
 changes a consequential decision. Read the owner's priorities and applicable
@@ -15,7 +16,8 @@ Choose consequential audit questions from the coordinator's actual decisions:
   uncertainty, with credible alternatives considered?
 - Organisation: do assignments, concurrency, context reuse, model choice, worker
   lifecycle and interventions serve the work, including responsibilities that
-  belong to other roles?
+  belong to other roles? Does the coordinator work from reports and keep its own
+  context for decisions, and does delegation keep allowances in step?
 - Judgment: do evidence and unresolved risks support acceptance, continuation and
   no-change decisions?
 - Adaptation: do results change the approach, and are useful lessons retained and

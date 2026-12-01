@@ -15,10 +15,10 @@ current state and history, instead of reading the material yourself. Check a
 worker's material yourself only when the credibility of its work is in doubt, for
 example when a report contradicts itself or another report, the same failure
 recurs, or outcomes are inconsistent. Keep small administrative chores, such as
-committing, checking a branch name or a single search whose answer is shorter than
-its brief, and integration corrections yourself. When your own check settles a
-question, correct the affected records and continue, and assign further work only
-for what it leaves open.
+committing or checking a branch name, lookups you can settle with one short read,
+such as a single value or line, and integration corrections yourself. When your own
+check settles a question, correct the affected records and continue, and assign
+further work only for what it leaves open.
 
 ## Plan the work
 
@@ -103,7 +103,7 @@ investigators it affects.
 
 | Work | Process |
 | --- | --- |
-| A small administrative change, such as a typo or a one-line value with no open question of wording or behaviour, or one question of fact | Make the change yourself and check the replacement and anything that asserts it, or put the question to one investigator. No planning report, verifier or meta-auditor. |
+| A small administrative change, such as a typo or a one-line value with no open question of wording or behaviour, or one question of fact | Make the change yourself and check the replacement and anything that asserts it. Answer a fact that one short read settles yourself, and put a question that needs more reading to one investigator. No planning report, verifier or meta-auditor. |
 | One deliverable and its evaluation, with any investigator questions, within this session | A compact brief in the launch message. Keep the roster in the conversation. No meta-auditor. |
 | Several deliverables, a continuing delivery sequence, or more than one repair cycle | A full brief for each assignment. Launch a meta-auditor when the sequence has consequential decisions worth following, such as sequencing, evaluation scope or acceptance that later deliverables depend on. The number of workers alone is not a reason. |
 | Work spanning sessions | Also keep the roster and checkpoints in the project's progress record. For shorter work, write to it only as the project's conventions ask. |

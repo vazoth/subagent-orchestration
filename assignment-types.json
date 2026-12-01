@@ -13,9 +13,9 @@
     "producer.interpretive-difficult": { "role": "producer", "use_when": "A deliverable that is both interpretive and difficult, such as setting a direction among open-ended alternatives." },
     "verifier.standard": { "role": "verifier", "use_when": "Independently evaluate a specific version of a work product, or keep a standing evaluation of an area of the requirements, against named criteria." },
     "verifier.interpretive": { "role": "verifier", "use_when": "Independently evaluate a version, or keep a standing evaluation, where the main criteria are experiential qualities, such as how an interface feels in use, visual or sound design, voice and copy, or creative writing." },
-    "verifier.difficult": { "role": "verifier", "use_when": "Independently evaluate a version where a missed failure would have serious consequences or the criteria are hard to apply." },
+    "verifier.difficult": { "role": "verifier", "use_when": "Independently evaluate a version, or keep a standing evaluation, where a missed failure would have serious consequences or the criteria are hard to apply." },
     "consultant.standard": { "role": "consultant", "use_when": "Weigh the options for one consequential choice the coordinator faces." },
     "consultant.high": { "role": "consultant", "use_when": "Weigh the options for an exceptionally hard, consequential choice.", "requires_owner_approval": true },
-    "meta-auditor.standard": { "role": "meta-auditor", "use_when": "Audit the coordinator's decisions across a delivery sequence with several workers or repeated repair cycles." }
+    "meta-auditor.standard": { "role": "meta-auditor", "use_when": "Audit the coordinator's decisions across a delivery sequence with several deliverables or repeated repair cycles." }
   }
 }

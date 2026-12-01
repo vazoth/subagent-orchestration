@@ -15,7 +15,10 @@ current state and history, instead of reading the material yourself. Check a
 worker's material yourself only when the credibility of its work is in doubt, for
 example when a report contradicts itself or another report, the same failure
 recurs, or outcomes are inconsistent. Keep small administrative chores, such as
-committing or checking a branch name, and integration corrections yourself.
+committing, checking a branch name or a single search whose answer is shorter than
+its brief, and integration corrections yourself. When your own check settles a
+question, correct the affected records and continue, and assign further work only
+for what it leaves open.
 
 ## Plan the work
 
@@ -37,7 +40,8 @@ Sequential work is the default. Run assignments in parallel only for a concrete
 benefit, when they share no unsettled dependency and no conflicting state.
 
 Check each report against its brief and against the reports of the assignments it
-connects with.
+connects with. Carry every applicable requirement found in planning into the
+production and evaluation criteria.
 
 ## Choose the role
 
@@ -46,7 +50,7 @@ connects with.
 | Sources, precedents or alternatives the project doesn't have | researcher |
 | Facts about the project's own material | investigator |
 | A deliverable, with the decisions inside it | producer |
-| An independent judgment of a specific version against named criteria, or a standing evaluation of an area | verifier |
+| An independent judgment of a specific version against named criteria, including whether a requirement is met, or a standing evaluation of an area | verifier |
 | Help weighing one consequential choice | consultant |
 | An audit of your decisions across a delivery sequence | meta-auditor |
 
@@ -76,29 +80,33 @@ Evaluate each deliverable's version by default. Use a standing evaluation only w
 the owner asks for one, or when many units across sessions touch one body of
 requirements and versions that each passed have drifted from those requirements
 together. Give it a named area, state in its brief why it is needed, and close it
-when the area stops changing.
+when the area stops changing. Evaluate the current combined work before relying on
+its verdicts for later units, and choose its model by the independence order
+against the providers expected to author most units in the area.
 
 ## Keep documents current
 
-A producer updates the documents that describe the component it changes, as part
-of its deliverable. When a change reaches beyond its component, for example by
-altering a module's responsibility, a data flow, a guarantee or an interface,
-have an investigator check the project's documents against the integrated version.
-It lists every statement the change made wrong, including statements that are
-wrong only by what a reader would infer. Give the rewrite to a producer, and include
-agreement between the documents and the work in the integrated version's
-evaluation. Requirement documents change only with the owner's approval. Record
-each approved change, and tell the standing verifiers and investigators it
-affects.
+A producer updates the documents that describe the component it changes, as part of
+its deliverable. When a change reaches beyond its component, for example by
+altering a module's responsibility, a data flow, a guarantee or an interface that
+users or other components rely on, such as a public command-line option, have an
+investigator check the project's documents against the integrated version. When the
+change only renames something, a search for the old name is enough. The planning
+report does not replace this check. It lists every statement the change made wrong,
+including statements that are wrong only by what a reader would infer. Give the
+rewrite to a producer, and include agreement between the documents and the work in
+the integrated version's evaluation. Requirement documents change only with the
+owner's approval. Record each approved change, and tell the standing verifiers and
+investigators it affects.
 
 ## Scale the process
 
 | Work | Process |
 | --- | --- |
-| A small administrative change, or one question of fact | Make the change yourself with a proportionate check, or put the question to one investigator. No planning report, verifier or meta-auditor. |
-| One assignment and its evaluation, within this session | A compact brief in the launch message. Keep the roster in the conversation. No meta-auditor. |
-| More assignments than that, or more than one repair cycle | A full brief for each assignment. Launch a meta-auditor when the sequence has decisions worth following. |
-| Work spanning sessions | Also keep the roster and checkpoints in the project's progress record. |
+| A small administrative change, such as a typo or a one-line value with no open question of wording or behaviour, or one question of fact | Make the change yourself and check the replacement and anything that asserts it, or put the question to one investigator. No planning report, verifier or meta-auditor. |
+| One deliverable and its evaluation, with any investigator questions, within this session | A compact brief in the launch message. Keep the roster in the conversation. No meta-auditor. |
+| Several deliverables, a continuing delivery sequence, or more than one repair cycle | A full brief for each assignment. Launch a meta-auditor when the sequence has consequential decisions worth following, such as sequencing, evaluation scope or acceptance that later deliverables depend on. The number of workers alone is not a reason. |
+| Work spanning sessions | Also keep the roster and checkpoints in the project's progress record. For shorter work, write to it only as the project's conventions ask. |
 
 ## Launch a worker
 

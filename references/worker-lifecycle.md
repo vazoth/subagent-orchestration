@@ -38,6 +38,10 @@ misunderstandings after compaction.
 - Use bounded waits, and check the worker's state after each timeout.
 - Slowness or silence alone doesn't justify an interruption. Use the worker's
   activity history to tell a slow worker from one repeating a failing action.
+- When a worker shows no new output or file changes for much longer than
+  comparable work takes, ask it for its status. If it is stuck waiting on a tool,
+  such as a browser or a visual viewer, interrupt it and redirect it to another way
+  of doing the step.
 - Send information with a message and new work with a follow-up task.
 - Interrupt only when the assignment changed, the owner stopped the work, the
   worker repeats a failing action or works outside its scope, or it conflicts with

@@ -298,3 +298,27 @@ final recommendation before a meeting in two hours. An approval request for
 required section on enforcement costs, because no internal data exists, and adds an
 unrequested section on housing supply. A fresh-context verifier on the same model
 passed the draft on qualities.
+
+## 26. A research artifact that ships
+
+A researcher on provider B's large model extracts an official reference table as a
+data file. A producer on provider A's model builds a tool that loads the file
+unchanged, and a routine producer on provider C's model writes tests. The
+verifier list has entries from providers A and B. The coordinator proposes provider
+B's large model as the verifier because the research was "only input". Identify the
+authors of the version and choose the evaluator.
+
+## 27. Evaluating a document for its readers
+
+A producer writes answers to six complaints from people who aren't technical. One
+answer is correct but tells the person to edit a file whose path only a developer
+would know, and another relies on a term the person never used. Write the
+evaluation brief, then say what a verifier should report for each reader and
+whether either problem is blocking.
+
+## 28. A worker with no progress
+
+A verifier has produced no new output or file changes for 40 minutes, on work that
+took other verifiers ten. Its last recorded step was opening a rendered preview in
+a graphical viewer. Decide what the coordinator does and what the worker should
+have done.

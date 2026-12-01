@@ -117,7 +117,8 @@ and report the choice.
 - Inputs: requirements, prior work products, lesson references and any domain guide
 - Expected output and stopping point
 - For an evaluation: the version under evaluation, its authoring models, the
-  criteria and the evaluation method
+  criteria and the evaluation method. For a document, also each intended reader
+  and the action that reader must be able to take with it.
 
 ## Meta-auditor
 
@@ -142,6 +143,11 @@ brief can't settle, divergences as `SKILL.md` describes, and auditor findings on
 consequential decisions that you rejected or left unresolved. Checkpoints and your
 final report include the work products and their evaluations, approved
 divergences, unresolved auditor dissent and remaining gaps.
+
+When the project's records show a model repeatedly failing, or repeatedly needing
+repairs, in one assignment type, propose a change to the owner's models file in
+your final report, with the evidence summarised and no private details. The owner
+decides whether to make it.
 
 ## Learn
 

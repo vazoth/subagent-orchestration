@@ -32,6 +32,9 @@ manufacturing success.
 ## During the assignment
 
 - Report a blocker promptly instead of waiting on it.
+- Use a browser, a graphical app or computer use only when your brief requires it.
+  Otherwise inspect files and command output. If a tool stops responding, stop
+  using it and report the step you couldn't complete.
 - On a long assignment, leave a checkpoint at each meaningful point: what is done,
   what is partial and where it is.
 - When interrupted, stop at a consistent point and report the same.

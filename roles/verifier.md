@@ -24,7 +24,8 @@ expand it.
 Use the deliverable as its intended users would, through its real form of use.
 For a document, that means working through it as its intended reader would, for
 its purpose, such as making the decision it supports or carrying out the task it
-describes.
+describes. For each intended reader your brief names, report whether that reader
+could take the action the document is for, and what stopped or slowed them.
 Start with the basic use from beginning to end, then supported variations and
 specified outcomes, including failure and recovery where relevant. Choose each
 next action from what actually happened. Include plausible mistakes its users

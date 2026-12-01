@@ -52,10 +52,12 @@ effort and cheaper tokens are not better by themselves.
 
 The authors of a version are the models that produced or materially changed it,
 including repairs and coordinator integration edits. A material change alters
-content or behaviour beyond formatting, renames or mechanical merging. Material
-used only as input, such as a research report a producer built from, does not make
-its author an author of the version. `roles/coordinator.md` gives the order for
-choosing an evaluator; ties follow list order.
+content or behaviour beyond formatting, renames or mechanical merging. A work
+product that ships in the version, unchanged or adapted, makes its author an
+author of the version, even when it was produced as research or investigation.
+Material a producer only learned from, such as a report it read before writing its
+own code, does not. `roles/coordinator.md` gives the order for choosing an
+evaluator; ties follow list order.
 
 ## Prove unavailability by attempting dispatch
 

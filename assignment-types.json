@@ -7,7 +7,7 @@
     "producer.routine": { "role": "producer", "use_when": "Repetitive or rule-based work with explicit instructions and cheap checks, such as batch edits, extraction or scripted operations." },
     "producer.focused": { "role": "producer", "use_when": "A self-contained deliverable or change with a direct check, where the approach is already clear." },
     "producer.standard": { "role": "producer", "use_when": "A deliverable with clear requirements that needs ordinary judgment across several parts, carried through checks and repairs." },
-    "producer.interpretive": { "role": "producer", "use_when": "A deliverable whose success depends on interpreting intent or judging qualities that the stated requirements don't fully capture." },
+    "producer.interpretive": { "role": "producer", "use_when": "A deliverable whose success depends on interpreting intent or judging qualities that the stated requirements don't fully capture, including writing for readers who need particular care, such as upset, worried or non-technical people, even when the facts are simple." },
     "producer.difficult": { "role": "producer", "use_when": "A deliverable with clear requirements but interacting constraints, broad impact or a hard problem to diagnose." },
     "producer.interpretive-difficult": { "role": "producer", "use_when": "A deliverable that is both interpretive and difficult, such as setting a direction among open-ended alternatives." },
     "verifier.standard": { "role": "verifier", "use_when": "Independently evaluate a specific version of a work product against named criteria." },

@@ -1,8 +1,7 @@
 {
   "version": 1,
   "assignment_types": {
-    "researcher.standard": { "role": "researcher", "use_when": "Find sources, precedents or alternatives outside the project's own material for a decision." },
-    "researcher.interpretive": { "role": "researcher", "use_when": "Find references outside the project's own material whose value depends on taste or interpretation, such as aesthetic, cultural, literary or experiential precedents." },
+    "researcher.standard": { "role": "researcher", "use_when": "Find sources, precedents, alternatives or references outside the project's own material for a decision, including references whose value depends on taste or interpretation." },
     "investigator.standard": { "role": "investigator", "use_when": "Establish facts about the project's own material, however much of it must be read, such as what exists, where a requirement is realised, what happened, how something currently behaves or why it failed, including the coordinator's questions while it plans and which documents a change made wrong." },
     "producer.routine": { "role": "producer", "use_when": "Repetitive, rule-based or self-contained work with explicit instructions and a direct, cheap check, where the approach is already clear, such as batch edits, extraction, scripted operations or a small change." },
     "producer.standard": { "role": "producer", "use_when": "A deliverable with clear requirements that needs judgment across several parts, carried through checks and repairs." },

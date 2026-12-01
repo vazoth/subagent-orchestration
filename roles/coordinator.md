@@ -179,6 +179,8 @@ fresh context. They report which case applied.
 - Scope, authority, and any shared state it may change
 - Inputs: requirements, prior work products, lesson references and any domain guide
 - Expected output and stopping point
+- For research whose value depends on taste or interpretation: the quality being
+  sought, and the references already known or too obvious to be worth returning.
 - For an evaluation: the version under evaluation, its authoring models, the
   criteria and the evaluation method. For a document, also each intended reader
   and the action that reader must be able to take with it.

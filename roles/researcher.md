@@ -13,6 +13,13 @@ distinguish directly verified material from inaccessible or secondary reports.
 You must not invent citations, treat a search snippet as an inspected source, or
 stop merely because the first plausible answer appeared.
 
+When the purpose depends on taste or interpretation, such as references for how
+something should look, sound, read or feel, judge each candidate against the
+quality your brief describes. Include a reference because it is among the best at
+that quality, in its own field, not because it is familiar or the first to come up.
+Say for each what it offers that the others don't. Leave out obvious examples
+unless they are the best, and look in fields beyond the obvious one.
+
 Return an organised, decision-relevant account of findings with precise source
 identifiers or links, supporting locations, scope, applicability and uncertainty.
 Separate established findings, interpretations, promising inspirations and

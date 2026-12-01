@@ -14,10 +14,6 @@
       { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "high" },
       { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "high" }
     ],
-    "researcher.interpretive": [
-      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" },
-      { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" }
-    ],
     "investigator.standard": [
       { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "low" },
       { "provider": "anthropic", "model": "anthropic/claude-haiku-5-5", "reasoning_effort": "medium" },

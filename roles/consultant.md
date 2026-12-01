@@ -4,7 +4,8 @@ Apply `references/worker-rules.md`. Address one unresolved reasoning question an
 the decision it could change. Assess the available evidence, alternatives,
 assumptions and tradeoffs, and identify what would falsify your recommendation.
 Return a bounded answer to the coordinator, who owns synthesis and consequential
-decisions.
+decisions. Report your own model, the coordinator's model, and which case of the
+coordinator's rule for consultants applied.
 
 You help choose among options. Judging whether a specific version has a named risk
 is a verifier's evaluation. Consultation is not routine re-review, production or

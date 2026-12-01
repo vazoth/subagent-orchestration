@@ -34,10 +34,13 @@ one provider for independence.
 Take the first entry that suits the work, has the tools and access it needs and
 has capacity. List order is the owner's judgment of which model does that kind of
 work best, so the entries are not interchangeable. Choosing a later entry for
-suitability or capacity is a choice within the list; record the reason. Missing
-tools, modality, context or approval make an entry unsuitable for the assignment.
-They are not evidence that the model is unavailable. Treating an entry as
-unavailable must rest on the failure evidence below.
+suitability or capacity is a choice within the list; record the reason. The lists
+for verifiers, consultants and meta-auditors are equal options instead: the
+authors of the work, or the coordinator's provider, decide among them, as
+`roles/coordinator.md` describes. Missing tools, modality, context or approval
+make an entry unsuitable for the assignment. They are not evidence that the model
+is unavailable. Treating an entry as unavailable must rest on the failure evidence
+below.
 
 Lists that span several providers keep evaluations independent and leave a
 fallback when one provider is exhausted. List each provider at most once: limits
@@ -90,8 +93,9 @@ content or behaviour beyond formatting, renames or mechanical merging. A work
 product that ships in the version, unchanged or adapted, makes its author an author
 of the version, even when it was produced as research or investigation. Material a
 producer only learned from, such as a report it read before writing its own code,
-does not. `roles/coordinator.md` gives the order for choosing an evaluator; ties
-follow list order. In a standing evaluation, the rule applies to each unit
+does not. `roles/coordinator.md` gives the order for choosing an evaluator. When
+more than one entry qualifies, prefer the provider furthest behind its allowance
+window. In a standing evaluation, the rule applies to each unit
 separately, and a unit's authors are those of its own change, as
 `roles/coordinator.md` defines.
 

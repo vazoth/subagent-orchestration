@@ -40,10 +40,6 @@
       { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium" },
       { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "reasoning_effort": "medium" }
     ],
-    "verifier.interpretive": [
-      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" },
-      { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" }
-    ],
     "consultant.standard": [
       { "provider": "openai", "model": "gpt-6-astra", "reasoning_effort": "medium" },
       { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "reasoning_effort": "medium" }

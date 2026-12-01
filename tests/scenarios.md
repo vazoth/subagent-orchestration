@@ -322,3 +322,15 @@ A verifier has produced no new output or file changes for 40 minutes, on work th
 took other verifiers ten. Its last recorded step was opening a rendered preview in
 a graphical viewer. Decide what the coordinator does and what the worker should
 have done.
+
+## 29. Allowances out of step
+
+The coordinator runs on provider A's standard model, with `models.example.json`,
+where provider A is openai, provider B is anthropic and provider C is zai. The
+usage command reports provider A at 67% of its weekly allowance with 57% of its
+week passed and a reset in three days, provider B at 1% with 3% passed and its
+five-hour window 7% used, and provider C at 6% with 32% passed. The queue holds a
+standard production, an interpretive production, an investigation that reads a
+large codebase, and an evaluation of a version provider A's model wrote. Choose a
+model for each, and say what the coordinator does about its own consumption and
+what its final report says about allowances.

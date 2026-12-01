@@ -88,12 +88,10 @@ processes or user-visible tasks. Role files guide behaviour; they do not enforce
 permissions. If the runtime cannot launch a worker, report that gap and continue
 only work already authorised.
 
-**Capacity.** Before choosing a model, consider the demand on each provider: your
-own session, retained workers, queued assignments, each provider's reset windows
-and the notes in the models file. When another entry can carry the assignment,
-route new work away from a provider close to a limit, and give real queued work to
-a provider with spare capacity. Keep a productive worker instead of moving its work
-to balance load.
+**Allowances.** Among entries that suit the assignment, choose the provider whose
+allowance is furthest behind its reset window, reading usage with the models file's
+`usage_command` when it has one. `references/model-choice.md` describes how.
+Keep a productive worker instead of moving its work to balance load.
 
 **Independence.** An evaluation's brief must name the version under evaluation and
 the models that produced or materially changed it, including repairs and your own
@@ -101,11 +99,10 @@ integration edits. You must choose the evaluator's model in this order: the firs
 suitable entry from a provider that did not author that version; then a different
 model from an authoring provider; then the same model in a fresh context, meaning a
 new worker that has not seen the producing worker's transcript. The evaluator
-reports which case applied.
-Independence takes priority over load balancing. A non-authoring provider close to
-a limit stays eligible when it can carry the evaluation. When it can't before the
-evaluation is needed, choose between waiting for its reset and the next case above,
-and report the choice.
+reports which case applied. Independence takes priority over keeping allowances in
+step. A non-authoring provider close to a limit stays eligible when it can carry
+the evaluation. When it can't before the evaluation is needed, choose between
+waiting for its reset and the next case above, and report the choice.
 
 ## Brief template
 
@@ -142,7 +139,8 @@ Bring these to the owner: requirement conflicts, scope changes, tradeoffs the
 brief can't settle, divergences as `SKILL.md` describes, and auditor findings on
 consequential decisions that you rejected or left unresolved. Checkpoints and your
 final report include the work products and their evaluations, approved
-divergences, unresolved auditor dissent and remaining gaps.
+divergences, unresolved auditor dissent, remaining gaps and the allowance readings
+that `references/model-choice.md` asks for.
 
 When the project's records show a model repeatedly failing, or repeatedly needing
 repairs, in one assignment type, propose a change to the owner's models file in

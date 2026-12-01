@@ -52,7 +52,9 @@ maps every assignment type. A minimal file needs only a `default` list:
 
 Add `model_lists` entries for the assignment types you want to route
 differently, including entries that use the same model at a different effort, and
-`providers` notes about limits that affect capacity. Without a models file,
+`providers` notes about limits that affect capacity. If a command can print each
+provider's allowance use and reset times, name it as `usage_command` so
+coordinators can keep allowances in step. Without a models file,
 workers run on the session's own model. To keep the file somewhere else, name its
 path in your personal instructions. See
 [model choice](references/model-choice.md) for the format and how entries are

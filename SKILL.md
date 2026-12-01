@@ -126,6 +126,7 @@ extending an experiment. Accepted progress, a cheaper model or fewer tokens on o
 step does not by itself show improved efficiency. Preserve contrary evidence and
 confounders.
 
-Remaining allowance and reset times inform capacity decisions. They are not the
-objective. Avoid rationing, quotas, spending aimed at a reset, and approval steps
-this skill does not require.
+Choosing models well includes keeping each provider's allowance in step with its
+reset window, as `references/model-choice.md` describes. Allowance left unused at
+a reset is lost, and a provider used ahead of its window leaves later work short.
+Do not add approval steps this skill does not require.

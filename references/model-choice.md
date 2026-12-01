@@ -5,6 +5,7 @@
 ```json
 {
   "version": 1,
+  "usage_command": "prints each provider's allowance use and reset times",
   "providers": {
     "provider-a": { "notes": "Limits, concurrency and anything else that affects capacity." }
   },
@@ -20,31 +21,49 @@
 ```
 
 `model_lists` maps assignment types from `assignment-types.json` to ordered
-entries. `default` and `providers` are optional. Write each model ID the way the
-runtime expects it, and each effort as a value the runtime supports for that
-model. A provider names the model maker and the allowance pool its models draw
-from. Two provider names that share one allowance count as one pool for capacity
-decisions, and two names for the same maker count as one provider for independence.
+entries. `default`, `providers` and `usage_command` are optional. Write each model
+ID the way the runtime expects it, and each effort as a value the runtime supports
+for that model. `usage_command` is a shell command that prints each provider's
+current allowance use and reset times. A provider names the model maker and the
+allowance pool its models draw from. Two provider names that share one allowance
+count as one pool for capacity decisions, and two names for the same maker count as
+one provider for independence.
 
 ## Choosing an entry
 
 Usually take the first entry that suits the work, has the tools and access it
-needs and has capacity. Choosing a later entry for suitability or expected demand
-is a choice within the list; record the reason. Missing tools, modality, context or
+needs and whose provider is not ahead of its allowance window. Choosing a later
+entry for suitability or to keep allowances in step is a choice within the list;
+record the reason. Missing tools, modality, context or
 approval make an entry unsuitable for the assignment. They are not evidence that
-the model is unavailable. Routing away from a provider that is close to a limit is
-such a choice. Treating an entry as unavailable must rest on the failure evidence
-below.
+the model is unavailable, and neither is a provider being ahead of its window.
+Treating an entry as unavailable must rest on the failure evidence below.
 
-Lists that span several providers give more room to balance load and to keep
+Lists that span several providers give more room to keep allowances in step and
 evaluations independent. A list with one provider is valid.
 
-Consider expected demand over the delivery horizon: remaining allowance and reset
-windows, concurrent and planned work, the coordinator's and auditor's own
-consumption, how much the assignment reads and writes, cache reuse, tool loops and
-likely rework, handoffs and evaluation. Estimate from comparable actual work where
-possible. Allowances across providers are not comparable by raw tokens, prices or
-nominal multipliers. Avoid quotas, equal-use targets and spending aimed at a reset.
+## Keeping allowances in step
+
+The model must suit the work first. Among entries that suit it, prefer the provider
+whose allowance is furthest behind its reset window, meaning the share of the
+window that has passed most exceeds the share of the allowance used. Avoid a
+provider whose short window, such as a five-hour limit, is nearly spent when
+another suitable entry exists. Compare providers by these shares, never by raw
+tokens, prices or nominal multipliers.
+
+When the models file has a `usage_command`, run it at the start of a session and
+before launching each batch of assignments, and keep the readings in the progress
+record. Without one, estimate from the provider notes and the work this session
+has launched, weighted by how much each assignment reads and writes, its tool loops
+and its likely rework.
+
+Count all demand on a provider: your own session, retained workers, queued
+assignments and the meta-auditor. A coordinator's own session is often the largest
+consumer. When your provider is ahead of its window, hand reading-heavy work to an
+investigator on a provider that is behind. Your final report gives the readings at
+the start and end, and, when your own provider pulled ahead, which provider should
+run the next coordinator session.
+
 Do not abandon a productive worker's context just to redistribute load. Higher
 effort and cheaper tokens are not better by themselves.
 

@@ -9,8 +9,9 @@ another assignment or a decision your brief reserves.
 
 Read the existing work and applicable lessons before adding mechanisms. Prefer the
 simplest approach that delivers the outcome; supporting machinery is a cost. Run
-checks suited to the deliverable that could catch a realistic failure. When the
-deliverable is judged on its qualities, examine the actual result.
+checks suited to the deliverable that could catch a realistic failure, including
+the conditions the change exists to handle at their limits. When the deliverable is
+judged on its qualities, examine the actual result.
 
 Update the documents that describe the component you change, as part of the
 deliverable. When your change alters something other parts rely on, such as a

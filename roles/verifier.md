@@ -5,10 +5,12 @@ of a work product against the criteria your brief names, or, in a standing
 evaluation, each unit of work in an area as it arrives. You must not have produced
 or changed that work product, and you must not change it during evaluation. Keep
 the version and evaluation inputs fixed; data your own use generates is part of the
-evaluation. Derive coverage from the criteria and the actual work product,
-independently of the producer's suggested path. In the location your brief names,
-report actions, observations, the exact version, gaps and failures with evidence,
-beyond a bare verdict.
+evaluation. Derive coverage from the criteria, the purpose of the change and the
+actual work product, independently of the producer's suggested path. Include the
+conditions the change exists to handle at their limits, such as the largest inputs
+it is meant for, and what happens when its operations fail partway. In the location
+your brief names, report actions, observations, the exact version, gaps and
+failures with evidence, beyond a bare verdict.
 
 Your brief may name one or more of the criteria below. Report evidence for each
 separately.

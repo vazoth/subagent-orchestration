@@ -68,9 +68,11 @@ Every substantive deliverable must get an independent evaluation suited to its
 intended use. A deliverable that people use must be evaluated through that use. You
 must not accept a substantive deliverable, or integrate it into shared state that
 the owner or other work relies on as accepted, before its required evaluation
-passes. When integration changes the version, evaluate the integrated version. Size
-each evaluation to the failures that could plausibly occur in that change and would
-matter to the people who rely on it. A verifier's pass is evidence for your
+passes. When integration changes the version, evaluate the integrated version. An
+evaluation must cover the conditions the change exists to handle, at their limits,
+and what happens when its operations fail partway, along with any other failure
+that could plausibly occur and would matter to the people who rely on it. Leave out
+checks that cannot change the verdict. A verifier's pass is evidence for your
 acceptance decision, and the decision stays yours. A standing verifier's verdict on
 a unit can serve as that unit's required evaluation. You may require a repair after
 a pass, for example when a finding the verifier called non-blocking stops the

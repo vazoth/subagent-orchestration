@@ -28,16 +28,17 @@ names for the same maker count as one provider for independence.
 
 ## Choosing an entry
 
-Take the first entry that suits the work and has the tools and access it needs.
-List order is the owner's judgment of which model does that kind of work best, so
-the entries are not interchangeable. Choosing a later entry for suitability is a
-choice within the list; record the reason. The lists for verifiers, consultants and
+Take the first suitable entry. An entry is suitable when its model has the tools,
+modality, context and approval the assignment needs. List order is the owner's
+judgment of which model does that kind of work best, and the assignment type
+already carries the kind of work, so your own view that another model would do it
+better is no reason to skip an entry. Skipping an unsuitable entry is a choice
+within the list; record the reason. The lists for verifiers, consultants and
 meta-auditors are equal options instead: the authors of the work, or the
 coordinator's provider, decide among them, as `roles/coordinator.md` describes.
-Missing tools, modality, context or approval make an entry unsuitable for the
-assignment. They are not evidence that the model is unavailable. Treating an entry
-as unavailable must rest on the failure evidence below. Higher effort and cheaper
-tokens are not better by themselves.
+An unsuitable entry is not evidence that the model is unavailable. Treating an
+entry as unavailable must rest on the failure evidence below. Higher effort and
+cheaper tokens are not better by themselves.
 
 Lists that span several providers keep evaluations independent and leave a
 fallback when one provider fails. List each provider at most once: rejections and

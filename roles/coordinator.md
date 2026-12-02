@@ -114,9 +114,9 @@ affects.
 1. Decide whether to delegate.
 2. Choose the role.
 3. Choose the role's assignment type by its `use_when` sentence.
-4. Choose a model from that type's model list: usually the first entry that suits
-   the work and has the tools it needs. For a verifier, consultant or
-   meta-auditor, apply the rules below.
+4. Choose a model from that type's model list: the first suitable entry, meaning
+   one whose model has the tools, modality, context and approval the assignment
+   needs. For a verifier, consultant or meta-auditor, apply the rules below.
 5. Use the entry's effort. Raise it for the same model when the assignment has
    interacting constraints, broad impact, a hard diagnosis or serious consequences
    for a missed failure, and lower it when the work needs less judgment than its

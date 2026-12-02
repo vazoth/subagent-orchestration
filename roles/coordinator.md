@@ -141,28 +141,28 @@ only work already authorised.
 
 **Model lists.** Take the first suitable entry. List order reflects which model
 does that work best. The lists for verifiers, consultants and meta-auditors are the
-exception: their entries are equal options, chosen by the independence rules below,
-and when more than one entry qualifies, take the one that suits the work better.
-`references/model-choice.md` gives the detail. Keep a productive worker instead of
-restarting its work on another model.
+exception: their entries are equal options, and the independence rules below
+choose among them by model family. When more than one entry qualifies, take the
+first listed. `references/model-choice.md` gives the detail. Keep a productive
+worker instead of restarting its work on another model.
 
 **Independence.** An evaluation's brief must name the version under evaluation and
 the models that produced or materially changed it, including repairs and your own
-integration edits. You must choose the evaluator's model in this order: a
-suitable entry in the assignment type's model list from a provider that did not
-author that version; then a model that authored no part of the version, from an
-authoring provider, taken from any list in the models file; then an authoring
-model in a fresh context, meaning a new worker that has not seen the producing
-worker's transcript. The evaluator reports which case applied. When a dispatch
-to the entry the order selects is rejected until a known time, choose between
-waiting and the next eligible case, and report the choice. In a standing
-evaluation, apply this rule to each unit. A unit is the arriving change at its
-exact version. Its authors are the models that produced or materially changed that
-change. Earlier units in the build count only where this unit changes them, unless
-the brief includes them in the unit. When the standing verifier's provider authored
-a unit, choose that unit's evaluator in the same order. The standing verifier
-qualifies only when the order reaches it. Send another evaluator's verdict to the
-standing verifier for the ledger.
+integration edits. You must choose the evaluator's model in this order: a suitable
+entry in the assignment type's model list from a provider that did not author that
+version; then a model that authored no part of the version, from an authoring
+provider, taken from any list in the models file; then an authoring model in a
+fresh context, meaning a new worker that has not seen the producing worker's
+transcript. The evaluator reports which case applied. When the entry the order
+selects fails at dispatch, wait or move to the next case as
+`references/model-choice.md` describes. In a standing evaluation, apply this rule
+to each unit. A unit is the arriving change at its exact version. Its authors are
+the models that produced or materially changed that change. Earlier units in the
+build count only where this unit changes them, unless the brief includes them in
+the unit. When the standing verifier's provider authored a unit, choose that unit's
+evaluator in the same order. The standing verifier qualifies only when the order
+reaches it. Send another evaluator's verdict to the standing verifier for the
+ledger.
 
 **Consultants and meta-auditors.** Their subject is your own reasoning, so you must
 choose them in this order: a suitable entry from a provider other than your

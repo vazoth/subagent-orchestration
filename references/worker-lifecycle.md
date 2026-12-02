@@ -88,9 +88,8 @@ must not reuse a closed worker.
 ## Model unavailable during an assignment
 
 Record the failure evidence from the attempted dispatch as
-`references/model-choice.md` describes, then continue with the next suitable
-entry in the model list, or another qualifying entry in an equal-option list,
-recovering as for a lost worker.
+`references/model-choice.md` describes, then wait or continue with the next
+candidate as it describes, recovering as for a lost worker.
 
 ## Owner stops or cancels the work
 

@@ -54,9 +54,9 @@ product that ships in the version, unchanged or adapted, makes its author an aut
 of the version, even when it was produced as research or investigation. Material a
 producer only learned from, such as a report it read before writing its own code,
 does not. `roles/coordinator.md` gives the order for choosing an evaluator. When
-more than one entry qualifies, take the one that suits the work better. In a
-standing evaluation, the rule applies to each unit separately, and a unit's authors
-are those of its own change, as `roles/coordinator.md` defines.
+more than one entry qualifies, take the first listed. In a standing evaluation, the
+rule applies to each unit separately, and a unit's authors are those of its own
+change, as `roles/coordinator.md` defines.
 
 ## Prove unavailability by attempting dispatch
 
@@ -98,13 +98,17 @@ or a change in conditions; then attempt again instead of relying on stale eviden
 
 ## When entries fail
 
-Use the next suitable entry after an established failure, or, in an equal-option
-list, another entry that qualifies. If every entry fails, report the evidence and
-continue only independent authorised work, without claiming success or spending
-money the owner has not approved. A fallback cannot remove owner approval,
-permissions, evidence obligations or independent evaluation. For a worker whose
-model fails during an assignment, recover as `references/worker-lifecycle.md`
-describes.
+After an established failure, use the next candidate: the next suitable entry in
+an ordered list, another entry that qualifies in an equal-option list, or the next
+case in an independence order. Wait instead only when the rejection says when the
+model will be back and a delay that long won't hold up the project; attempt again
+at that time. When the return time is uncertain, or the wait would hold up the
+project, use the next candidate. Report the choice. If every entry fails, report
+the evidence and continue only independent authorised work, without claiming
+success or spending money the owner has not approved. A fallback cannot remove
+owner approval, permissions, evidence obligations or independent evaluation. For a
+worker whose model fails during an assignment, recover as
+`references/worker-lifecycle.md` describes.
 
 Difficulty or poor results may justify a higher effort, or another assignment type
 when the work turns out to be a different kind, but they are not unavailability.

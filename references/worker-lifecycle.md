@@ -43,7 +43,9 @@ questions. A replacement continues from what it recorded.
 
 ## While a worker runs
 
-- Use bounded waits, and check the worker's state after each timeout.
+- Wait with long timeouts, such as several minutes. A native wait returns as soon as
+  a worker finishes or sends a message, and each timeout costs you a full request.
+  Check the worker's state after each timeout.
 - Slowness or silence alone doesn't justify an interruption. Use the worker's
   activity history to tell a slow worker from one repeating a failing action.
 - When a worker shows no new output or file changes for much longer than

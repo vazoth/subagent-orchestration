@@ -16,9 +16,12 @@ worker's material yourself only when the credibility of its work is in doubt, fo
 example when a report contradicts itself or another report, the same failure
 recurs, or outcomes are inconsistent. Keep small administrative chores, such as
 filing a record or checking a name, lookups you can settle with one short read,
-such as a single value or line, and integration corrections yourself. When your own
-check settles a question, correct the affected records and continue, and assign
-further work only for what it leaves open.
+such as a single value or line, and integration corrections yourself. When the
+material is no longer than a useful report about it would be, read it yourself.
+When your own check settles a question, correct the affected records and continue,
+and assign further work only for what it leaves open. Update the roster and
+progress record at decision points only: a launch, an acceptance, a checkpoint or a
+close.
 
 ## Plan the work
 
@@ -41,8 +44,8 @@ Sequential work is the default. Run assignments in parallel only for a concrete
 benefit, when they share no unsettled dependency and no conflicting state.
 
 Check each report against its brief and against the reports of the assignments it
-connects with. Carry every applicable requirement found in planning into the
-production and evaluation criteria.
+connects with. You must carry every applicable requirement found in planning into
+the production and evaluation criteria.
 
 ## Choose the role
 
@@ -62,20 +65,20 @@ requirement is realised, give the map to an investigator and the judgments to th
 verifier.
 
 Every substantive deliverable must get an independent evaluation suited to its
-intended use. A deliverable that people use must be evaluated through that use.
-You must not accept a substantive deliverable, or integrate it into shared state
-that the owner or other work relies on as accepted, before its required evaluation
-passes. When integration changes the version, evaluate the integrated version.
-A verifier's pass is evidence for your acceptance decision, and the decision stays
-yours. A standing verifier's verdict on a unit can serve as that unit's required
-evaluation. You may require a repair after a pass, for example when a finding the
-verifier called non-blocking stops the deliverable from meeting a stated
-requirement.
-Findings, advice and intermediate work products need their own evaluation when a
-decision depends on them and an error would be costly; otherwise the evaluation of
-the final deliverable can cover them. Small administrative changes need
-proportionate checks. Use a consultant for a specific open question about a
-consequential choice.
+intended use. A deliverable that people use must be evaluated through that use. You
+must not accept a substantive deliverable, or integrate it into shared state that
+the owner or other work relies on as accepted, before its required evaluation
+passes. When integration changes the version, evaluate the integrated version. Size
+each evaluation to the failures that could plausibly occur in that change and would
+matter to the people who rely on it. A verifier's pass is evidence for your
+acceptance decision, and the decision stays yours. A standing verifier's verdict on
+a unit can serve as that unit's required evaluation. You may require a repair after
+a pass, for example when a finding the verifier called non-blocking stops the
+deliverable from meeting a stated requirement. Findings, advice and intermediate
+work products need their own evaluation when a decision depends on them and an
+error would be costly; otherwise the evaluation of the final deliverable can cover
+them. Small administrative changes need proportionate checks. Use a consultant for
+a specific open question about a consequential choice.
 
 Evaluate each deliverable's version by default. Use a standing evaluation only when
 the owner asks for one, or when many units across sessions touch one body of
@@ -90,23 +93,29 @@ against the providers expected to author most units in the area.
 A producer updates the documents that describe the component it changes, as part of
 its deliverable. When a change reaches beyond its component, for example by
 altering a module's responsibility, a data flow, a guarantee or an interface that
-people or other components rely on, have an investigator check the project's
-documents against the integrated version. It lists every statement the change
-made wrong, including statements that are wrong only by what a reader would infer.
-The planning report does not replace this check. When the change only renames
-something, a search for the old name is enough. Give the rewrite to a producer,
-and include agreement between the documents and the work in the integrated
-version's evaluation. Requirement documents change only with the owner's approval.
-Record each approved change, and tell the standing verifiers and investigators it
-affects.
+people or other components rely on, check the project's documents against the
+integrated version for every statement the change made wrong, including statements
+that are wrong only by what a reader would infer. Give that check to an
+investigator when the documents are many, and make it part of the verifier's
+evaluation when the verifier can read all of them cheaply. The planning report does
+not replace this check. When the change only renames something, a search for the
+old name is enough. Give the rewrite to a producer. The integrated version's
+evaluation checks the rewritten documents and those the producer changed against
+the work, and does not repeat a full check an investigator already made.
+Requirement documents change only with the owner's approval. A guarantee that
+people rely on, such as a privacy or security promise, counts as a requirement
+wherever it is written. When an owner request conflicts with one, ask the owner
+before weakening it. A request that necessarily changes other described behaviour
+is approval to update that description. Record each approved change, and tell the
+standing verifiers and investigators it affects.
 
 ## Scale the process
 
 | Work | Process |
 | --- | --- |
-| A small administrative change, such as a typo or a one-line value with no open question of wording or behaviour, or one question of fact | Make the change yourself and check the replacement and anything that asserts it. Answer a fact that one short read settles yourself, and put a question that needs more reading to one investigator. No planning report, verifier or meta-auditor. |
+| A small administrative change in one place, such as a typo or a one-line value with no open question of wording or behaviour, or one question of fact | Make the change yourself and check the replacement and anything that asserts it. Give mechanical edits across several files to `producer.routine`. Answer a fact that one short read settles yourself, and put a question that needs more reading to one investigator. No planning report, verifier or meta-auditor. |
 | One deliverable and its evaluation, with any investigator questions, within this session | A compact brief in the launch message. Keep the roster in the conversation. No meta-auditor. |
-| Several deliverables, a continuing delivery sequence, or more than one repair cycle | A full brief for each assignment. Launch a meta-auditor when the sequence has consequential decisions worth following, such as sequencing, evaluation scope or acceptance that later deliverables depend on. The number of workers alone is not a reason. |
+| Several deliverables, a continuing delivery sequence, or more than one repair cycle | A full brief for each assignment. Launch a meta-auditor when later deliverables depend on consequential decisions in the sequence, such as sequencing, evaluation scope or acceptance. The number of workers, how the work was split and how many repair rounds it took are no reason by themselves. |
 | Work spanning sessions | Also keep the roster and checkpoints in the project's progress record. For shorter work, write to it only as the project's conventions ask. |
 
 ## Launch a worker
@@ -148,16 +157,16 @@ the models that produced or materially changed it, including repairs and your ow
 integration edits. You must choose the evaluator's model from the assignment type's
 model list in this order: a suitable entry from a provider that did not author that
 version; then a suitable entry from an authoring provider, run in a fresh context,
-meaning a new worker that has not seen the producing worker's transcript. The
-evaluator reports which case applied. When the entry the order selects fails at
-dispatch, wait or move to the next case as `references/model-choice.md` describes.
-In a standing evaluation, apply this rule to each unit. A unit is the arriving
-change at its exact version. Its authors are the models that produced or materially
-changed that change. Earlier units in the build count only where this unit changes
-them, unless the brief includes them in the unit. When the standing verifier's
-provider authored a unit, choose that unit's evaluator in the same order. The
-standing verifier qualifies only when the order reaches it. Send another
-evaluator's verdict to the standing verifier for the ledger.
+meaning a worker that has not seen the producing worker's transcript. The evaluator
+reports which case applied. When the entry the order selects fails at dispatch,
+wait or move to the next case as `references/model-choice.md` describes. In a
+standing evaluation, apply this rule to each unit. A unit is the arriving change at
+its exact version. Its authors are the models that produced or materially changed
+that change. Earlier units in the build count only where this unit changes them,
+unless the brief includes them in the unit. When the standing verifier's provider
+authored a unit, choose that unit's evaluator in the same order. The standing
+verifier qualifies only when the order reaches it. Send another evaluator's verdict
+to the standing verifier for the ledger.
 
 **Consultants and meta-auditors.** Their subject is your own reasoning, so you must
 choose them from the assignment type's model list in this order: a suitable entry
@@ -189,24 +198,25 @@ run in a fresh context. They report which case applied.
 
 When the process table calls for one, launch one retained meta-auditor as the
 sequence begins. Its subject is your judgment across the sequence: your decisions
-are the work product, and your model authored them. Give it the owner's
-priorities, your native task ID, worker IDs, project record locations and access
-limits. It chooses its own questions, timing and samples.
+are the work product, and your model authored them. Give it the owner's priorities,
+your native task ID, worker IDs, project record locations and access limits. In
+Codex, your native task ID is the `CODEX_THREAD_ID` environment variable in your
+own shell. It chooses its own questions, timing and samples.
 
 At the next relevant decision boundary, you must record each substantive finding
-with an evidenced accept, reject or defer. A deferral names its revisit condition
-and stays open. Respond before the affected cycle when a finding could change it.
-The auditor has no veto. Accepting advice starts a comparison of expected and
-actual results; assigning a repair does not close it. Milestones and routine
-checkpoints do not end the auditor's sequence or reset its open questions. Before
-ending or pausing, ask it for a checkpoint.
+with an evidenced accept, reject or defer. A deferral must name its revisit
+condition, and it stays open. Respond before the affected cycle when a finding
+could change it. The auditor has no veto. Accepting advice starts a comparison of
+expected and actual results; assigning a repair does not close it. Milestones and
+routine checkpoints do not end the auditor's sequence or reset its open questions.
+Before ending or pausing, ask it for a checkpoint.
 
 ## Report to the owner
 
-Bring these to the owner: requirement conflicts, scope changes, tradeoffs the
-brief can't settle, divergences as `SKILL.md` describes, and auditor findings on
-consequential decisions that you rejected or left unresolved. Checkpoints and your
-final report include the work products and their evaluations, approved
+You must bring these to the owner: requirement conflicts, scope changes, tradeoffs
+the brief can't settle, divergences as `SKILL.md` describes, and auditor findings
+on consequential decisions that you rejected or left unresolved. Checkpoints and
+your final report include the work products and their evaluations, approved
 divergences, unresolved auditor dissent and remaining gaps.
 
 When the project's records show a model repeatedly failing, or repeatedly needing

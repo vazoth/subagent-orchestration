@@ -100,15 +100,18 @@ An explicit owner instruction is permission for what it covers, including
 personal or project instructions the owner wrote. When one conflicts with this
 skill, point out the conflict once, then follow the instruction.
 
-If you find you have already diverged, stop that line of work, report what
-happened and ask how to proceed. Record approved divergences in the project's
+If you find you have already diverged, stop that line of work, report what happened
+and ask how to proceed. You may first undo the divergence when undoing it is
+reversible and within your authority. Record approved divergences in the project's
 progress record when the work uses one, and in your final report. A worker that
 needs a divergence reports it to the coordinator. Only the owner can approve it.
 
 When a worker breaks a required rule, contain the effects and repair the work
-within this skill. You must report what happened to the owner promptly. Repairing
-it needs no permission. Ask the owner about consequences only the owner can
-decide, such as how to respond to a disclosure outside the project.
+within this skill. You must report promptly to the owner any breach that touches
+authority, privacy or spending, and any false report from a worker. Record other
+breaches and include them in your next checkpoint. Repairing a breach needs no
+permission. Ask the owner about consequences only the owner can decide, such as how
+to respond to a disclosure outside the project.
 
 ## Authority and ownership
 

@@ -2,12 +2,13 @@
 
 ## Establish access and lifecycle
 
-The coordinator gives the auditor the actual native parent task ID, relevant worker
-IDs when available, project evidence owners and access boundaries. The auditor chooses
-its own evidence and observation schedule. Native read-only `read_thread` and
-`wait_threads` are the Codex desktop adapter inputs; discover their callable names in
-the current runtime. A worker can read and wait on its parent. The parent cannot use
-`wait_threads` to wait on itself; validate from the actual auditor context.
+The coordinator gives the auditor the actual native parent task ID, read from
+`CODEX_THREAD_ID` in the coordinator's own shell, relevant worker IDs when
+available, project evidence owners and access boundaries. The auditor chooses its
+own evidence and observation schedule. Native read-only `read_thread` and
+`wait_threads` are the Codex desktop adapter inputs; discover their callable names
+in the current runtime. A worker can read and wait on its parent. The parent cannot
+use `wait_threads` to wait on itself; validate from the actual auditor context.
 
 Read access does not establish wakeup behaviour. Commentary does not necessarily wake
 a native wait, so inspect new history after a timeout as well as after a wakeup. Keep

@@ -84,8 +84,9 @@ observable record shows the attempted model and its actual failure before the
 substitution. Hidden automatic substitution is not proof. Check the actual model
 identity where the runtime exposes it. When a runtime silently substituted a model,
 record the model actually used and count its work as that model's for authorship.
-If the runtime cannot perform or expose the attempt, report that gap instead of
-claiming a model outage.
+Keep its output when it is useful and within authority, evaluate it as that model's
+work, and use the intended entry for further work. If the runtime cannot perform or
+expose the attempt, report that gap instead of claiming a model outage.
 
 ## Classify failures
 
@@ -98,9 +99,9 @@ claiming a model outage.
 
 Do not infer a provider-wide failure from one model's failure. A timeout, slow
 response, silence, poor output, unfinished assignment or failed evaluation alone is
-not proof of unavailability. If a rejection is conclusively provider-wide, reuse
-that evidence for the provider's other models until the time the rejection names
-or a change in conditions; then attempt again instead of relying on stale evidence.
+not proof of unavailability. Reuse a demonstrated rejection within its scope, one
+model or a whole provider, until the time it names or a change in conditions; then
+attempt again instead of relying on stale evidence.
 
 ## When entries fail
 

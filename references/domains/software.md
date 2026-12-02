@@ -37,6 +37,8 @@ the role files' terms in software and adds rules specific to software work.
 - Evaluation through intended use must use the running product. Internal probes
   cannot substitute for its real interface, and diagnostic evidence receives no
   credit for that evaluation.
+- Run checks and evaluations on the runtime versions the project declares and its
+  CI uses, when they are available at reasonable cost.
 - A test should catch a realistic defect or protect meaningful behaviour. Do not
   write tests that mirror constants or mocks.
 - Staging, deployment and operating external services require explicit authority

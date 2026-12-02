@@ -13,9 +13,11 @@ these owners; this skill does not require or replace them.
 If no owner map or index exists, use targeted filename/content searches for the
 project's instructions, runbooks, decision/ADR files, lessons and active progress.
 Inspect likely owners before concluding that none exists; do not scan secret stores.
-If no suitable owner exists, propose one concise project-local owner once. Until
-authorized, retain a checkpoint in the task and state the durability gap. Do not
-silently create a parallel ledger or edit a protected instruction file.
+If no suitable owner exists and the work has something durable to record, such as
+a lesson, an open experiment or a checkpoint for work spanning sessions, propose
+one concise project-local owner once. Until authorized, retain a checkpoint in the
+task and state the durability gap. Do not silently create a parallel ledger or edit
+a protected instruction file.
 
 ## Reuse before repeating
 
@@ -46,20 +48,28 @@ Use the project's existing format; these are content requirements, not a new sch
 - Owner priority and expected useful outcome; dependencies and downstream work.
 - Existing method/waste, credible alternative, predicted effect and rough total cost.
 - Actual accepted outcome, cumulative consumption, comparison, uncertainty and misses.
-- Audit finding ID, coordinator decision and source references; accept/reject/defer
-  with evidence and revisit condition. Retain the expected effect, later comparison
-  and resulting retain/revise/abandon decision, including unresolved dissent.
+- Audit finding ID, coordinator decision and source references; accept, reject or
+  defer with evidence, and a revisit condition for a deferral. Retain the expected
+  effect, later comparison and resulting retain/revise/abandon decision, including
+  unresolved dissent.
 - Applicable lesson IDs and next decision-changing observation; for an auditor handoff,
   native task/turn/item boundary, observation gaps and installed skill revision.
 
+For a model choice experiment, record the assignment type, actual model, provider
+and effort, relevant context, cache and tool conditions, actual failed dispatches
+if any, and later rereads, repairs and evaluation. Assess the role-specific outcome
+and full delivery cost rather than treating raw token volume or benchmark rank as
+delivered value.
+
 Include measurement and auditing costs in the comparison. A changing business scope
-or shared account use may prevent causal attribution: report that limitation rather
-than inventing a saving. Neither a policy change nor a successful scenario test is
-evidence of improved real delivery efficiency.
-An accepted recommendation remains an open experiment until compared with its
-consequences or explicitly retired with a reason. A checkpoint, compaction or repair
-assignment does not reset it; carry the next useful observation forward. Repeatedly
-inconclusive comparisons should revise the improvement approach, not just its wording.
+or other work in the same sessions may prevent causal attribution: report that
+limitation rather than inventing a saving. Neither a policy change nor a successful
+scenario test is evidence of improved real delivery efficiency. An accepted
+recommendation remains an open experiment until compared with its consequences or
+explicitly retired with a reason. A checkpoint, compaction or repair assignment
+does not reset it; carry the next useful observation forward. Repeatedly
+inconclusive comparisons should revise the improvement approach, not just its
+wording.
 
 ## Ownership boundary
 

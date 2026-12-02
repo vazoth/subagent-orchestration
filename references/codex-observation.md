@@ -2,24 +2,25 @@
 
 ## Establish access and lifecycle
 
-The coordinator gives the auditor the actual native parent task ID, relevant worker
-IDs when available, project evidence owners and access boundaries. The auditor chooses
-its own evidence and observation schedule. Native read-only `read_thread` and
-`wait_threads` are the Codex desktop adapter inputs; discover their callable names in
-the current runtime. A worker can read and wait on its parent. The parent cannot use
-`wait_threads` to wait on itself; validate from the actual auditor context.
+The coordinator gives the auditor the actual native parent task ID, read from
+`CODEX_THREAD_ID` in the coordinator's own shell, relevant worker IDs when
+available, project evidence owners and access boundaries. The auditor chooses its
+own evidence and observation schedule. Native read-only `read_thread` and
+`wait_threads` are the Codex desktop adapter inputs; discover their callable names
+in the current runtime. A worker can read and wait on its parent. The parent cannot
+use `wait_threads` to wait on itself; validate from the actual auditor context.
 
 Read access does not establish wakeup behaviour. Commentary does not necessarily wake
 a native wait, so inspect new history after a timeout as well as after a wakeup. Keep
 each native wait at or below 60 seconds. These waits support observation while work
-is active; they are not an allowance pacing interval or a permanent service.
+is active; they are not a permanent service.
 
-The coordinator launches the auditor once for substantive delegated delivery, not
-once per finding. It stays active through that sequence; a build, commit or routine
-checkpoint neither ends observation nor resets its open questions about coordinator
-decisions. End its active turn on actual parent pause/end or runtime interruption.
-On resume, retain the worker if usable; otherwise restore the checkpoint and unresolved
-comparisons in a new auditor. Mark unobserved intervals and unavailable history.
+The coordinator launches the auditor once for a delivery sequence, not once per
+finding; `references/worker-lifecycle.md` covers launching, closing and resuming
+it. A milestone, saved version or routine checkpoint neither ends observation nor
+resets its open questions about coordinator decisions. End its active turn on an
+actual pause or end of the coordinator's work, or a runtime interruption. On
+resume, mark unobserved intervals and unavailable history.
 
 ## Run the adapter without replaying raw history
 
@@ -59,7 +60,7 @@ helper inside the existing tool cell, not an agent process or arbitrary task con
 uses bounded waits and returns changes, lifecycle boundaries or access gaps; quiet
 timeouts do not require a prose update. Continue while the parent's work is active,
 at observation opportunities the auditor chooses. Defaults bound retrieval and
-output size, not audit counts, quota consumption or an obligation to wait.
+output size, not audit counts or an obligation to wait.
 
 Use `evidence({turnId, itemId, maxChars})` only for an identified audit question.
 It retrieves a bounded excerpt from that requested item, not surrounding transcript.
@@ -98,8 +99,9 @@ Use a focused evidence read when that uncertainty could change an audit conclusi
 ## Persist the right things
 
 `getState()` is a serializable metadata-only cache. Tool-session storage alone is not
-durable. If needed, save it to an authorised temporary location outside all checkouts
-and installed skills. It must contain no raw transcript, excerpts or tool outputs.
+durable. If needed, save it to an authorised temporary location outside the project's
+working files and installed skills. It must contain no raw transcript, excerpts or
+tool outputs.
 Discarding that cache may require bounded rereading; report any unrecovered gap.
 When upgrading from a helper that suppressed operational events, use a fresh cache
 from the retained delivery boundary: old fingerprints do not establish that those
@@ -110,7 +112,7 @@ The coordinator persists the compact durable checkpoint in the project's existin
 progress owner: skill revision (installed `REVISION`), native task/turn/item boundary,
 gaps, original finding references, dispositions and unresolved comparisons. Do not
 paste the complete fingerprint map there. It is project knowledge, not skill source.
-An auditor remains read-only with respect to the checkout and does not hold its Git lock.
+An auditor remains read-only with respect to shared project state and holds no lock on it.
 `REVISION` is generated at installation. During authorised development before an
 installed copy exists, identify the source commit or a digest of the bounded candidate
 file set instead; never invent an installed revision.
@@ -118,5 +120,5 @@ file set instead; never invent an installed revision.
 On access or schema failure, stop that observation attempt, report the limitation
 once and retain its gap. Retry only when an input, available capability or actual
 state has changed. Continue other authorised work without claiming independent
-monitoring from coordinator-written summaries. Profiles cannot enforce permissions,
-wake a stopped runtime or guarantee complete visibility.
+monitoring from coordinator-written summaries. Role files cannot enforce
+permissions, wake a stopped runtime or guarantee complete visibility.

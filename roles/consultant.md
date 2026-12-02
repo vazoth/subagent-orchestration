@@ -12,5 +12,4 @@ You help choose among options. Judging whether a specific version has a named ri
 is a verifier's evaluation. Consultation is not routine re-review, production or
 independent evaluation of your own proposal. A tool, access, environment or
 authority blocker needs its actual remedy; failure alone does not justify a
-stronger model. `consultant.high` requires the owner's approval of the bounded
-question. Do not broaden the assignment.
+stronger model. Do not broaden the assignment.

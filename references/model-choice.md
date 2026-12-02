@@ -9,7 +9,8 @@
     "provider-a": { "notes": "Concurrency limits and anything else coordinators need to know." }
   },
   "default": [
-    { "provider": "provider-a", "model": "model-id", "reasoning_effort": "medium" }
+    { "provider": "provider-a", "model": "model-id", "reasoning_effort": "medium",
+      "min_reasoning_effort": "low", "max_reasoning_effort": "high" }
   ],
   "model_lists": {
     "producer.routine": [
@@ -23,22 +24,25 @@
 entries in order of preference, except for verifiers, consultants and
 meta-auditors, whose entries are equal options. `default` and `providers` are
 optional. Write each model ID the way the runtime expects it, and each effort as a
-value the runtime supports for that model. A provider names the model maker. Two
-names for the same maker count as one provider for independence.
+value the runtime supports for that model. `reasoning_effort` is the effort the
+coordinator starts from. `min_reasoning_effort` and `max_reasoning_effort` are
+optional and give the range within which the coordinator may adjust it for an
+assignment. Without them, the effort is fixed. A provider names the model maker.
+Two names for the same maker count as one provider for independence.
 
 ## Choosing an entry
 
 Take the first suitable entry. An entry is suitable when its model has the tools,
-modality, context and approval the assignment needs. List order is the owner's
+modality, context and access the assignment needs. List order is the owner's
 judgment of which model does that kind of work best, and the assignment type
 already carries the kind of work, so your own view that another model would do it
 better is no reason to skip an entry. Skipping an unsuitable entry is a choice
 within the list; record the reason. The lists for verifiers, consultants and
 meta-auditors are equal options instead: the authors of the work, or the
-coordinator's provider, decide among them, as `roles/coordinator.md` describes.
-An unsuitable entry is not evidence that the model is unavailable. Treating an
-entry as unavailable must rest on the failure evidence below. Higher effort and
-cheaper tokens are not better by themselves.
+coordinator's provider, decide among them, as `roles/coordinator.md` describes. An
+unsuitable entry is not evidence that the model is unavailable. Treating an entry
+as unavailable must rest on the failure evidence below. Higher effort and cheaper
+tokens are not better by themselves.
 
 Lists that span several providers keep evaluations independent and leave a
 fallback when one provider fails. List each provider at most once: rejections and
@@ -111,11 +115,12 @@ owner approval, permissions, evidence obligations or independent evaluation. For
 worker whose model fails during an assignment, recover as
 `references/worker-lifecycle.md` describes.
 
-Difficulty or poor results may justify a higher effort, or another assignment type
-when the work turns out to be a different kind, but they are not unavailability.
-Resolve actual tool, authority and environment blockers instead of treating them as
-model quality failures. When an owner instruction overrides a model list, follow it
-and report any loss of provider variety or fallback.
+Difficulty or poor results may justify a higher effort within the entry's range, or
+another assignment type when the work turns out to be a different kind, but they
+are not unavailability. Resolve actual tool, authority and environment blockers
+instead of treating them as model quality failures. When an owner instruction
+overrides a model list, follow it and report any loss of provider variety or
+fallback.
 
 ## Evaluate and retain learning
 

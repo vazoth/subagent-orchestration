@@ -115,19 +115,14 @@ affects.
 2. Choose the role.
 3. Choose the role's assignment type by its `use_when` sentence.
 4. Choose a model from that type's model list: the first suitable entry, meaning
-   one whose model has the tools, modality, context and approval the assignment
+   one whose model has the tools, modality, context and access the assignment
    needs. For a verifier, consultant or meta-auditor, apply the rules below.
-5. Use the entry's effort. Raise it for the same model when the assignment has
-   interacting constraints, broad impact, a hard diagnosis or serious consequences
-   for a missed failure, and lower it when the work needs less judgment than its
-   type assumes; record why. Effort, not a separate assignment type, carries
-   difficulty. `consultant.high` is the one exception: it reserves the most
-   capable and costly models for exceptional questions, which is why it needs
-   approval. An assignment type marked `requires_owner_approval` must have the
-   owner's approval of the specific question before launch. While that approval is
-   pending or refused, you must not raise the effort of any assignment on the same
-   question; you may put the question to an assignment type that needs no
-   approval, at its listed effort.
+5. Start from the entry's effort. When the entry gives a range, raise the effort
+   within it when the assignment has interacting constraints, broad impact, a hard
+   diagnosis or serious consequences for a missed failure, and lower it within it
+   when the work needs less judgment than its type assumes; record why. You must
+   not set an effort outside the entry's range. Without a range, use the entry's
+   effort. Difficulty within an assignment type is carried by effort.
 6. Write the brief.
 7. Launch the worker with the runtime's native in-turn launcher, passing the role
    file's absolute path, the brief, the model and the effort. Record the worker in

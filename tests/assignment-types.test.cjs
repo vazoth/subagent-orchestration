@@ -21,14 +21,21 @@ test("the example models file covers exactly the defined assignment types", () =
   assert.deepEqual(Object.keys(example.model_lists).sort(), Object.keys(assignmentTypes).sort());
 });
 
-test("every example entry names a listed provider, a model and an effort", () => {
+const effortOrder = ["none", "minimal", "low", "medium", "high", "xhigh", "max", "ultra"];
+
+test("every example entry names a listed provider, a model and an effort within its range", () => {
   const lists = { default: example.default, ...example.model_lists };
   for (const [name, list] of Object.entries(lists)) {
     assert.ok(list.length > 0, name);
     for (const entry of list) {
       assert.ok(entry.provider in example.providers, `${name}: ${entry.provider}`);
       assert.equal(typeof entry.model, "string", name);
-      assert.equal(typeof entry.reasoning_effort, "string", name);
+      const effort = effortOrder.indexOf(entry.reasoning_effort);
+      assert.ok(effort >= 0, `${name}: ${entry.reasoning_effort}`);
+      const lowest = entry.min_reasoning_effort ?? entry.reasoning_effort;
+      const highest = entry.max_reasoning_effort ?? entry.reasoning_effort;
+      assert.ok(effortOrder.indexOf(lowest) >= 0 && effortOrder.indexOf(lowest) <= effort, `${name}: ${lowest}`);
+      assert.ok(effortOrder.indexOf(highest) >= effort, `${name}: ${highest}`);
     }
   }
 });

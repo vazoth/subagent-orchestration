@@ -19,13 +19,13 @@ progress.
   **investigator**, **producer**, **verifier**, **consultant** and
   **meta-auditor**. Each role has one file in `roles/`.
 - **Assignment type**: a named kind of assignment for one worker role, such as
-  `producer.routine`. It decides which model list applies and whether launching
-  it needs the owner's approval. `assignment-types.json` defines every type with a
-  `use_when` sentence.
+  `producer.routine`. It decides which model list applies.
+  `assignment-types.json` defines every type with a `use_when` sentence.
 - **Model list**: the owner's list of models for an assignment type, in order of
   preference, naming each provider at most once. For verifiers, consultants and
   meta-auditors the entries are equal options instead. Each entry names a
-  provider, a model and a reasoning effort. Model lists live in the owner's models
+  provider, a model and a reasoning effort, and may give the lowest and highest
+  effort the coordinator can set for it. Model lists live in the owner's models
   file.
 - **Assignment**: one piece of work given to one worker. It has a role, an
   assignment type and a brief.

@@ -12,7 +12,8 @@ A worker is one launched agent running one assignment on one model.
 | Lost | The worker can't be reached, or its state can't be established. |
 
 Keep a roster entry for every worker: assignment, role, assignment type, model
-actually used, native agent ID, state, work product location and last checkpoint.
+actually used and its effort, native agent ID, state, work product location and
+last checkpoint.
 Keep the roster where the process table in `roles/coordinator.md` says, so it
 survives compaction and, for work spanning sessions, resumption.
 

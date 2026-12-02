@@ -23,19 +23,16 @@ test("the example models file covers exactly the defined assignment types", () =
 
 const effortOrder = ["none", "minimal", "low", "medium", "high", "xhigh", "max", "ultra"];
 
-test("every example entry names a listed provider, a model and an effort within its range", () => {
+test("every example entry names a listed provider, a model and a valid effort range", () => {
   const lists = { default: example.default, ...example.model_lists };
   for (const [name, list] of Object.entries(lists)) {
     assert.ok(list.length > 0, name);
     for (const entry of list) {
       assert.ok(entry.provider in example.providers, `${name}: ${entry.provider}`);
       assert.equal(typeof entry.model, "string", name);
-      const effort = effortOrder.indexOf(entry.reasoning_effort);
-      assert.ok(effort >= 0, `${name}: ${entry.reasoning_effort}`);
-      const lowest = entry.min_reasoning_effort ?? entry.reasoning_effort;
-      const highest = entry.max_reasoning_effort ?? entry.reasoning_effort;
-      assert.ok(effortOrder.indexOf(lowest) >= 0 && effortOrder.indexOf(lowest) <= effort, `${name}: ${lowest}`);
-      assert.ok(effortOrder.indexOf(highest) >= effort, `${name}: ${highest}`);
+      const lowest = effortOrder.indexOf(entry.min_reasoning_effort);
+      const highest = effortOrder.indexOf(entry.max_reasoning_effort);
+      assert.ok(lowest >= 0 && lowest <= highest, `${name}: ${entry.min_reasoning_effort}-${entry.max_reasoning_effort}`);
     }
   }
 });

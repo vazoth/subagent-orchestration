@@ -9,12 +9,13 @@
     "provider-a": { "notes": "Concurrency limits and anything else coordinators need to know." }
   },
   "default": [
-    { "provider": "provider-a", "model": "model-id", "reasoning_effort": "medium",
+    { "provider": "provider-a", "model": "model-id",
       "min_reasoning_effort": "low", "max_reasoning_effort": "high" }
   ],
   "model_lists": {
     "producer.routine": [
-      { "provider": "provider-a", "model": "model-id", "reasoning_effort": "low" }
+      { "provider": "provider-a", "model": "model-id",
+        "min_reasoning_effort": "low", "max_reasoning_effort": "low" }
     ]
   }
 }
@@ -24,11 +25,11 @@
 entries in order of preference, except for verifiers, consultants and
 meta-auditors, whose entries are equal options. `default` and `providers` are
 optional. Write each model ID the way the runtime expects it, and each effort as a
-value the runtime supports for that model. `reasoning_effort` is the effort the
-coordinator starts from. `min_reasoning_effort` and `max_reasoning_effort` are
-optional and give the range within which the coordinator may adjust it for an
-assignment. Without them, the effort is fixed. A provider names the model maker.
-Two names for the same maker count as one provider for independence.
+value the runtime supports for that model. `min_reasoning_effort` and
+`max_reasoning_effort` give the range within which the coordinator chooses the
+effort for each assignment. Give both the same value to fix the effort. A provider
+names the model maker. Two names for the same maker count as one provider for
+independence.
 
 ## Choosing an entry
 

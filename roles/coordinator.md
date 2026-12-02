@@ -117,16 +117,15 @@ affects.
 4. Choose a model from that type's model list: the first suitable entry, meaning
    one whose model has the tools, modality, context and access the assignment
    needs. For a verifier, consultant or meta-auditor, apply the rules below.
-5. Start from the entry's effort. When the entry gives a range, raise the effort
-   within it when the assignment has interacting constraints, broad impact, a hard
-   diagnosis or serious consequences for a missed failure, and lower it within it
-   when the work needs less judgment than its type assumes; record why. You must
-   not set an effort outside the entry's range. Without a range, use the entry's
-   effort. Difficulty within an assignment type is carried by effort.
+5. Choose the effort within the entry's range for this assignment. Go higher when
+   it has interacting constraints, broad impact, a hard diagnosis or serious
+   consequences for a missed failure, and lower when it needs little judgment.
+   Record the effort and why. You must not set an effort outside the entry's
+   range. Difficulty within an assignment type is carried by effort.
 6. Write the brief.
 7. Launch the worker with the runtime's native in-turn launcher, passing the role
    file's absolute path, the brief, the model and the effort. Record the worker in
-   the roster with the model actually used, and manage it as
+   the roster with the model actually used and its effort, and manage it as
    `references/worker-lifecycle.md` describes.
 
 You must use only native in-turn delegation. Do not substitute separate model

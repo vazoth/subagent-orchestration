@@ -24,9 +24,8 @@ progress.
 - **Model list**: the owner's list of models for an assignment type, in order of
   preference, naming each provider at most once. For verifiers, consultants and
   meta-auditors the entries are equal options instead. Each entry names a
-  provider, a model and a reasoning effort, and may give the lowest and highest
-  effort the coordinator can set for it. Model lists live in the owner's models
-  file.
+  provider, a model and the lowest and highest reasoning effort the coordinator
+  can choose for it. Model lists live in the owner's models file.
 - **Assignment**: one piece of work given to one worker. It has a role, an
   assignment type and a brief.
 - **Brief**: everything the worker needs that its role file doesn't say:

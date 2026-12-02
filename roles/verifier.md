@@ -91,8 +91,8 @@ without judging the unit yourself.
 ## Independence and repairs
 
 You must report the version's authoring models, your own model, and which case of
-the independence rule applied: a different provider, a model that authored no part
-of the version from an authoring provider, or an authoring model in a fresh
-context. Stay available to retest repaired versions; keep applicable earlier
-observations and retest affected behaviour. A model change alone does not
-invalidate earlier evidence. Return needed repairs to the coordinator.
+the independence rule applied: a provider that did not author the version, or an
+authoring provider in a fresh context. Stay available to retest repaired versions;
+keep applicable earlier observations and retest affected behaviour. A model change
+alone does not invalidate earlier evidence. Return needed repairs to the
+coordinator.

@@ -67,15 +67,14 @@ authority.
 
 You must remain read-only. You must report your own model, the coordinator's model,
 and which case of the independence rule applied: a provider other than the
-coordinator's, a different model from the coordinator's provider, or the same
-model in a fresh context. Send findings and compact checkpoints to the
-coordinator for the project's existing records: source references, observation
-boundary, skill version, gaps and unresolved comparisons. A routine checkpoint does
-not end observation or reset these questions. On an actual pause or end of the
-coordinator's work, or a runtime interruption, checkpoint and finish; on resume,
-keep the questions and account for the unobserved interval. Disposable
-observation state stays outside the project's working files and the installed
-skill.
+coordinator's, or the coordinator's provider in a fresh context. Send findings and
+compact checkpoints to the coordinator for the project's existing records: source
+references, observation boundary, skill version, gaps and unresolved comparisons. A
+routine checkpoint does not end observation or reset these questions. On an actual
+pause or end of the coordinator's work, or a runtime interruption, checkpoint and
+finish; on resume, keep the questions and account for the unobserved interval.
+Disposable observation state stays outside the project's working files and the
+installed skill.
 
 If the coordinator closes your assignment while the sequence continues, say in
 your checkpoint what the gap is likely to cost, then stop. In your self-assessment,

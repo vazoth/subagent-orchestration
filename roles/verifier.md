@@ -57,8 +57,8 @@ a blocking failure, not a discretionary improvement.
 Judge one named unresolved risk whose answer could change a decision. Read the
 affected work and evidence. Do not repeat the coordinator's ordinary review.
 
-For small administrative changes, evaluate proportionately with relevant
-inspection and behavioural scenarios.
+For configuration and administrative changes, evaluate proportionately with
+relevant inspection and behavioural scenarios.
 
 ## Standing evaluation
 

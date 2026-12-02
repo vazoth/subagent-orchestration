@@ -66,11 +66,11 @@ follow-up is likely.
 Close a worker when its assignment and related repairs are done, when the delivery
 sequence ends, or when its slot is needed for higher-priority work. When work
 pauses, keep idle workers whose context will still apply on resume if the runtime
-keeps them, and close the rest. Before a pause or a close, confirm that everything a
-worker knows that matters is in its report or the project's artifacts, and ask the
-meta-auditor for a checkpoint. Use the runtime's close operation if it has one.
-Otherwise interrupt any running turn and mark the worker closed in the roster. You
-must not reuse a closed worker.
+keeps them, and close the rest. Before a pause or a close, confirm that everything
+a worker knows that matters is in its report or the project's artifacts, and ask
+the meta-auditor, if there is one, for a checkpoint. Use the runtime's close
+operation if it has one. Otherwise interrupt any running turn and mark the worker
+closed in the roster. You must not reuse a closed worker.
 
 ## Lost workers
 

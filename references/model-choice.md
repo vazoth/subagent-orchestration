@@ -104,16 +104,16 @@ or a change in conditions; then attempt again instead of relying on stale eviden
 
 ## When entries fail
 
-After an established failure, use the next candidate: the next suitable entry in
-an ordered list, another entry that qualifies in an equal-option list, or the next
+After an established failure, use the next candidate: the next suitable entry in an
+ordered list, another entry that qualifies in an equal-option list, or the next
 case in an independence order. Wait instead only when the rejection says when the
 model will be back and a delay that long won't hold up the project; attempt again
 at that time. When the return time is uncertain, or the wait would hold up the
-project, use the next candidate. Report the choice. If every entry fails, report
-the evidence and continue only independent authorised work, without claiming
-success or spending money the owner has not approved. A fallback cannot remove
-owner approval, permissions, evidence obligations or independent evaluation. For a
-worker whose model fails during an assignment, recover as
+project, use the next candidate. Record the choice in the roster. If every entry
+fails, report the evidence and continue only independent authorised work, without
+claiming success or spending money the owner has not approved. A fallback cannot
+remove owner approval, permissions, evidence obligations or independent evaluation.
+For a worker whose model fails during an assignment, recover as
 `references/worker-lifecycle.md` describes.
 
 Difficulty or poor results may justify a higher effort within the entry's range, or

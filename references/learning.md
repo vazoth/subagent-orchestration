@@ -56,19 +56,20 @@ Use the project's existing format; these are content requirements, not a new sch
   native task/turn/item boundary, observation gaps and installed skill revision.
 
 For a model choice experiment, record the assignment type, actual model, provider
-and effort, relevant context, cache and tool conditions, competing provider demand,
-actual failed dispatches if any, and later rereads, repairs and evaluation. Assess
-the role-specific outcome and full delivery cost rather
-than treating raw token volume or benchmark rank as delivered value.
+and effort, relevant context, cache and tool conditions, actual failed dispatches
+if any, and later rereads, repairs and evaluation. Assess the role-specific outcome
+and full delivery cost rather than treating raw token volume or benchmark rank as
+delivered value.
 
 Include measurement and auditing costs in the comparison. A changing business scope
-or shared account use may prevent causal attribution: report that limitation rather
-than inventing a saving. Neither a policy change nor a successful scenario test is
-evidence of improved real delivery efficiency.
-An accepted recommendation remains an open experiment until compared with its
-consequences or explicitly retired with a reason. A checkpoint, compaction or repair
-assignment does not reset it; carry the next useful observation forward. Repeatedly
-inconclusive comparisons should revise the improvement approach, not just its wording.
+or other work in the same sessions may prevent causal attribution: report that
+limitation rather than inventing a saving. Neither a policy change nor a successful
+scenario test is evidence of improved real delivery efficiency. An accepted
+recommendation remains an open experiment until compared with its consequences or
+explicitly retired with a reason. A checkpoint, compaction or repair assignment
+does not reset it; carry the next useful observation forward. Repeatedly
+inconclusive comparisons should revise the improvement approach, not just its
+wording.
 
 ## Ownership boundary
 

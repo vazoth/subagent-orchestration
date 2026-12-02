@@ -52,14 +52,13 @@ maps every assignment type. A minimal file needs only a `default` list:
 }
 ```
 
-Add `model_lists` for the assignment types you want to route differently, including
-lists that use the same model at a different effort, naming each provider at most
-once per list. Each entry's `min_reasoning_effort` and `max_reasoning_effort` set
-the range coordinators choose its effort from, and `providers` notes can record
-things like concurrency limits. Without a models file, workers run on the session's
-own model. To keep the file somewhere else, name its path in your personal
-instructions. See [model choice](references/model-choice.md) for the format and how
-entries are chosen.
+Add `model_lists` for the assignment types you want to route differently, naming
+each provider at most once per list. Each entry's `min_reasoning_effort` and
+`max_reasoning_effort` set the range coordinators choose its effort from, and
+`providers` notes can record things like concurrency limits. Without a models file,
+workers run on the session's own model. To keep the file somewhere else, name its
+path in your personal instructions. See [model choice](references/model-choice.md)
+for the format and how entries are chosen.
 
 ## Use
 

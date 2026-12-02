@@ -135,10 +135,13 @@ only work already authorised.
 
 **Model lists.** Take the first suitable entry. List order reflects which model
 does that work best. The lists for verifiers, consultants and meta-auditors are the
-exception: their entries are equal options, and the independence rules below
-choose among them by model family. When more than one entry qualifies, take the
-first listed. `references/model-choice.md` gives the detail. Keep a productive
-worker instead of restarting its work on another model.
+exception: their entries are equal options, and the independence rules below choose
+among them by model family. When more than one entry qualifies, take the first
+listed. `references/model-choice.md` gives the detail. Keep a productive worker
+instead of restarting its work on another model. Any model the runtime offers can
+run as a worker, even when the runtime's subagent model list or an agent roster
+omits it. Only a dispatch that was attempted and failed shows that a model is
+unavailable.
 
 **Independence.** An evaluation's brief must name the version under evaluation and
 the models that produced or materially changed it, including repairs and your own

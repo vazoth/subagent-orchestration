@@ -3,7 +3,7 @@
   "providers": {
     "openai": {},
     "anthropic": {},
-    "zai": { "notes": "Low concurrency on smaller plans; keep concurrent workers few." }
+    "zai": {}
   },
   "default": [
     { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium", "min_reasoning_effort": "low", "max_reasoning_effort": "high" },

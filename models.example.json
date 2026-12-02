@@ -21,8 +21,8 @@
     ],
     "producer.routine": [
       { "provider": "zai", "model": "zai/glm-5.3-flash", "reasoning_effort": "low" },
-      { "provider": "openai", "model": "gpt-6-luna", "reasoning_effort": "medium", "min_reasoning_effort": "low", "max_reasoning_effort": "medium" },
-      { "provider": "anthropic", "model": "anthropic/claude-haiku-5-5", "reasoning_effort": "medium", "min_reasoning_effort": "low", "max_reasoning_effort": "medium" }
+      { "provider": "openai", "model": "gpt-6-luna", "reasoning_effort": "medium" },
+      { "provider": "anthropic", "model": "anthropic/claude-haiku-5-5", "reasoning_effort": "medium" }
     ],
     "producer.standard": [
       { "provider": "openai", "model": "gpt-6.1-sol", "reasoning_effort": "medium", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" },

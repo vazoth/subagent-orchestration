@@ -118,9 +118,7 @@ worker whose model fails during an assignment, recover as
 Difficulty or poor results may justify a higher effort within the entry's range, or
 another assignment type when the work turns out to be a different kind, but they
 are not unavailability. Resolve actual tool, authority and environment blockers
-instead of treating them as model quality failures. When an owner instruction
-overrides a model list, follow it and report any loss of provider variety or
-fallback.
+instead of treating them as model quality failures.
 
 ## Evaluate and retain learning
 

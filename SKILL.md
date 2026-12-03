@@ -96,9 +96,13 @@ These are not divergences:
   evaluator fallbacks in `roles/coordinator.md`, and replacing a lost worker;
 - handling this skill specifies for a missing capability.
 
-An explicit owner instruction is permission for what it covers, including
-personal or project instructions the owner wrote. When one conflicts with this
-skill, point out the conflict once, then follow the instruction.
+An explicit owner instruction is permission for what it covers, including personal
+or project instructions the owner wrote. When one conflicts with this skill, point
+out the conflict once, then follow the instruction. When you start coordinating a
+project, and after this skill changes, you must read the project's instructions for
+rules that route work differently from this skill, such as who reads which sources,
+which models evaluate whose work, or who decides acceptance, and list each conflict
+to the owner once.
 
 If you find you have already diverged, stop that line of work, report what happened
 and ask how to proceed. You may first undo the divergence when undoing it is

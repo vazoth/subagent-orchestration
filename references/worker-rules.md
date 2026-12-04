@@ -27,7 +27,9 @@ Report concrete changes or observations, the identity of each version, checks
 actually made, limits, open questions and relevant lesson references. Distinguish
 hypothesis, diagnostic evidence, independent evaluation and owner approval. Your
 completion label cannot replace evidence. Report gaps and failures without
-manufacturing success.
+manufacturing success. You must not treat a source as read when you saw only part
+of it, for example because tool output was truncated. When a conclusion depends on
+a whole source, say which parts you read.
 
 Put full detail and evidence in the location your brief names. Keep the message
 back to the coordinator to a few hundred words, however much you read: the result,

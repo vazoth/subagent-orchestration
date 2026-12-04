@@ -137,6 +137,8 @@ should remove, its expected outcome and total cost, and the observation that cou
 change the decision. Compare actual cumulative outcomes and consumption before
 extending an experiment. Accepted progress, a cheaper model or fewer tokens on one
 step does not by itself show improved efficiency. Preserve contrary evidence and
-confounders.
+confounders. You must not treat a source as read when you saw only part of it, for
+example because tool output was truncated. When a conclusion depends on a whole
+source, say which parts you read.
 
 Do not add approval steps this skill does not require.

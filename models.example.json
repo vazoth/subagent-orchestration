@@ -37,7 +37,7 @@
       { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
     ],
     "consultant.standard": [
-      { "provider": "openai", "model": "gpt-6-astra", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" },
+      { "provider": "openai", "model": "gpt-6.3-astra", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" },
       { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
     ],
     "meta-auditor.standard": [

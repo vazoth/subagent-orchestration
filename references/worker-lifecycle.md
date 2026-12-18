@@ -115,6 +115,10 @@ Discover their callable names in the current runtime instead of assuming them.
 Some runtimes make them unavailable inside scripting cells; call them as direct
 tool calls there.
 
+Spawn every worker with `fork_turns: "none"` and the chosen model and reasoning
+effort. A spawn that forks the conversation history keeps the coordinator's model
+and effort and ignores the override.
+
 An unfiltered list of live agents can return the final report of every finished
 agent. When you check the list, limit it to the agents you need, for example by
 task path.

@@ -125,9 +125,10 @@ standing verifiers and investigators it affects.
 1. Decide whether to delegate.
 2. Choose the role.
 3. Choose the role's assignment type by its `use_when` sentence.
-4. Choose a model from that type's model list: the first suitable entry, meaning
-   one whose model has the tools, modality, context and access the assignment
-   needs. For a verifier, consultant or meta-auditor, apply the rules below.
+4. You must choose the model from that type's model list: the first suitable
+   entry, meaning one whose model has the tools, modality, context and access the
+   assignment needs. For a verifier, consultant or meta-auditor, apply the rules
+   below.
 5. Choose the effort within the entry's range for this assignment. Go higher when
    it has interacting constraints, broad impact, a hard diagnosis or serious
    consequences for a missed failure, and lower when it needs little judgment.
@@ -137,7 +138,9 @@ standing verifiers and investigators it affects.
 7. Launch the worker with the runtime's native in-turn launcher, passing the role
    file's absolute path, the brief, the model and the effort. Record the worker in
    the roster with the model actually used and its effort, and manage it as
-   `references/worker-lifecycle.md` describes.
+   `references/worker-lifecycle.md` describes. You must launch every worker
+   without your own conversation history, so that it runs on the model and effort
+   you chose. The brief carries what the worker needs.
 
 You must use only native in-turn delegation. Do not substitute separate model
 processes or user-visible tasks. Role files guide behaviour; they do not enforce

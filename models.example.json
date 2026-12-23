@@ -7,12 +7,12 @@
   },
   "default": [
     { "provider": "openai", "model": "gpt-6.1-sol", "min_reasoning_effort": "low", "max_reasoning_effort": "high" },
-    { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "low", "max_reasoning_effort": "high" }
+    { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-6", "min_reasoning_effort": "low", "max_reasoning_effort": "high" }
   ],
   "model_lists": {
     "researcher.standard": [
       { "provider": "openai", "model": "gpt-6.1-sol", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" },
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" }
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-6", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" }
     ],
     "investigator.standard": [
       { "provider": "zai", "model": "zai/glm-5.3-flash", "min_reasoning_effort": "low", "max_reasoning_effort": "high" },
@@ -26,22 +26,22 @@
     ],
     "producer.standard": [
       { "provider": "openai", "model": "gpt-6.1-sol", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" },
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" }
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-6", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" }
     ],
     "producer.interpretive": [
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" },
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-6", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" },
       { "provider": "openai", "model": "gpt-6.1-sol", "min_reasoning_effort": "medium", "max_reasoning_effort": "xhigh" }
     ],
     "verifier.standard": [
       { "provider": "openai", "model": "gpt-6.1-sol", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" },
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-6", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
     ],
     "consultant.standard": [
       { "provider": "openai", "model": "gpt-6.3-astra", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" },
-      { "provider": "anthropic", "model": "anthropic/claude-opus-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
+      { "provider": "anthropic", "model": "anthropic/claude-opus-5-6", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
     ],
     "meta-auditor.standard": [
-      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-5", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" },
+      { "provider": "anthropic", "model": "anthropic/claude-sonnet-5-6", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" },
       { "provider": "openai", "model": "gpt-6.1-sol", "min_reasoning_effort": "medium", "max_reasoning_effort": "high" }
     ]
   }
